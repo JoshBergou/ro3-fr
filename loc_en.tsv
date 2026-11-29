@@ -37,7 +37,7 @@ ${1}时${2}分	${1}h ${2}m
 返回	Retour
 ${1}分${2}秒	${1}m ${2}s
 获得${1} X ${2}	Obtention de ${1} X ${2}
-协议不匹配，请使用对应协议的服务器版本 或 客户端和服务器均更到最新！\n客户端协议:${1} \n服务端协议:${2}\n\n 点击 Go 可继续游戏（无需翻译）	Incompatibilite de protocole. Veuillez utiliser la version du serveur correspondante ou mettre a jour le client et le serveur !\nProtocole client : ${1} \nProtocole serveur : ${2}\n\n Cliquez sur Go pour continuer.
+协议不匹配，请使用对应协议的服务器版本 或 客户端和服务器均更到最新！\n客户端协议:${1} \n服务端协议:${2}\n\n 点击 Go 可继续游戏（无需翻译）	Incompatibilite de protocole. Veuillez utiliser la version du serveur correspondante ou mettre a jour le client et le serveur !\\nProtocole client : ${1} \\nProtocole serveur : ${2}\\n\\n Cliquez sur Go pour continuer.
 星期一	Lundi
 星期二	Mardi
 星期三	Mercredi
@@ -374,7 +374,7 @@ MTR路径分析	Analyse de route MTR
 镶嵌	Inserer
 更换	Remplacer
 前置星辰满级时可激活	Appuyez pour activer lorsque l'Etoile prerequise est au niveau max
-洗点操作会重置当前及后续所有星辰，同时自动卸载星核\n是否继续？（返还<color=#cc762a>${1}</color>星神点）	La reinitialisation des points reinitialisera cette Etoile et toutes les suivantes, et retirera automatiquement leurs Noyaux Stellaires\nContinuer ? (<color=#cc762a>${1}</color> Points Astraux seront rembourses)
+洗点操作会重置当前及后续所有星辰，同时自动卸载星核\n是否继续？（返还<color=#cc762a>${1}</color>星神点）	La reinitialisation des points reinitialisera cette Etoile et toutes les suivantes, et retirera automatiquement leurs Noyaux Stellaires\\nContinuer ? (<color=#cc762a>${1}</color> Points Astraux seront rembourses)
 前置星座点数不足，本星座属性已失效	Points insuffisants dans la Constellation prerequise. Les attributs de cette Constellation sont inactifs.
 星核列表	Liste des Noyaux Stellaires
 暂无属性	Aucun attribut
@@ -384,8 +384,8 @@ MTR路径分析	Analyse de route MTR
 没有可回退的星辰	Aucune Etoile ne peut etre annulee
 前置星座的星辰全部激活后可解锁	Se debloque apres avoir active toutes les Etoiles de la Constellation prerequise
 背包中没有其它星核	Aucun autre Noyau Stellaire dans votre sac
-洗点操作会重置当前及后续所有星辰，同时自动卸载星核\n是否继续？（返还<color=#cc762a>${1}</color>星神点）\n<color=#da3838>本次操作会导致后续的星座属性失效</color>	La reinitialisation des points reinitialisera cette Etoile et toutes les suivantes, et retirera automatiquement leurs Noyaux Stellaires\nContinuer ? (<color=#cc762a>${1}</color> Points Astraux seront rembourses)\n<color=#da3838>Cela desactivera les attributs des Constellations suivantes</color>
-本次操作会重置所有星座的星辰，同时自动卸载星核\n是否继续？（返还<color=#cc762a>${1}</color>星神点）	Cela reinitialisera toutes les Etoiles de toutes les Constellations et retirera automatiquement leurs Noyaux Stellaires\nContinuer ? (<color=#cc762a>${1}</color> Points Astraux seront rembourses)
+洗点操作会重置当前及后续所有星辰，同时自动卸载星核\n是否继续？（返还<color=#cc762a>${1}</color>星神点）\n<color=#da3838>本次操作会导致后续的星座属性失效</color>	La reinitialisation des points reinitialisera cette Etoile et toutes les suivantes, et retirera automatiquement leurs Noyaux Stellaires\\nContinuer ? (<color=#cc762a>${1}</color> Points Astraux seront rembourses)\\n<color=#da3838>Cela desactivera les attributs des Constellations suivantes</color>
+本次操作会重置所有星座的星辰，同时自动卸载星核\n是否继续？（返还<color=#cc762a>${1}</color>星神点）	Cela reinitialisera toutes les Etoiles de toutes les Constellations et retirera automatiquement leurs Noyaux Stellaires\\nContinuer ? (<color=#cc762a>${1}</color> Points Astraux seront rembourses)
 当前巅峰等级：${1}	Niveau Parangon actuel : ${1}
 世界巅峰等级额外加成：${1}%	Bonus supplementaire du Niveau Parangon Mondial : ${1}%
 完成任务、击杀怪物可获得经验，星神等级及星座数据将在跨赛季时重置	Accomplissez des quetes et tuez des monstres pour gagner de l'EXP. Le Niveau Astral et les donnees de Constellation seront reinitialises entre les saisons.
@@ -433,8 +433,8 @@ ${1}件装备精炼等级达到  ${2}	${1} pieces d'equipement atteignent le niv
 祝福精炼不会掉级	Le raffinement beni ne fera pas baisser le niveau de raffinement
 精炼Lv.${1}	Raffinement Niv.${1}
 副手部位不继承精炼属性	L'equipement de la main gauche n'herite pas des attributs de raffinement
-1.精炼仅针对部位进行，更换装备不影响精炼效果。\n2.不穿戴装备时，仍可对部位进行精炼，但精炼效果只在穿戴装备后生效。\n3.精炼等级上限为角色当前等级。\n4.全身部位精炼到指定等级时将激活共鸣属性，同样需要穿戴装备后才可获得对应的效果加成。	1. Le raffinement s'applique uniquement aux emplacements d'equipement. Changer d'equipement n'affecte pas les bonus de raffinement.\n2. Vous pouvez raffiner un emplacement meme sans equipement, mais les bonus ne s'activent qu'une fois l'equipement porte.\n3. Le niveau de raffinement maximal est egal au niveau actuel du personnage.\n4. Raffiner tous les emplacements a un niveau specifique active les statistiques de Resonance. Les bonus correspondants ne prennent effet que si l'equipement est porte.
-1.装备精炼的每个精炼等级均有固定的成功率。\n2.精炼有失败的几率，精炼失败有可能会导致精炼等级回退1级。\n3.精炼失败或掉级后会获得一定的幸运值，连续掉级越多，附加的幸运值越多。\n4.处于安全精炼等级时，精炼失败不会降低精炼等级，同时也不会增加幸运值，安全精炼等级：4/7/10/13/16/19/22/25。\n5.使用受祝福的矿石，精炼失败不会掉级；使用传说矿石，可提升精炼成功率，并且精炼失败不会掉级。	1. Chaque niveau de raffinement a un taux de reussite fixe.\n2. Le raffinement peut echouer. En cas d'echec, le niveau peut diminuer de 1.\n3. Les tentatives echouees ou les baisses de niveau accordent de la Chance. Les baisses consecutives accordent plus de Chance bonus.\n4. A un niveau de raffinement sur, un echec ne fera ni baisser le niveau ni accorder de Chance. Niveaux surs : 4/7/10/13/16/19/22/25.\n5. Avec un Minerai Beni, les echecs ne font pas baisser le niveau. Le Minerai de Legende augmente le taux de reussite et empeche la baisse de niveau en cas d'echec.
+1.精炼仅针对部位进行，更换装备不影响精炼效果。\n2.不穿戴装备时，仍可对部位进行精炼，但精炼效果只在穿戴装备后生效。\n3.精炼等级上限为角色当前等级。\n4.全身部位精炼到指定等级时将激活共鸣属性，同样需要穿戴装备后才可获得对应的效果加成。	1. Le raffinement s'applique uniquement aux emplacements d'equipement. Changer d'equipement n'affecte pas les bonus de raffinement.\\n2. Vous pouvez raffiner un emplacement meme sans equipement, mais les bonus ne s'activent qu'une fois l'equipement porte.\\n3. Le niveau de raffinement maximal est egal au niveau actuel du personnage.\\n4. Raffiner tous les emplacements a un niveau specifique active les statistiques de Resonance. Les bonus correspondants ne prennent effet que si l'equipement est porte.
+1.装备精炼的每个精炼等级均有固定的成功率。\n2.精炼有失败的几率，精炼失败有可能会导致精炼等级回退1级。\n3.精炼失败或掉级后会获得一定的幸运值，连续掉级越多，附加的幸运值越多。\n4.处于安全精炼等级时，精炼失败不会降低精炼等级，同时也不会增加幸运值，安全精炼等级：4/7/10/13/16/19/22/25。\n5.使用受祝福的矿石，精炼失败不会掉级；使用传说矿石，可提升精炼成功率，并且精炼失败不会掉级。	1. Chaque niveau de raffinement a un taux de reussite fixe.\\n2. Le raffinement peut echouer. En cas d'echec, le niveau peut diminuer de 1.\\n3. Les tentatives echouees ou les baisses de niveau accordent de la Chance. Les baisses consecutives accordent plus de Chance bonus.\\n4. A un niveau de raffinement sur, un echec ne fera ni baisser le niveau ni accorder de Chance. Niveaux surs : 4/7/10/13/16/19/22/25.\\n5. Avec un Minerai Beni, les echecs ne font pas baisser le niveau. Le Minerai de Legende augmente le taux de reussite et empeche la baisse de niveau en cas d'echec.
 精炼成功	Raffinement reussi
 精炼失败	Echec du raffinement
 装备强化	Amelioration d'equipement
@@ -457,7 +457,7 @@ ${1}件装备强化等级达到${2}	${1} pieces d'equipement atteignent le nivea
 当前强化上限等级：${1}	Plafond actuel du niveau d'amelioration : ${1}
 强化Lv.${1}	Amelioration Niv.${1}
 副手部位不继承强化属性	Les emplacements de la main gauche n'heritent pas des attributs d'amelioration.
-1.强化仅针对部位进行，更换装备不影响强化效果。\n2.不穿戴装备时，仍可对部位进行强化，但强化效果只在穿戴装备后生效。\n3.强化等级上限为角色当前等级。\n4.全身部位强化到指定等级时将激活共鸣属性，同样需要穿戴装备后才可获得对应的效果加成。	1. L'amelioration s'applique uniquement aux emplacements. Changer d'equipement n'affecte pas ses bonus.\n2. Vous pouvez ameliorer un emplacement sans equipement, mais les bonus ne prennent effet qu'une fois equipe.\n3. Le niveau d'amelioration maximal est le niveau actuel de votre personnage.\n4. Ameliorer tous les emplacements au niveau specifie active les stats de Resonance. Vous devez avoir un equipement equipe pour recevoir les bonus correspondants.
+1.强化仅针对部位进行，更换装备不影响强化效果。\n2.不穿戴装备时，仍可对部位进行强化，但强化效果只在穿戴装备后生效。\n3.强化等级上限为角色当前等级。\n4.全身部位强化到指定等级时将激活共鸣属性，同样需要穿戴装备后才可获得对应的效果加成。	1. L'amelioration s'applique uniquement aux emplacements. Changer d'equipement n'affecte pas ses bonus.\\n2. Vous pouvez ameliorer un emplacement sans equipement, mais les bonus ne prennent effet qu'une fois equipe.\\n3. Le niveau d'amelioration maximal est le niveau actuel de votre personnage.\\n4. Ameliorer tous les emplacements au niveau specifie active les stats de Resonance. Vous devez avoir un equipement equipe pour recevoir les bonus correspondants.
 强化成功	Amelioration reussie
 左饰品部位	Emplacement accessoire gauche
 右饰品部位	Emplacement accessoire droit
@@ -522,14 +522,14 @@ ${1}天后过期	Expire dans ${1} jours
 附件：	Pieces jointes :
 邮件存储上限：<color=#FA983A>${1}</color>/${2}	Limite de stockage du courrier : <color=#FA983A>${1}</color>/${2}
 邮件说明	Infos courrier
-1.邮件分为系统邮件和公会邮件，开启等级不同。\n2.系统邮件与公会邮件分别有存储上限，超出上限后的邮件将无法获取，请冒险者及时清理邮件。\n3.包含附件的邮件需领取后才可进行删除操作。\n4.每封邮件都有有效期，超过有效期的邮件将会自动被删除，请及时阅读和领取。	1. Le courrier est divise en Courrier Systeme et Courrier de Guilde, qui se debloquent a differents niveaux.\n2. Ils ont des limites de stockage separees. Le courrier depassant ces limites ne peut pas etre recu, alors les Aventuriers doivent faire le tri regulierement.\n3. Le courrier avec pieces jointes ne peut etre supprime qu'apres avoir reclame celles-ci.\n4. Chaque courrier a une date d'expiration. Le courrier expire est automatiquement supprime, alors assurez-vous de le lire et de reclamer ses pieces jointes a temps.
+1.邮件分为系统邮件和公会邮件，开启等级不同。\n2.系统邮件与公会邮件分别有存储上限，超出上限后的邮件将无法获取，请冒险者及时清理邮件。\n3.包含附件的邮件需领取后才可进行删除操作。\n4.每封邮件都有有效期，超过有效期的邮件将会自动被删除，请及时阅读和领取。	1. Le courrier est divise en Courrier Systeme et Courrier de Guilde, qui se debloquent a differents niveaux.\\n2. Ils ont des limites de stockage separees. Le courrier depassant ces limites ne peut pas etre recu, alors les Aventuriers doivent faire le tri regulierement.\\n3. Le courrier avec pieces jointes ne peut etre supprime qu'apres avoir reclame celles-ci.\\n4. Chaque courrier a une date d'expiration. Le courrier expire est automatiquement supprime, alors assurez-vous de le lire et de reclamer ses pieces jointes a temps.
 邮箱将满，请及时清理邮件哦~	Votre boite aux lettres est presque pleine. Pensez a faire le tri~
 邮件已满，无法获取新邮件，请清理邮件	Votre boite aux lettres est pleine et ne peut pas recevoir de nouveaux courriers. Veuillez faire le tri.
 [第${1}封]	[Courrier ${1}]
 永久	Permanent
 ${1}时后过期	Expire dans ${1} h.
 ${1}分后过期	Expire dans ${1} min.
-嘿，冒险者。\n我是那个天天熬夜修BUG的程序员。你的邮件……被我的某行神秘代码不小心弹飞到时空缝隙里了。\n别声张，重登或发给客服，我偷偷帮你把邮件拽回来。\n\n一个不想写事故报告的神秘程序员	Salut, Aventurier.\nJe suis le programmeur qui reste eveille tard pour corriger des bugs chaque nuit. Ton courrier... a ete accidentellement projete dans une faille spatio-temporelle par une mysterieuse ligne de mon code.\nGarde ca pour toi. Reconnecte-toi ou contacte le support, et je te recupererai ton courrier en secret.\n\nUn programmeur mysterieux qui ne veut pas ecrire de rapport d'incident
+嘿，冒险者。\n我是那个天天熬夜修BUG的程序员。你的邮件……被我的某行神秘代码不小心弹飞到时空缝隙里了。\n别声张，重登或发给客服，我偷偷帮你把邮件拽回来。\n\n一个不想写事故报告的神秘程序员	Salut, Aventurier.\\nJe suis le programmeur qui reste eveille tard pour corriger des bugs chaque nuit. Ton courrier... a ete accidentellement projete dans une faille spatio-temporelle par une mysterieuse ligne de mon code.\\nGarde ca pour toi. Reconnecte-toi ou contacte le support, et je te recupererai ton courrier en secret.\\n\\nUn programmeur mysterieux qui ne veut pas ecrire de rapport d'incident
 一封被丢进异次元的邮件	Une lettre perdue dans une autre dimension
 全部部位	Tous les emplacements
 全部品质	Toutes les qualites
@@ -545,7 +545,7 @@ ${1}分后过期	Expire dans ${1} min.
 待解锁	Verrouille
 是否消耗以下物品解锁物品栏？	Utiliser les objets suivants pour debloquer un emplacement d'inventaire ?
 上架成功	Mis en vente avec succes.
-为保证游戏公平，不正当交易行为是不被允许的（线下交易、以转移货币或道具为目的的不正常价格的交易）。\n不正当交易行为可能导致包括但不限于禁用交易行功能、封号等处罚。\n净化游戏环境需要您的支持！	Pour garantir l'equite, les pratiques commerciales abusives sont interdites (transactions hors jeu, prix anormaux destines a transferer de la monnaie ou des objets).\nCes pratiques peuvent entrainer des sanctions, y compris la suspension de la fonction d'echange ou le bannissement.\nNous avons besoin de votre soutien pour preserver l'equite !
+为保证游戏公平，不正当交易行为是不被允许的（线下交易、以转移货币或道具为目的的不正常价格的交易）。\n不正当交易行为可能导致包括但不限于禁用交易行功能、封号等处罚。\n净化游戏环境需要您的支持！	Pour garantir l'equite, les pratiques commerciales abusives sont interdites (transactions hors jeu, prix anormaux destines a transferer de la monnaie ou des objets).\\nCes pratiques peuvent entrainer des sanctions, y compris la suspension de la fonction d'echange ou le bannissement.\\nNous avons besoin de votre soutien pour preserver l'equite !
 今日不再提示	Ne plus rappeler aujourd'hui
 公示中	En cours de revision
 交易成功，商品通过邮件发放。	Echange reussi. L'objet sera livre par courrier.
@@ -580,7 +580,7 @@ ${1}分后过期	Expire dans ${1} min.
 请在右侧列表选择道具上架	Selectionnez l'objet a mettre en vente dans la liste de droite
 出售记录	Historique des ventes
 商品名	Nom de l'objet
-1.交易行为官方统一的商品购买、出售平台。\n2.部分珍贵商品可自由定价，没有定价限制。\n3.珍贵商品上架后有一定的公示时间，公示时间结束后才可进行正常交易。\n4.商品购买成功和出售成功后，对应获得的商品和收益金额将通过邮件发放，请注意及时查收。\n5.商品可进行关注操作，便于实时查看其在售状态。\n6.商品上架后有上架持续时间，超过上架持续时间仍未卖出的商品，将自动通过邮件返还给玩家。\n7.商品出售成功后，卖家最终获得的货币需要扣除交易税，交易税根据玩家本周的交易金额在不同区间时，适用不同的税率。	1. L'Hotel des ventes est la plateforme officielle d'achat et de vente d'objets.\n2. Certains objets rares peuvent etre fixes librement sans restriction.\n3. Les objets rares ont une periode de liste publique. Ils ne peuvent etre echanges qu'apres cette periode.\n4. Apres un achat ou une vente reussie, l'objet ou les gains seront envoyes par courrier. Reclamez-les rapidement.\n5. Vous pouvez suivre des objets pour verifier leur statut de vente a tout moment.\n6. Les annonces restent actives un temps limite. Les objets invendus seront automatiquement retournes par courrier a l'expiration.\n7. Apres la vente d'un objet, une Taxe de transaction sera deduite des gains du vendeur. Le taux applicable depend du montant total echange par le vendeur cette semaine.
+1.交易行为官方统一的商品购买、出售平台。\n2.部分珍贵商品可自由定价，没有定价限制。\n3.珍贵商品上架后有一定的公示时间，公示时间结束后才可进行正常交易。\n4.商品购买成功和出售成功后，对应获得的商品和收益金额将通过邮件发放，请注意及时查收。\n5.商品可进行关注操作，便于实时查看其在售状态。\n6.商品上架后有上架持续时间，超过上架持续时间仍未卖出的商品，将自动通过邮件返还给玩家。\n7.商品出售成功后，卖家最终获得的货币需要扣除交易税，交易税根据玩家本周的交易金额在不同区间时，适用不同的税率。	1. L'Hotel des ventes est la plateforme officielle d'achat et de vente d'objets.\\n2. Certains objets rares peuvent etre fixes librement sans restriction.\\n3. Les objets rares ont une periode de liste publique. Ils ne peuvent etre echanges qu'apres cette periode.\\n4. Apres un achat ou une vente reussie, l'objet ou les gains seront envoyes par courrier. Reclamez-les rapidement.\\n5. Vous pouvez suivre des objets pour verifier leur statut de vente a tout moment.\\n6. Les annonces restent actives un temps limite. Les objets invendus seront automatiquement retournes par courrier a l'expiration.\\n7. Apres la vente d'un objet, une Taxe de transaction sera deduite des gains du vendeur. Le taux applicable depend du montant total echange par le vendeur cette semaine.
 收益	Gains
 时间	Temps
 花费	Cout
@@ -609,7 +609,7 @@ ${1}后免费	Gratuit apres ${1}
 当前信誉	Reputation actuelle
 当前审核时间最短为：	Temps de revision minimum actuel :
 审核时间显示会随着玩家信誉结果而变化	Le temps de revision affiche varie selon la reputation du joueur.
-参与日常的摆摊交易活动都会被纳入信誉评估。\n提升信誉等级可以缩短道具交易审核期的时间。\n请遵循游戏相关交易守则，维护交易环境，净化游戏环境。	Votre activite quotidienne d'echange sur les etals est prise en compte dans l'evaluation de votre reputation.\nAmeliorer votre niveau de reputation raccourcit la periode de revision des echanges d'objets.\nVeuillez respecter les regles d'echange du jeu et contribuer a maintenir un environnement sain.
+参与日常的摆摊交易活动都会被纳入信誉评估。\n提升信誉等级可以缩短道具交易审核期的时间。\n请遵循游戏相关交易守则，维护交易环境，净化游戏环境。	Votre activite quotidienne d'echange sur les etals est prise en compte dans l'evaluation de votre reputation.\\nAmeliorer votre niveau de reputation raccourcit la periode de revision des echanges d'objets.\\nVeuillez respecter les regles d'echange du jeu et contribuer a maintenir un environnement sain.
 长按查看详情	Appuyez longuement pour les details
 系统识别您存在交易异常行为，无法上架商品	Le systeme a detecte une activite d'echange inhabituelle sur votre compte. Vous ne pouvez pas mettre d'objets en vente.
 交易说明	Details de l'echange
@@ -617,9 +617,9 @@ ${1}后免费	Gratuit apres ${1}
 因检测出您违反系统交易规则，冻结您的 <sprite name="item_3"><color=#cc762a> ${1}</color>  作为保释。	Comme vous avez ete trouve en violation des regles d'echange, nous avons gele vos <sprite name="item_3"><color=#cc762a> ${1}</color>  comme caution.
 消耗品	Consommable
 筛选选项	Options de filtrage
-违规交易时间：${1}-${2}-${3} ${4}。\n冻结结束时间：${1}-${2}-${3} ${4}。	Heure de la violation : ${1}-${2}-${3} ${4}.\nFin du gel : ${1}-${2}-${3} ${4}.
-冻结结束后，冻结钻石将全部返还到您的邮箱内。\n如果在冻结期间内再次违规，将使得现有冻结钻石解冻期延长至最新冻结时间。	Une fois le gel termine, tous les Diamants geles seront retournes dans votre boite aux lettres.\nEn cas de nouvelle violation pendant le gel, la date de deblocage de tous les Diamants geles sera prolongee jusqu'a la derniere date de fin de gel.
-提前发放规则：\n将使得现有冻结钻石解冻期限延长至最新解冻时间。\n还需充值 <color=#cc762a>${1}</color> 立即解冻充值。	Regles de deblocage anticipe :\nLa date de deblocage de tous les Diamants geles sera prolongee jusqu'a la derniere date de deblocage.\nRechargez un supplement de <color=#cc762a>${1}</color> pour debloquer immediatement la recharge.
+违规交易时间：${1}-${2}-${3} ${4}。\n冻结结束时间：${1}-${2}-${3} ${4}。	Heure de la violation : ${1}-${2}-${3} ${4}.\\nFin du gel : ${1}-${2}-${3} ${4}.
+冻结结束后，冻结钻石将全部返还到您的邮箱内。\n如果在冻结期间内再次违规，将使得现有冻结钻石解冻期延长至最新冻结时间。	Une fois le gel termine, tous les Diamants geles seront retournes dans votre boite aux lettres.\\nEn cas de nouvelle violation pendant le gel, la date de deblocage de tous les Diamants geles sera prolongee jusqu'a la derniere date de fin de gel.
+提前发放规则：\n将使得现有冻结钻石解冻期限延长至最新解冻时间。\n还需充值 <color=#cc762a>${1}</color> 立即解冻充值。	Regles de deblocage anticipe :\\nLa date de deblocage de tous les Diamants geles sera prolongee jusqu'a la derniere date de deblocage.\\nRechargez un supplement de <color=#cc762a>${1}</color> pour debloquer immediatement la recharge.
 关注成功	Ajoute aux favoris
 已取消关注	Favori retire
 已达到关注上限，无法关注	Vous avez atteint la limite de suivi et ne pouvez plus suivre d'autres objets.
@@ -641,7 +641,7 @@ ${1}不足，无法解锁。	Pas assez de ${1}. Impossible de debloquer.
 自定义价格	Prix personnalise
 更新价格	Mettre a jour le prix
 没有找到符合条件的商品。	Aucun objet correspondant trouve.
-不同等级的信誉分会影响到审核时长。\n信誉分每日5:00更新一次，更新后会影响当日的审核时间。\n规范游戏行为可以维持良好的信誉分。	Votre score de reputation affecte le temps de revision.\nVotre score est mis a jour quotidiennement a 5h00. Cela affecte le temps de revision du jour.\nRespecter les regles aide a maintenir un bon score de reputation.
+不同等级的信誉分会影响到审核时长。\n信誉分每日5:00更新一次，更新后会影响当日的审核时间。\n规范游戏行为可以维持良好的信誉分。	Votre score de reputation affecte le temps de revision.\\nVotre score est mis a jour quotidiennement a 5h00. Cela affecte le temps de revision du jour.\\nRespecter les regles aide a maintenir un bon score de reputation.
 装备（已鉴定）	Equipement (Identifie)
 装备（未鉴定）	Equipement (Non identifie)
 全部职业	Toutes les classes
@@ -821,7 +821,7 @@ SP低于<color=#cc762a>${1}%</color>时自动使用	Utiliser automatiquement lor
 已拥有：${1}	Possede : ${1}
 剩余：${1}	Restant : ${1}
 无搜索匹配结果	Aucun resultat correspondant
-是否删除搜索历史？\n删除后将清空全部历史搜索记录，不可恢复	Supprimer l'historique de recherche ?\nCela effacera definitivement tout l'historique et sera irreversible.
+是否删除搜索历史？\n删除后将清空全部历史搜索记录，不可恢复	Supprimer l'historique de recherche ?\\nCela effacera definitivement tout l'historique et sera irreversible.
 不满足购买要求	Conditions d'achat non remplies
 商品已售罄	Epuise
 日限购	Limite quotidienne
@@ -916,7 +916,7 @@ ${1}时${2}分后未领取将返还消耗	Si non reclame apres ${1} h. ${2} min.
 新建分组	Creer un groupe
 跨服好友说明	A propos des amis inter-serveur
 选择左侧联系人开始聊天吧	Selectionnez un contact a gauche pour commencer a discuter
-1.普隆德拉大陆从不缺少冒险者，互相帮助是这片大陆上的最高尚的美德。\n2.可通过场景中、聊天频道、排行榜等途径添加其他冒险者为好友。\n3.发送好友申请后，需对方同意才可互为好友关系。\n4.好友之间组队参与玩法、完成任务等可增加亲密值，从而提升亲密度等级。\n5.达到指定亲密度等级后，双方组队将享受效果加成。\n6.好友间还可互相赠送礼物，增加互相的亲密值哦。	1.Le continent de Prontera ne manque jamais d'Aventuriers, et s'entraider est considere comme sa plus haute vertu.\n2.Vous pouvez ajouter d'autres Aventuriers en tant qu'amis via le monde du jeu, les canaux de discussion, les classements, etc.\n3.Apres avoir envoye une demande d'ami, vous devez attendre que l'autre joueur l'accepte.\n4.Faites equipe avec des amis pour participer a des activites et accomplir des quetes afin de gagner des points d'intimite et d'augmenter votre niveau d'intimite.\n5.Une fois le niveau d'intimite requis atteint, vous recevrez des effets bonus lorsque vous ferez equipe ensemble.\n6.Les amis peuvent egalement s'echanger des cadeaux pour augmenter leurs points d'intimite.
+1.普隆德拉大陆从不缺少冒险者，互相帮助是这片大陆上的最高尚的美德。\n2.可通过场景中、聊天频道、排行榜等途径添加其他冒险者为好友。\n3.发送好友申请后，需对方同意才可互为好友关系。\n4.好友之间组队参与玩法、完成任务等可增加亲密值，从而提升亲密度等级。\n5.达到指定亲密度等级后，双方组队将享受效果加成。\n6.好友间还可互相赠送礼物，增加互相的亲密值哦。	1.Le continent de Prontera ne manque jamais d'Aventuriers, et s'entraider est considere comme sa plus haute vertu.\\n2.Vous pouvez ajouter d'autres Aventuriers en tant qu'amis via le monde du jeu, les canaux de discussion, les classements, etc.\\n3.Apres avoir envoye une demande d'ami, vous devez attendre que l'autre joueur l'accepte.\\n4.Faites equipe avec des amis pour participer a des activites et accomplir des quetes afin de gagner des points d'intimite et d'augmenter votre niveau d'intimite.\\n5.Une fois le niveau d'intimite requis atteint, vous recevrez des effets bonus lorsque vous ferez equipe ensemble.\\n6.Les amis peuvent egalement s'echanger des cadeaux pour augmenter leurs points d'intimite.
 我的群聊	Mes discussions de groupe
 新建群聊	Creer une discussion de groupe
 群主:${1}	Hote du groupe : ${1}
@@ -997,7 +997,7 @@ ${1}时${2}分后未领取将返还消耗	Si non reclame apres ${1} h. ${2} min.
 ${1}小时${2}分	${1} h ${2} min
 ${1}级	Niv. ${1}
 暂未开放	Indisponible
-1.激活坐骑后将自动获得相应的特色值，同一坐骑只会激活一次特色值。\n2.特色值随着解锁坐骑数量的增加而累加，特色值为累计增加数值，不会减少，战斗坐骑没有特色值。	1. L'activation d'une monture accorde automatiquement ses Points de style. Chaque monture n'accorde des Points de style qu'une seule fois.\n2. Les Points de style s'accumulent a mesure que vous debloquez des montures. Votre total ne diminuera jamais. Les montures de combat n'accordent pas de Points de style.
+1.激活坐骑后将自动获得相应的特色值，同一坐骑只会激活一次特色值。\n2.特色值随着解锁坐骑数量的增加而累加，特色值为累计增加数值，不会减少，战斗坐骑没有特色值。	1. L'activation d'une monture accorde automatiquement ses Points de style. Chaque monture n'accorde des Points de style qu'une seule fois.\\n2. Les Points de style s'accumulent a mesure que vous debloquez des montures. Votre total ne diminuera jamais. Les montures de combat n'accordent pas de Points de style.
 请设置默认坐骑以使用	Veuillez definir une monture par defaut avant utilisation.
 坐骑说明	Infos monture
 暂无可领取奖励	Aucune recompense disponible a reclamer.
@@ -1042,7 +1042,7 @@ ${1} 赠与 ${2} ${3} * ${4}	${1} a offert ${2} ${3} * ${4}
 刷新推荐好友冷却中	L'actualisation des amis recommandes est en recharge
 取消亲密群聊	Annuler la discussion de groupe d'amis proches
 ${1} 收到 ${2} ${3} * ${4}	${1} a recu ${2} ${3} * ${4}
-1.礼物赠送后，好有双方将增加对应的效果值。\n2.人气值：赠送礼物后，被赠礼玩家增加的效果值。\n3.爱心值：赠送礼物后，送礼者增加的效果值。\n4.亲密度：赠送礼物后，送礼者与收礼者双方增加的效果值。	1. Apres l'envoi d'un cadeau, les deux amis gagnent les valeurs correspondantes.\n2. Popularite : La valeur gagnee par le destinataire du cadeau.\n3. Affinite : La valeur gagnee par l'expediteur apres l'envoi d'un cadeau.\n4. Intimite : La valeur gagnee par l'expediteur et le destinataire apres l'envoi d'un cadeau.
+1.礼物赠送后，好有双方将增加对应的效果值。\n2.人气值：赠送礼物后，被赠礼玩家增加的效果值。\n3.爱心值：赠送礼物后，送礼者增加的效果值。\n4.亲密度：赠送礼物后，送礼者与收礼者双方增加的效果值。	1. Apres l'envoi d'un cadeau, les deux amis gagnent les valeurs correspondantes.\\n2. Popularite : La valeur gagnee par le destinataire du cadeau.\\n3. Affinite : La valeur gagnee par l'expediteur apres l'envoi d'un cadeau.\\n4. Intimite : La valeur gagnee par l'expediteur et le destinataire apres l'envoi d'un cadeau.
 好友说明	Infos amis
 亲密度说明	Infos intimite
 分组名长度达到上限	Le nom du groupe a atteint la limite de caracteres
@@ -1055,7 +1055,7 @@ ${1} 收到 ${2} ${3} * ${4}	${1} a recu ${2} ${3} * ${4}
 好友聊天	Discussion avec un ami
 好友送礼	Offrir un cadeau a un ami
 送礼说明	Infos cadeaux
-1.只有互为好友关系的玩家才可以赠送礼物。\n2.送礼目标玩家需要为在线状态才可以进行送礼操作。\n3.在送礼页面可切换送礼目标玩家。\n4.不同礼物对应不同的亲密值、爱心值，赠与成功后好有双方将获得对应的加成。\n5.只有高级送礼道具才可自定义赠言，同时享受全服炫耀性通知效果哦。	1. Les cadeaux ne peuvent etre envoyes qu'entre joueurs amis.\n2. Le destinataire doit etre en ligne pour recevoir un cadeau.\n3. Vous pouvez changer de destinataire sur l'ecran des cadeaux.\n4. Chaque cadeau accorde differentes quantites d'intimite et d'affinite. Une fois envoye, les deux amis recoivent les bonus correspondants.\n5. Seuls les cadeaux premium permettent des messages personnalises et declenchent une notification flamboyante sur tout le serveur.
+1.只有互为好友关系的玩家才可以赠送礼物。\n2.送礼目标玩家需要为在线状态才可以进行送礼操作。\n3.在送礼页面可切换送礼目标玩家。\n4.不同礼物对应不同的亲密值、爱心值，赠与成功后好有双方将获得对应的加成。\n5.只有高级送礼道具才可自定义赠言，同时享受全服炫耀性通知效果哦。	1. Les cadeaux ne peuvent etre envoyes qu'entre joueurs amis.\\n2. Le destinataire doit etre en ligne pour recevoir un cadeau.\\n3. Vous pouvez changer de destinataire sur l'ecran des cadeaux.\\n4. Chaque cadeau accorde differentes quantites d'intimite et d'affinite. Une fois envoye, les deux amis recoivent les bonus correspondants.\\n5. Seuls les cadeaux premium permettent des messages personnalises et declenchent une notification flamboyante sur tout le serveur.
 等级相近	Niveau similaire
 相同职业	Meme classe
 异性玩家	Joueurs du sexe oppose
@@ -1064,7 +1064,7 @@ ${1} 收到 ${2} ${3} * ${4}	${1} a recu ${2} ${3} * ${4}
 ${1} 离开了群聊	${1} a quitte la discussion de groupe
 你已进入群聊 ${1} ，快来打个招呼吧~	Vous avez rejoint la discussion de groupe ${1}. Venez dire bonjour~
 成为好友后才可送礼哦~	Vous devez etre amis avant de pouvoir offrir des cadeaux~
-1.每个玩家拥有跨服好友人数上限为50人。\n2.跨服好友在合服后会自动并入我的好友列表内。\n3.跨服好友可以组队参与部分玩法，但不可执行送礼操作。	1. Chaque joueur peut avoir jusqu'a 50 amis inter-serveur.\n2. Apres une fusion de serveurs, les amis inter-serveur seront automatiquement ajoutes a Mes amis.\n3. Les amis inter-serveur peuvent faire equipe pour certaines activites, mais ne peuvent pas s'envoyer de cadeaux.
+1.每个玩家拥有跨服好友人数上限为50人。\n2.跨服好友在合服后会自动并入我的好友列表内。\n3.跨服好友可以组队参与部分玩法，但不可执行送礼操作。	1. Chaque joueur peut avoir jusqu'a 50 amis inter-serveur.\\n2. Apres une fusion de serveurs, les amis inter-serveur seront automatiquement ajoutes a Mes amis.\\n3. Les amis inter-serveur peuvent faire equipe pour certaines activites, mais ne peuvent pas s'envoyer de cadeaux.
 搜索结果：	Resultats de recherche :
 未找到对应玩家	Joueur introuvable
 对方未开启好友功能	Ce joueur a desactive la fonction d'amis
@@ -1095,7 +1095,7 @@ ${1}下线了	${1} s'est deconnecte
 该群聊已被设为免打扰	Cette discussion de groupe a ete mise en sourdine.
 群聊名称：	Nom de la discussion de groupe :
 已申请添加过此玩家	Vous avez deja envoye une demande a ce joueur.
-1.排行榜信息实时更新。\n2.部分榜单可点击榜单头部项目进行自定义排序。\n3.战力榜每周一05:00结算并发放榜单奖励。	1. Les classements sont mis a jour en temps reel.\n2. Pour certains classements, cliquez sur un en-tete de colonne pour personnaliser le tri.\n3. Le reglement du Classement de Puissance de Combat a lieu tous les lundis a 05h00, et les recompenses sont distribuees.
+1.排行榜信息实时更新。\n2.部分榜单可点击榜单头部项目进行自定义排序。\n3.战力榜每周一05:00结算并发放榜单奖励。	1. Les classements sont mis a jour en temps reel.\\n2. Pour certains classements, cliquez sur un en-tete de colonne pour personnaliser le tri.\\n3. Le reglement du Classement de Puissance de Combat a lieu tous les lundis a 05h00, et les recompenses sont distribuees.
 十大高手	Top 10 des joueurs
 完整排行	Classements complets
 排名	Rang
@@ -1171,7 +1171,7 @@ ${1}发起就位确认，是否确认做好准备	${1} a lance une confirmation 
 是否罢免${1}团副职位	Retirer ${1} de son poste de Chef adjoint ?
 仅队长可修改队伍名称	Seul le Chef de groupe peut changer le nom du groupe.
 仅团长可修改队伍名称	Seul le Chef de raid peut changer le nom du raid.
-多人组队在同一野外地图打怪会有额外的奖励加成\n2人组队：Base经验、Job经验、道具掉率提高20%\n3人组队：Base经验、Job经验、道具掉率提高30%\n4人组队：Base经验、Job经验、道具掉率提高40%\n5人组队：Base经验、Job经验、道具掉率提高50%	Les membres du groupe qui tuent des monstres ensemble sur la meme carte de terrain recoivent des bonus supplementaires\nGroupe de 2 : EXP de Base, EXP de Metier et taux de butin +20%\nGroupe de 3 : EXP de Base, EXP de Metier et taux de butin +30%\nGroupe de 4 : EXP de Base, EXP de Metier et taux de butin +40%\nGroupe de 5 : EXP de Base, EXP de Metier et taux de butin +50%
+多人组队在同一野外地图打怪会有额外的奖励加成\n2人组队：Base经验、Job经验、道具掉率提高20%\n3人组队：Base经验、Job经验、道具掉率提高30%\n4人组队：Base经验、Job经验、道具掉率提高40%\n5人组队：Base经验、Job经验、道具掉率提高50%	Les membres du groupe qui tuent des monstres ensemble sur la meme carte de terrain recoivent des bonus supplementaires\\nGroupe de 2 : EXP de Base, EXP de Metier et taux de butin +20%\\nGroupe de 3 : EXP de Base, EXP de Metier et taux de butin +30%\\nGroupe de 4 : EXP de Base, EXP de Metier et taux de butin +40%\\nGroupe de 5 : EXP de Base, EXP de Metier et taux de butin +50%
 仅队长可修改队伍目标	Seul le Chef de groupe peut changer l'objectif du groupe.
 仅团长可修改队伍目标	Seul le Chef de raid peut changer l'objectif du raid.
 ${1}，队伍目标：${2}，	${1}, Objectif du groupe : ${2},
@@ -1194,7 +1194,7 @@ ${1}的队伍	Groupe de ${1}
 暂离	AFK
 离线	Hors ligne
 拖动队员信息进行队伍编辑	Faites glisser les infos des membres pour modifier le groupe
-队伍规模将发生变化\n若当前为5人小队，变更后成员上限将提升至40人团队\n若当前为40人团队，变化后将按5人小队进行解散\n是否继续转为队伍	La taille du groupe va changer.\nS'il s'agit actuellement d'un groupe de 5 joueurs, la limite de membres passera a 40 joueurs en raid.\nS'il s'agit actuellement d'un raid de 40 joueurs, il sera dissous en groupes de 5 joueurs.\nContinuer la conversion en groupe ?
+队伍规模将发生变化\n若当前为5人小队，变更后成员上限将提升至40人团队\n若当前为40人团队，变化后将按5人小队进行解散\n是否继续转为队伍	La taille du groupe va changer.\\nS'il s'agit actuellement d'un groupe de 5 joueurs, la limite de membres passera a 40 joueurs en raid.\\nS'il s'agit actuellement d'un raid de 40 joueurs, il sera dissous en groupes de 5 joueurs.\\nContinuer la conversion en groupe ?
 推荐玩家	Joueurs recommandes
 最近组队	Recents
 亲密好友	Amis proches
@@ -1232,11 +1232,11 @@ ${1}邀请您加入队伍	${1} vous a invite a rejoindre un groupe.
 输入关键词...	Entrez des mots-cles...
 就位确认	Confirmation de placement
 暂无公会	Aucune guilde
-<#5E3711>多人组队在同一野外地图打怪会有额外的奖励加成</color>\n1人组队：\nBase经验、Job经验经验提高0%\n道具掉率提高0%（无需翻译）	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\nGroupe de 1 :\nEXP de Base et de Metier +0%\nTaux de butin +0%
-<#5E3711>多人组队在同一野外地图打怪会有额外的奖励加成</color>\n2人组队：\nBase经验、Job经验经验提高25%\n道具掉率提高30%（无需翻译）	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\nGroupe de 2 :\nEXP de Base et de Metier +25%\nTaux de butin +30%
-<#5E3711>多人组队在同一野外地图打怪会有额外的奖励加成</color>\n3人组队：\nBase经验、Job经验经验提高50%\n道具掉率提高60%（无需翻译）	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\nGroupe de 3 :\nEXP de Base et de Metier +50%\nTaux de butin +60%
-<#5E3711>多人组队在同一野外地图打怪会有额外的奖励加成</color>\n4人组队：\nBase经验、Job经验经验提高75%\n道具掉率提高90%（无需翻译）	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\nGroupe de 4 :\nEXP de Base et de Metier +75%\nTaux de butin +90%
-<#5E3711>多人组队在同一野外地图打怪会有额外的奖励加成</color>\n4人组队：\nBase经验、Job经验经验提高100%\n道具掉率提高120%（无需翻译）	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\nGroupe de 4 :\nEXP de Base et de Metier +100%\nTaux de butin +120%
+<#5E3711>多人组队在同一野外地图打怪会有额外的奖励加成</color>\n1人组队：\nBase经验、Job经验经验提高0%\n道具掉率提高0%（无需翻译）	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\\nGroupe de 1 :\\nEXP de Base et de Metier +0%\\nTaux de butin +0%
+<#5E3711>多人组队在同一野外地图打怪会有额外的奖励加成</color>\n2人组队：\nBase经验、Job经验经验提高25%\n道具掉率提高30%（无需翻译）	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\\nGroupe de 2 :\\nEXP de Base et de Metier +25%\\nTaux de butin +30%
+<#5E3711>多人组队在同一野外地图打怪会有额外的奖励加成</color>\n3人组队：\nBase经验、Job经验经验提高50%\n道具掉率提高60%（无需翻译）	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\\nGroupe de 3 :\\nEXP de Base et de Metier +50%\\nTaux de butin +60%
+<#5E3711>多人组队在同一野外地图打怪会有额外的奖励加成</color>\n4人组队：\nBase经验、Job经验经验提高75%\n道具掉率提高90%（无需翻译）	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\\nGroupe de 4 :\\nEXP de Base et de Metier +75%\\nTaux de butin +90%
+<#5E3711>多人组队在同一野外地图打怪会有额外的奖励加成</color>\n4人组队：\nBase经验、Job经验经验提高100%\n道具掉率提高120%（无需翻译）	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\\nGroupe de 4 :\\nEXP de Base et de Metier +100%\\nTaux de butin +120%
 0%（无需翻译）	0%
 25%（无需翻译）	25%
 50%（无需翻译）	50%
@@ -1374,7 +1374,7 @@ ${1}的队伍正在招募	Le groupe de ${1} recrute
 申请数量已达上限	Vous avez atteint la limite de demandes
 已向当前列表所有符合公会发送入会申请	Les demandes ont ete envoyees a toutes les guildes eligibles de la liste actuelle
 暂无公会信息	Aucune information de guilde
-公会ID：${1}\n公会曾用名：${2}	ID de guilde : ${1}\nAnciens noms de guilde : ${2}
+公会ID：${1}\n公会曾用名：${2}	ID de guilde : ${1}\\nAnciens noms de guilde : ${2}
 公会曾用名：${1}；${2}；${3}；${4}；${5}（废弃）（无需翻译）	Anciens noms de guilde : ${1} ; ${2} ; ${3} ; ${4} ; ${5} (Obsolete)
 无法与本人聊天	Vous ne pouvez pas discuter avec vous-meme
 红包	Bonus
@@ -1507,7 +1507,7 @@ ${1}数量不足，无法改名	Pas assez de ${1} pour changer le nom
 分享成功（无需翻译）	Partage
 无法给自己点赞哦（无需翻译）	Vous ne pouvez pas aimer votre propre post.
 您已在公会中	Vous etes deja dans une guilde.
-是否确认退出？\n1、退出公会后公会资金捐献获取记录将被清空，如果退出后两周内回到本公会，则恢复公会资金记录。\n2、拍卖未结束时退出公会后无法获得拍卖分红。	Voulez-vous vraiment quitter la guilde ?\n1. Apres avoir quitte la guilde, vos enregistrements de dons de fonds seront effaces. Si vous revenez dans les deux semaines, vos enregistrements seront restaures.\n2. Si vous quittez avant la fin d'une enchere, vous ne recevrez pas les dividendes de l'enchere.
+是否确认退出？\n1、退出公会后公会资金捐献获取记录将被清空，如果退出后两周内回到本公会，则恢复公会资金记录。\n2、拍卖未结束时退出公会后无法获得拍卖分红。	Voulez-vous vraiment quitter la guilde ?\\n1. Apres avoir quitte la guilde, vos enregistrements de dons de fonds seront effaces. Si vous revenez dans les deux semaines, vos enregistrements seront restaures.\\n2. Si vous quittez avant la fin d'une enchere, vous ne recevrez pas les dividendes de l'enchere.
 转让会长后才可退出公会	Vous devez transferer le commandement avant de pouvoir quitter la guilde.
 您已离开公会	Vous avez quitte la guilde.
 是否确定将玩家<color=#C26B47>${1}</color>请离本公会？	Voulez-vous vraiment exclure <color=#C26B47>${1}</color> de la guilde ?
@@ -1556,7 +1556,7 @@ ${1}数量不足，无法改名	Pas assez de ${1} pour changer le nom
 请勾选请离成员	Selectionnez les membres a exclure
 成员信息变更	Changement des infos du membre
 是否确定请离当前${1}名公会成员？	Voulez-vous vraiment exclure les ${1} membres de guilde selectionnes ?
-是否离开该界面？\n离开后自动清除勾选操作	Quitter cet ecran ?\nVos selections seront effacees.
+是否离开该界面？\n离开后自动清除勾选操作	Quitter cet ecran ?\\nVos selections seront effacees.
 发送间隔${1}小时，请稍后再试	Les messages ne peuvent etre envoyes qu'une fois toutes les ${1} heures. Veuillez reessayer plus tard.
 点击输入消息内容（最多${1}字）	Appuyez pour entrer un message (max ${1} caracteres)
 将发送该消息给全体公会成员，是否确定发送？	Ce message sera envoye a tous les membres de la guilde. L'envoyer maintenant ?
@@ -1597,8 +1597,8 @@ ${1}没有加入公会	${1} n'a pas rejoint de guilde
 所需历史贡献	Contribution historique requise
 我的职位：	Mon poste :
 有无法任命的职位	Certains postes ne peuvent pas etre nommes
-是否离开该界面？\n离开后自动清除任命精英操作	Quitter cet ecran ?\nQuitter effacera automatiquement vos nominations d'elite
-是否离开该界面？\n离开后自动取消编辑	Quitter cet ecran ?\nQuitter annulera automatiquement vos modifications
+是否离开该界面？\n离开后自动清除任命精英操作	Quitter cet ecran ?\\nQuitter effacera automatiquement vos nominations d'elite
+是否离开该界面？\n离开后自动取消编辑	Quitter cet ecran ?\\nQuitter annulera automatiquement vos modifications
 复制成功	Copie
 1分钟内	Il y a moins d'une minute
 ${1}分钟前	Il y a ${1} minutes
@@ -1697,7 +1697,7 @@ ${1}达到<color=#ff0000>${2}</color>级	${1} atteint le Niv. <color=#ff0000>${2
 周日开启	Ouvert le dimanche
 任务已过期	Quete expiree
 你已发起对会长${1}的弹劾，是否取消弹劾？	Vous avez lance une destitution contre le Maitre de guilde ${1}. Annuler la destitution ?
-货物装载\n1.每日5点后，公会商队将会给冒险者下单今日所需货物，冒险者可以通过制作或交易行、摆摊购买进行获取\n2.冒险者将手中货物装载后，会根据货物价值获得相应的个人奖励\n3.冒险者每日装载满5个货物后，即可进行发车，发车后可以获得丰厚奖励\n4.装载满6个货物后进行发车，可获得更多额外奖励\n\n货物帮助\n1.玩家可以向公会内伙伴进行货物求助\n2.公会伙伴帮助装载货物后，帮助者和求助者均可获得奖励，多多帮助你的好友吧！\n3.每日求助和帮助次数有限，要合理规划哦\n（无需翻译）	Chargement de marchandises\n1. Apres 5h00 chaque jour, la caravane de guilde donnera a chaque Aventurier une commande pour les marchandises requises du jour. Elles peuvent etre fabriquees ou achetees via l'Hotel des ventes ou un etal.\n2. Apres avoir charge les marchandises, l'Aventurier recevra des recompenses personnelles basees sur leur valeur.\n3. Apres avoir charge 5 marchandises dans une journee, l'Aventurier peut choisir de partir et recevoir de genereuses recompenses.\n4. Choisissez de partir apres avoir charge 6\\7\\8 marchandises pour recevoir plus de recompenses supplementaires.\n\nEntraide\n1. Les joueurs peuvent utiliser Demander de l'aide pour demander des marchandises a leurs compagnons de guilde.\n2. Quand un compagnon utilise Aider a charger, le sauveur et le demandeur recoivent des recompenses. Aidez vos amis des que possible !\n3. Le nombre de demandes d'aide et d'actions d'aide est limite chaque jour, planifiez bien !
+货物装载\n1.每日5点后，公会商队将会给冒险者下单今日所需货物，冒险者可以通过制作或交易行、摆摊购买进行获取\n2.冒险者将手中货物装载后，会根据货物价值获得相应的个人奖励\n3.冒险者每日装载满5个货物后，即可进行发车，发车后可以获得丰厚奖励\n4.装载满6个货物后进行发车，可获得更多额外奖励\n\n货物帮助\n1.玩家可以向公会内伙伴进行货物求助\n2.公会伙伴帮助装载货物后，帮助者和求助者均可获得奖励，多多帮助你的好友吧！\n3.每日求助和帮助次数有限，要合理规划哦\n（无需翻译）	Chargement de marchandises\\n1. Apres 5h00 chaque jour, la caravane de guilde donnera a chaque Aventurier une commande pour les marchandises requises du jour. Elles peuvent etre fabriquees ou achetees via l'Hotel des ventes ou un etal.\\n2. Apres avoir charge les marchandises, l'Aventurier recevra des recompenses personnelles basees sur leur valeur.\\n3. Apres avoir charge 5 marchandises dans une journee, l'Aventurier peut choisir de partir et recevoir de genereuses recompenses.\\n4. Choisissez de partir apres avoir charge 6\\\\7\\\\8 marchandises pour recevoir plus de recompenses supplementaires.\\n\\nEntraide\\n1. Les joueurs peuvent utiliser Demander de l'aide pour demander des marchandises a leurs compagnons de guilde.\\n2. Quand un compagnon utilise Aider a charger, le sauveur et le demandeur recoivent des recompenses. Aidez vos amis des que possible !\\n3. Le nombre de demandes d'aide et d'actions d'aide est limite chaque jour, planifiez bien !
 会长：	Chef de guilde :
 待响应	En attente de reponse
 结束倒计时：	Compte a rebours :
@@ -1761,7 +1761,7 @@ ${1}秒后才能再次上架	Vous pourrez remettre en vente dans ${1} secondes
 参与奖励	Recompenses de participation
 首刀奖励	Recompense de premiere frappe
 尾刀奖励	Recompense de coup final
-所有MVP共用奖励次数\n每日5点刷新奖励次数	Tous les MVP partagent le meme nombre de recompenses\nLe nombre de recompenses se reinitialise chaque jour a 5h
+所有MVP共用奖励次数\n每日5点刷新奖励次数	Tous les MVP partagent le meme nombre de recompenses\\nLe nombre de recompenses se reinitialise chaque jour a 5h
 最强输出	Meilleur attaquant
 最佳治疗	Meilleur soin
 最强承伤	Plus de degats subis
@@ -1790,7 +1790,7 @@ TIPS：仅显示排名前100的队伍，所有参与队伍均有奖励，排名�
 还没有冒险者击败过这只MVP哦	Aucun Aventurier n'a encore vaincu ce MVP !
 ${1}后刷新	Reapparait dans ${1}
 MVP规则	Regles des MVP
-基础规则：\n1.MVP怪物多条分线公用血量，MVP出现时，所有线路都可以找到MVP进行战斗，所有的战斗贡献都会被计入排名。\n奖励规则：\n1.MVP奖励分为四种：团队奖、参与奖、首刀奖励、尾刀奖励，四种奖励次数彼此独立，不会互相影响，具体内容可点击奖励次数查看。\n2.参与奖与团队奖中有概率产生卡片等稀有奖励，团队排名越高获奖概率越高。\n排名规则：\n1.击败MVP后，会根据全部参与队伍的伤害量、承伤量、治疗量、死亡次数数据进行积分计算，其中死亡次数会少量扣分，根据积分对所有参与队伍进行排名。\n2.当队伍中存在拿满团队奖励的成员时，会对总分进行一定比例的衰减，满次数成员越多，衰减比例越高。	Regles de base :\n1. Les MVP partagent leurs HP sur plusieurs canaux. Lorsqu'un MVP apparait, il peut etre trouve et combattu sur chaque canal, et toutes les contributions au combat comptent pour le classement.\nRegles des recompenses :\n1. Les recompenses MVP sont divisees en quatre types : Recompenses d'equipe, de participation, de premiere frappe et de coup final. Chaque type a un nombre independant et n'affecte pas les autres. Cliquez sur le nombre pour plus de details.\n2. Les recompenses de participation et d'equipe ont une chance de contenir des recompenses rares comme des cartes. Plus le rang de l'equipe est eleve, plus la chance est grande.\nRegles de classement :\n1. Apres avoir vaincu un MVP, les scores sont calcules pour toutes les equipes participantes en fonction des degats infliges, subis, des soins et du nombre de morts. Les morts enlevent un petit nombre de points. Les equipes sont ensuite classees par score.\n2. Si une equipe compte un membre ayant atteint la limite de recompenses d'equipe, son score total sera reduit d'un certain pourcentage. Plus il y a de membres dans ce cas, plus la reduction est grande.
+基础规则：\n1.MVP怪物多条分线公用血量，MVP出现时，所有线路都可以找到MVP进行战斗，所有的战斗贡献都会被计入排名。\n奖励规则：\n1.MVP奖励分为四种：团队奖、参与奖、首刀奖励、尾刀奖励，四种奖励次数彼此独立，不会互相影响，具体内容可点击奖励次数查看。\n2.参与奖与团队奖中有概率产生卡片等稀有奖励，团队排名越高获奖概率越高。\n排名规则：\n1.击败MVP后，会根据全部参与队伍的伤害量、承伤量、治疗量、死亡次数数据进行积分计算，其中死亡次数会少量扣分，根据积分对所有参与队伍进行排名。\n2.当队伍中存在拿满团队奖励的成员时，会对总分进行一定比例的衰减，满次数成员越多，衰减比例越高。	Regles de base :\\n1. Les MVP partagent leurs HP sur plusieurs canaux. Lorsqu'un MVP apparait, il peut etre trouve et combattu sur chaque canal, et toutes les contributions au combat comptent pour le classement.\\nRegles des recompenses :\\n1. Les recompenses MVP sont divisees en quatre types : Recompenses d'equipe, de participation, de premiere frappe et de coup final. Chaque type a un nombre independant et n'affecte pas les autres. Cliquez sur le nombre pour plus de details.\\n2. Les recompenses de participation et d'equipe ont une chance de contenir des recompenses rares comme des cartes. Plus le rang de l'equipe est eleve, plus la chance est grande.\\nRegles de classement :\\n1. Apres avoir vaincu un MVP, les scores sont calcules pour toutes les equipes participantes en fonction des degats infliges, subis, des soins et du nombre de morts. Les morts enlevent un petit nombre de points. Les equipes sont ensuite classees par score.\\n2. Si une equipe compte un membre ayant atteint la limite de recompenses d'equipe, son score total sera reduit d'un certain pourcentage. Plus il y a de membres dans ce cas, plus la reduction est grande.
 请选择方向	Veuillez choisir une direction
 联系会长	Contacter le Maitre de guilde
 MVP状态已刷新	Statut MVP actualise
@@ -1997,7 +1997,7 @@ Shift+鼠标右键	Maj + clic droit
 账号登录	Connexion au compte
 我已详细阅读并同意服务协议和隐私政策规范说明	J'ai lu et j'accepte les Conditions d'utilisation et la Politique de confidentialite.
 客户端修复	Reparation du client
-当客户端发生异常时，可以使用该功能尝试修复。\n 修复会关闭游戏，请手动重新打开游戏。	En cas d'anomalie du client, vous pouvez utiliser cette fonction pour tenter de le reparer.\n La reparation fermera le jeu, veuillez le rouvrir manuellement.
+当客户端发生异常时，可以使用该功能尝试修复。\n 修复会关闭游戏，请手动重新打开游戏。	En cas d'anomalie du client, vous pouvez utiliser cette fonction pour tenter de le reparer.\\n La reparation fermera le jeu, veuillez le rouvrir manuellement.
 立即修复	Reparer maintenant
 操作频繁，请稍后再试。	Trop de tentatives. Veuillez reessayer plus tard.
 协议	Accords
@@ -2067,7 +2067,7 @@ ${1} 资源	Ressources ${1}
 欧俄服	Serveur Europe/Russie
 美服	Serveur Ameriques
 选择服务器	Selectionner un serveur
-您选择的 ${1}，当前延时较高（${2}ms）,可能导致：\n角色操作响应缓慢\n技能释放延迟\n多人战斗卡顿\n\n 是否仍然选择该地区？	La region ${1} que vous avez selectionnee a actuellement une latence elevee (${2}ms), ce qui peut entrainer :\nControles de personnage retardes\nActivation de competence retardee\nLatence dans les combats multijoueurs\n\n Voulez-vous toujours selectionner cette region ?
+您选择的 ${1}，当前延时较高（${2}ms）,可能导致：\n角色操作响应缓慢\n技能释放延迟\n多人战斗卡顿\n\n 是否仍然选择该地区？	La region ${1} que vous avez selectionnee a actuellement une latence elevee (${2}ms), ce qui peut entrainer :\\nControles de personnage retardes\\nActivation de competence retardee\\nLatence dans les combats multijoueurs\\n\\n Voulez-vous toujours selectionner cette region ?
 大区连接失败，请重新选择	Echec de la connexion a la region. Veuillez en selectionner une autre.
 Joymaker登录	Se connecter avec Joymaker
 谷歌账号登录	Se connecter avec Google
@@ -2144,7 +2144,7 @@ ${1}个条件	${1} conditions
 已取下卡片	Carte retiree
 已插入卡片	Carte inseree
 道具返还	Remboursement d'objet
-重置后，卡牌等阶将重置为0, \n请在下面插入“YES”	Apres reinitialisation, le rang de la carte reviendra a 0. \nEntrez “YES” ci-dessous.
+重置后，卡牌等阶将重置为0, \n请在下面插入“YES”	Apres reinitialisation, le rang de la carte reviendra a 0. \\nEntrez “YES” ci-dessous.
 今天不再显示	Ne plus afficher aujourd'hui
 卡片已还原	Carte restauree
 确定返还	Confirmer le retour
@@ -2255,3 +2255,374 @@ ${1}典藏	Collection ${1}
 新头衔暂未开启，敬请期待	Les nouveaux rangs ne sont pas encore disponibles. Restez a l'ecoute !
 已晋升	Niveau de Base
 头衔等级已达上限	Niveau de rang maximum atteint
+进入战斗	Entrer en combat
+拥有:	Possede :
+视频加载中...	Chargement de la video...
+最近登录	Derniere connexion
+坐标	Coordonnees
+复活后自动开启自动挂机	Reactiver l'auto-farm apres la resurrection
+凌晨五点自动回城并关闭自动挂机	Retour en ville a 5h du matin et arret de l'auto-farm
+赛季天赋	Talents de saison
+标题	Titre
+普隆德拉.76	Prontera.76
+当前游玩体验非最终品质\n	L'experience de jeu actuelle n'est pas la version finale\\n
+密码	Mot de passe
+指挥信息	Infos de commandement
+顶部提示	Astuces
+玩家信息	Infos du joueur
+玩法评分	Note du gameplay
+快捷选择目标	Selection rapide de cible
+玩法阶段	Phase de jeu
+状态提示	Alerte d'etat
+玩法提醒	Rappel de jeu
+玩法信息	Infos de jeu
+击杀提示	Alerte de mise a mort
+吟唱条	Barre d'incantation
+进入第二战斗阶段:注意避开坚持到最后！	Phase 2 du combat : esquivez et tenez jusqu'au bout !
+创建角色	Creer un personnage
+输入昵称	Entrez un pseudo
+开始游戏	Commencer
+封禁至2022/4/25	Banni jusqu'au 2022/4/25
+名字是七个名字是七个名字是七个	Nom a sept caracteres
+在野外战斗的时候，粉色的波利通常会掉落生活技能的原材！	En combat sauvage, les Porings roses lachent souvent des materiaux de metier !
+世界频道	Canal Mondial
+世界	Monde
+收到99条新消息	99 nouveaux messages
+进入主战场	Aller au champ principal
+进入副战场	Aller au champ secondaire
+角色属性	Caracteristiques
+旗鼓相当的对手	Un rival de taille
+为碎星龙的降临祝贺！	Celebrons l'arrivee du Dragon Brise-Etoiles !
+挂机	Mode Auto
+高倍时间用尽	Temps bonus epuise
+1线	Canal 1
+超清	Ultra HD
+在宝箱中获得了神秘大奖	Grand prix mystere obtenu dans un coffre
+魔力药水道具名称	Potion de Mana
+成长手册	Manuel de progression
+变强	Renforcement
+艾卓弥单独	Nom de cible
+晚会即将开始	La soiree commence bientot
+快捡起地上的石头,砸向BOSS！	Ramassez les pierres au sol et visez le BOSS !
+<color=#fdab5b>物资运输</color>已开启\n请立即前往押送地图	<color=#fdab5b>Transport de ravitaillement</color> commence\\nRendez-vous vite sur la carte d'escorte
+取消挑战	Annuler le defi
+前往挑战	Aller au defi
+GM指令面板	Panneau de commandes GM
+请输入...	Entrez...
+执行	Executer
+<sprite name="icon_marquee"> <#e3c464>小鸡爱啄米:  </color>小学生，放学别走，刷喇叭，刷喇叭	<sprite name="icon_marquee"> <#e3c464>NomDuJoueur :  </color>Message d'annonce d'exemple, message d'annonce d'exemple
+传功	Mentorat
+自选页签页签	Onglet personnalise
+深渊巨龙<#ebd6a9>[boom!]	Dragon de l'Abime<#ebd6a9>[boom!]
+狂暴	Enrage
+快乐顶盾牛牛1	Taureau Bouclier Joyeux 1
+[主线]任务名字七个字	[Principal]Nom de quete
+照相机	Camera
+地下共和国首都	Capitale de la Republique souterraine
+击杀10个波利	Tuez 10 Porings
+第一章	Chapitre 1
+S1:自然之神的乐章	S1 : Melodie du Dieu de la Nature
+新功能	Nouvelle fonctionnalite
+赛季商店	Boutique de saison
+赛季结算	Bilan de saison
+默认方案	Plan par defaut
+ 合成&分解	Synthese & Decomposition
+已失效	Expire
+左键更多	Plus d'actions au clic gauche
+神秘小弓箭	Petit arc mysterieux
+海盗匕首	Dague de pirate
+系统菜单	Menu systeme
+排行	Classement
+反馈	Commentaires
+脱离卡死	Se liberer (anti-blocage)
+未开启	Verrouille
+摆摊	Boutique (etal)
+编辑模板名称	Modifier le nom du modele
+再想想	Reconsiderer
+在此输入你的模版名称	Entrez ici le nom de votre modele
+任务	Quetes
+系统语言	Langue du systeme
+省电	Mode eco
+角色	Personnage
+不得不承认，你的能力非常优秀！你的实力得到了认可，<#cc7629>接下来你可以选择进阶</color>的路线了有没有家人解答一下，不是从明天开始就七点下班了不得不承认	Je dois admettre, vos capacites sont excellentes ! Votre force est reconnue ; <#cc7629>vous pouvez maintenant choisir votre voie d'evolution</color>. Quelqu'un peut-il repondre, on ne finit pas a 19h des demain ? Je dois admettre
+继续	Continuer
+跳过	Passer
+聊天	Chat
+你给我点这里这里呀！点这里呀！点这里呀！点这里呀！点	Touchez ici, juste ici ! Touchez ici ! Touchez ici ! Touchez ici !
+刃魂共鸣	Resonance de l'Ame de Lame
+初心者	Novice
+可用技能点：	Points de competence :
+流派推荐加点	Build recommande
+瞄准射击	Tir vise
+锁定快捷栏技能	Verrouiller la barre de raccourcis
+新技能解锁	Nouvelle competence debloquee
+极速回复	Recuperation rapide
+前置技能：<color=#c27b47>特手无情 LV.2</color>	Competence requise : <color=#c27b47>Impact Impitoyable LV.2</color>
+该技能为<#c27b47><u>【霸体】</u></color>的进阶技能，加电后【霸体】将被替换为当前技能	Cette competence est l'evolution de <#c27b47><u>[Endurance]</u></color> ; une fois apprise, [Endurance] sera remplacee par cette competence
+该技能可放入技能队列	Cette competence peut etre placee dans la barre de competences
+技能已满级	Niveau maximum
+防御型	Defenseur
+永久提升生命回复速度每秒<#c27b47>0.1</color>%，最大生命<#c27b47>+10</color>	Augmente de facon permanente la regeneration de PV de <#c27b47>0.1</color>% par seconde, PV max <#c27b47>+10</color>
+吟唱时间：3.5s<#5E3711>（<#63A22B>1.5<#5E3711>+<#6E8BC8>0.8s</color>）	Incantation : 3.5s<#5E3711>(<#63A22B>1.5<#5E3711>+<#6E8BC8>0.8s</color>)
+冷却时间：1s	Recharge : 1s
+职业名称	Nom de la classe
+服务器名七个字	Nom du serveur
+巅峰等级	Niveau Parangon
+赛季料理	Cuisine de saison
+属性加点	Attribution des stats
+力量	Force
+长按可快速加点	Maintenez pour attribuer rapidement
+力量Str	Force
+方案名字最长八字	Nom du plan (8 caracteres max)
+道具名称x99	Nom d'objet x99
+神圣祝福 <color=#ff993f>Lv.6</color>\n<color=#ff993f>玩家名字七个字</color>的队伍<color=#ff993f>首通激活</color>	Benediction divine <color=#ff993f>Nv.6</color>\\nL'equipe de <color=#ff993f>Nom du joueur</color> a <color=#ff993f>realise la premiere victoire</color>
+通用	General
+普隆普隆德德德	Prontera
+成员管理	Gestion des membres
+文本 配置	Configuration du texte
+元素	Element
+活动期间完成<color=#c27b47>残响养成任务</color>，可获得奖励！	Completez <color=#c27b47>les quetes d'Echo</color> pendant l'evenement pour obtenir des recompenses !
+活动期间完成<color=#c27b47>残响养成任务</color>，可领取丰富奖励！	Completez <color=#c27b47>les quetes d'Echo</color> pendant l'evenement pour de nombreuses recompenses !
+每日任务	Quete quotidienne
+累计任务	Quetes cumulees
+失落<size=50>的</size>宝藏	Tresor <size=50>perdu</size>
+完成所有任务得S级宠物四选一！	Terminez toutes les quetes pour choisir 1 familier de rang S parmi 4 !
+累计寻宝次数: 20	Chasses au tresor totales : 20
+宝图合成	Synthese de cartes au tresor
+前往挖宝	Aller a l'excavation
+武器附魔（1/2）	Enchantement d'arme (1/2)
+累计登录游戏20	Connexions totales : 20
+待达成	A accomplir
+在活动期间完成充能目标,进度条达成即可进入奇幻美妙新世界.	Atteignez l'objectif de charge pendant l'evenement. Remplissez la barre pour entrer dans un monde merveilleux.
+降临倒计时: <sprite name="season_num_6">天	Arrivee dans : <sprite name="season_num_6"> jours
+公会贡献排行	Classement des contributions de guilde
+点击前往查看	Touchez pour voir
+累计全服总充能：<size=#32><color=#d385f5>5555</color></size>	Charge totale du serveur : <size=#32><color=#d385f5>5555</color></size>
+贡献商店	Boutique de contribution
+活动描述文本活动描述文本。有可能超过两行。\n	Texte de description d'evenement. Peut depasser deux lignes.\\n
+活动期间完成任务，可获得奖励！	Completez des quetes pendant l'evenement pour obtenir des recompenses !
+神之境界·无复活速通	Royaume des Dieux · Speedrun sans resurrection
+06天18小时后结算	Bilan dans 06 j 18 h
+挑战奖励-伊尔玛塔	Recompenses de defi - Ilmatar
+玩家自己七个字	Votre nom
+查看排行	Voir le classement
+挑战神之境界普通难度，且未使用赞美职业复活技能通关，活动结算时将按最短通关时间排名发奖。	Terminez le Royaume des Dieux en difficulte Normale sans utiliser la resurrection du Pretre Louange. Les recompenses seront classees selon le temps de victoire le plus court lors du bilan.
+未挑战	Non defie
+活动描述文本活动描述文本。有可能超过两行活动期间完成任务	Texte de description d'evenement. Peut depasser deux lignes. Completez des quetes pendant l'evenement
+获取音符	Obtenir des notes
+章节奖励	Recompense de chapitre
+星弦织世之歌	Chant du Monde Tisse d'Etoiles
+获得音符	Notes obtenues
+拖动音符或点击可点亮音符进行解锁	Glissez ou touchez les notes pour les allumer et les deverrouiller
+乐章任务名称 	Nom de quete du Mouvement
+前往任务	Aller a la quete
+小标题	Sous-titre
+吉芬森林	Foret de Geffen
+王城	Capitale royale
+自动发送弹幕	Commentaires auto
+不显示时间	Ne pas afficher l'heure
+装扮详情	Details de la tenue
+名片装扮名称	Nom du style de carte de profil
+永久激活	Active a vie
+穿戴	Equiper
+已穿戴	Equipe
+通用技能	Competences generales
+技能队列	Barre de competences
+拖动左侧技能至技能阵列	Glissez les competences de gauche vers la barre
+本文本	Texte
+<color=#e3c464>角色中：</color>1	<color=#e3c464>Personnages :</color>1
+目前还没有找到当事人	Aucune personne trouvee pour l'instant
+目标：	Objectif :
+服务器多语言几个字不可控	Nom du serveur (longueur variable)
+已达成<#c27b47>155</color></size>个成就	<#c27b47>155</color></size> succes obtenus
+2022/02/25冒险开始，至今<#c27b47>300</color></size>天	L'aventure a commence le 2022/02/25, il y a <#c27b47>300</color></size> jours
+总成就升级	Amelioration des succes
+成就名称	Nom du succes
+点击空白处跳过	Touchez l'espace vide pour passer
+成就名称升级	Succes ameliore
+已达成<#c27b47>155</color>/个成就	Succes obtenus : <#c27b47>155</color>/
+成就名称全球最长放屁大王长度不可控	Nom de succes a longueur imprevisible
+相成就达成描述相关成就达成描述<#cc762a>重要字颜色突出</color>相关成就达成成就达成描述相关成就达成描述相关成就达成描述相关	Texte de succes obtenu, <#cc762a>texte important en couleur</color>, texte de succes obtenu, texte de succes obtenu
+已完成	Termine
+成长课堂	Progression
+钻石冒险者	Aventurier de Diamant
+晋升还需要达成<color=#ff993f>10</color>个指标	<color=#ff993f>10</color> objectifs restants pour la promotion
+成长课程表	Programme de progression
+角色基础	Bases du personnage
+综合达成度：<color=#c27b47>67%</color>	Progression globale : <color=#c27b47>67%</color>
+下一段位：80% 	Prochain rang : 80%
+信息确认弹窗	Fenetre de confirmation
+黄金冒险者	Aventurier d'Or
+当前头衔	Titre actuel
+大标题名字	Titre principal
+获得资源	Obtenir des ressources
+前往提升	Aller a l'amelioration
+青铜	Bronze
+段位奖励	Recompense de rang
+附魔石	Pierre d'enchantement
+当前拥有：84	Possede : 84
+每日活跃	Activite quotidienne
+55级解锁	Se deverrouille au Nv. 55
+周一至周五20:00~20:30	Lun-Ven 20:00~20:30
+物理攻击+	ATQ physique+
+短剑	Dague
+卸载	Desequiper
+神术榜第4	Rang divin #4
+神术榜第3	Rang divin #3
+当前可选	Disponible
+哥布林首领假面	Masque du Chef Gobelin
+外观套装	Ensemble de tenue
+时尚度<color=#E88B3B>+200</color>	Cote style <color=#E88B3B>+200</color>
+表情动作视频	Video d'emote
+总计：试穿<color=#ff993f> 3 </color>件	Total : <color=#ff993f> 3 </color> articles essayes
+奇迹，生长，	Miracle, croissance,
+请输入内容	Entrez du texte
+玩家推荐	Recommandations des joueurs
+套装名称	Nom de l'ensemble
+问鼎专属	Exclusif Champion
+物品	Objet
+限购:555	Limite : 555
+用于兑换	Sert a l'echange
+物品名称七个字	Nom d'objet
+问鼎	Champion
+霸业限定	Exclusif Domination
+神术图腾名称	Nom du totem divin
+合成稀有宝箱	Fabriquer un coffre rare
+誓之结晶	Cristal du Serment
+憾之结晶	Cristal du Regret
+惑之结晶	Cristal de la Confusion
+悦之结晶	Cristal de la Joie
+痛之结晶	Cristal de la Douleur
+前往记忆中的地点打开，获取美好的会议，活动中可以上传到社区并@官方账号，产于报名，优胜者可以获得不错的奖励，	Ouvrez-le a l'endroit dont vous vous souvenez pour revivre de beaux moments. Partagez-le dans la communaute en mentionnant le compte officiel pour participer ; les gagnants obtiendront de belles recompenses.
+新赛季奖励	Recompenses de la nouvelle saison
+累计合成	Syntheses totales
+集齐结晶可合成宝箱	Rassemblez tous les Cristaux pour fabriquer un coffre.
+未来赠礼将在下赛季开始后可以开启	Le Cadeau du futur pourra etre ouvert au debut de la prochaine saison
+点击任意位置跳过动画	Touchez n'importe ou pour passer l'animation
+当前任务	Quete actuelle
+可接任务	Quetes disponibles
+<#C9726A>[主线] </color>第七章·当前任务七个字 2/5	<#C9726A>[Principal] </color>Chap. 7 · Quete actuelle 2/5
+追踪任务	Suivre la quete
+自然之神的乐章   2025.6.20～2025.9.28	Melodie du Dieu de la Nature   2025.6.20~2025.9.28
+完成以下目标	Atteignez les objectifs suivants
+获得奖励	Recompenses
+接取	Accepter
+放弃任务	Abandonner la quete
+<#ec8c2f>[主线]</color>任务名	<#ec8c2f>[Principal]</color>Nom de quete
+击杀10只小狼	Tuez 10 louveteaux
+总伤害  1500M (46.1M/S)	Degats totaux  1500M (46.1M/S)
+用时  00:09:12	Temps  00:09:12
+玩家玩家玩家	Nom du joueur
+伤害	Degats
+本场统计	Stats du match
+邮箱	Courrier
+商店中心	Centre commercial
+商店中西门你给我等着，我会一直盯着你，直到永远。具体是多 远，我也不知道……但是你记住，别管记住什么，你给我记住。	Texte de courrier d'exemple. Texte de courrier d'exemple ici. Texte de courrier d'exemple, ici et la aussi.
+全部删除	Tout supprimer
+五人挑战	Defi a 5 joueurs
+开麦	Activer le micro
+英杰V	Heros V
+战力要求:	Puissance requise :
+等级要求:	Niveau requis :
+生命值	PV
+衣橱	Garde-robe
+上马	Monter
+方案	Plan
+头部	Tete
+名人堂	Temple de la renommee
+时尚度	Cote style
+时空漫游者头饰	Coiffe du Voyageur temporel
+时尚度+1	Cote style +1
+特技.技能名称	Prouesse.Nom de competence
+嘴饰	Accessoire buccal
+神圣祝福 <color=#c27b47>Lv.6</color><color=#c27b47>玩家名字七个字</color>的队伍	Benediction divine <color=#c27b47>Nv.6</color> - equipe de <color=#c27b47>Nom du joueur</color>
+功能类	Fonctions
+无有效目标	Aucune cible valide
+长剑重击 is on cooldown.	Frappe lourde d'epee est en recharge.
+已获得参赛资格	Qualifie
+我的公会	Ma guilde
+确认前往	Confirmer le deplacement
+已选择卡卡利科村	Village de Kakariko selectionne
+界律沙盘	Bac a sable des Lois
+据点战 - 开启	Guerre de Place forte - Ouvert
+XX 小时 XX 分后开启	Ouverture dans XX h XX min
+州府山脉	Monts de la Capitale
+公会名字几个字	Nom de la guilde
+争夺资格竞拍中	Encheres en cours
+王国北部	Nord du Royaume
+沙漠边缘	Lisiere du Desert
+官方推荐按键	Touches recommandees
+怪物名字七个字	Nom du monstre
+怪物掉落：	Butin du monstre :
+前往魔物处	Aller au monstre
+隐藏聊天	Masquer le chat
+PC怀旧	PC Classique
+适合熟悉RO Online的玩家	Pour les joueurs familiarises avec RO Online
+点击地面移动	Clic au sol pour se deplacer
+索敌方式	Mode de ciblage
+开发中，敬请期待	En developpement, a venir
+后续可在“设置-基础-PC模式”中切换模式	Vous pourrez changer de mode dans "Parametres - Bases - Mode PC"
+选择模式	Choisir le mode
+cg字幕，ui层显示逻辑走导演配置，Lorem ipsum dolor sit amet, propriae incorrupte, nam ei harum dignissim. Eu prima nemore petentium mei. 	Sous-titres CG ; l'affichage UI suit la configuration du realisateur. Lorem ipsum dolor sit amet, propriae incorrupte, nam ei harum dignissim. Eu prima nemore petentium mei.
+5秒后不可跳过剧情	La scene ne peut plus etre passee apres 5 s
+再来一次	Reessayer
+再试一次	Reessayer
+清除记录	Effacer l'historique
+无称号	Sans titre
+免费复活次数: 9/10	Resurrections gratuites : 9/10
+C点复活	Resurrection au point C
+普隆德拉	Prontera
+苍蝇翅膀	Aile de mouche
+世界地图	Carte du monde
+魔物	Monstre
+存在可分配的技能点	Des points de competence sont disponibles
+查看所属套装	Voir l'ensemble
+下赛季	Prochaine saison
+七日签到	Connexion 7 jours
+功能预告	Apercu des fonctions
+自然之神的乐章·上	Melodie du Dieu de la Nature · Partie 1
+距离本次活动结束还有32天5时	Fin de l'evenement dans 32 j 5 h
+往迹之章	Chapitre des Passes
+回报率	Taux de retour
+织录等级	Niveau de Chronique
+购买等级	Acheter des niveaux
+午夜暗灵戴德雷	Spectre de Minuit Daedre
+典藏通行证10级奖励	Recompenses Passe Premium Nv. 10
+解锁通行证	Deverrouiller le Passe
+典藏权益	Avantages Premium
+赠送好友	Offrir a un ami
+图鉴解锁	Codex deverrouille
+魔物<#c27b47>波利名称</color>可激活	Le monstre <#c27b47>Poring</color> peut etre active
+图鉴	Codex
+入门收藏家	Collectionneur debutant
+阅历值达到500解锁	Se deverrouille a 500 points d'experience
+图鉴点:	Points de codex :
+魔物名字	Nom du monstre
+防御型防御型	Defenseur Defenseur
+掉落奖励	Recompenses de butin
+出没场所	Habitat
+搜集进度：<color=#C26B47>34</color>/80	Collecte : <color=#C26B47>34</color>/80
+点击搜索	Touchez pour rechercher
+待开启	Verrouille
+地图名字	Nom de la carte
+奥克兽人	Orc
+物理攻击提升15%	ATQ physique +15%
+综合榜	General
+狂击	Frappe
+Prerequisite Skill <color=#cc762a>狂击 Lv.5 </color>	Competence requise <color=#cc762a>Frappe Nv.5 </color>
+魔法師	Mage
+GVE龙淳岛活动-<#EC8C2F>困难</color>挑战已 开启，速度共斗巨龙！	Evenement GVE Ile du Dragon : defi <#EC8C2F>Difficile</color> ouvert, affrontez le dragon ensemble !
+NPC说了话，你才说了啥两行行啥两行NPC说了话你才说了啥两行行啥两行呢？每次都出现会不会烦每次行行行行出现会不会烦行行行出	Le PNJ a parle, et vous, qu'avez-vous dit ? Deux lignes. Le PNJ a parle, qu'avez-vous dit ? N'est-ce pas lassant de l'afficher a chaque fois ?
+任务描述描述描述只能两行行抄抄潮大大大能显示任务描述描述描述只能两行行抄抄潮大大大能显示任务描述描述	Texte de quete d'exemple. Seules deux lignes s'affichent. Texte de quete d'exemple.
+剩余6天19小时	Reste 6 j 19 h
+本文本描本文本描本文本描本文本本文本描本文本	Texte d'exemple, texte d'exemple, texte d'exemple
+物品名称名称名称物品名称名称名称(<color=#63a22b>5</color>/5)	Nom d'objet Nom d'objet (<color=#63a22b>5</color>/5)
+挑战奖励-弥尔寇	Recompenses de defi - Mirko
+星弦织世之歌简单介绍巴啦啦巴啦啦预留多语言大概可能会换行	Bref apercu du Chant du Monde Tisse d'Etoiles, texte d'exemple, peut passer a la ligne
+相关的装扮描述相关的，装扮描述相 关的装扮描述 ，相关的装扮,描述相 关的装扮描述，相关的装扮描述相关 的装扮描述相关的装扮，	Description de tenue d'exemple. Description de tenue, description de tenue d'exemple, description de tenue.
+任务描述任务描述任务描述任务描述任务描 述任务描述任务描述任务	Description de quete d'exemple. Description de quete d'exemple.
+海盗匕	Dague de pirate
+任务描v茨之王!策划配置任述文本,通过挑战,成为霍格划配置任务描述文本,通过挑战成为霍格沃茨之王!策划配置任述文本,通过挑战成任务描v茨之王!策划配置任述文本,通过挑战,成为霍格划配置任务描述文本,通过挑战成为霍格沃茨之王!策划配置任述文本,	Texte de quete d'exemple. Relevez le defi et devenez le Roi du Chateau ! Texte de quete d'exemple.
+加入公会后,可以获得公会贡献红包、 每周工资等福利,也可以参与晚间活动 获得丰厚奖Lorem ipsum dolor sit 	Rejoignez une guilde pour beneficier de bonus : contributions, salaire hebdomadaire, soirees et recompenses.
+卡牌属性	Proprietes de la carte
+普通卡片收藏数量：<color=#63A22B>34</color>/80	Cartes normales collectees : <color=#63A22B>34</color>/80

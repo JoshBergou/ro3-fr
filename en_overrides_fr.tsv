@@ -1,8 +1,5 @@
-# English text the client already ships in English, replaced as drawn (Ro3Loc.MapFrom). "client text\tour text".
-# Loading-screen tips (LoadingInfoConfig 4 / 5 -> Localization 10460000000 with @{1}=3, 10460000001).
 Welcome to RO Ragnarok Online 3!	Welcome to Ragnarok Online 3!
 Goodbye, imitators! Only the real RO can fight!	Adventure awaits across Rune-Midgard!
-# Auction list cell (PUBLIC lot): the shipped sentence overflows the cell on both sides.
 Fixed price purchases will become available after the listing period ends.	Buyout opens when the listing ends.
 Confirm	Confirmer
 Cancel	Annuler
@@ -37,7 +34,7 @@ Function locked	Fonction verrouillee
 Do not remind again	Ne plus rappeler
 Back	Retour
 Obtained ${1} X ${2}	Obtention de ${1} X ${2}
-Protocol mismatch. Please use the corresponding server version, or update both the client and server to the latest version!\nClient protocol:${1} \nServer protocol:${2}\n\n Click Go to continue playing	Incompatibilite de protocole. Veuillez utiliser la version du serveur correspondante ou mettre a jour le client et le serveur !\nProtocole client : ${1} \nProtocole serveur : ${2}\n\n Cliquez sur Go pour continuer.
+Protocol mismatch. Please use the corresponding server version, or update both the client and server to the latest version!\\nClient protocol:${1} \\nServer protocol:${2}\\n\\n Click Go to continue playing	Incompatibilite de protocole. Veuillez utiliser la version du serveur correspondante ou mettre a jour le client et le serveur !\\nProtocole client : ${1} \\nProtocole serveur : ${2}\\n\\n Cliquez sur Go pour continuer.
 Monday	Lundi
 Tuesday	Mardi
 Wednesday	Mercredi
@@ -352,7 +349,7 @@ Remove	Retirer
 Insert	Inserer
 Replace	Remplacer
 Tap to activate when the prerequisite Star reaches Max level	Appuyez pour activer lorsque l'Etoile prerequise est au niveau max
-Resetting points will reset this Star and all subsequent Stars and automatically unequip their Star Cores\nContinue? (<color=#cc762a>${1}</color> Astral Points will be refunded)	La reinitialisation des points reinitialisera cette Etoile et toutes les suivantes, et retirera automatiquement leurs Noyaux Stellaires\nContinuer ? (<color=#cc762a>${1}</color> Points Astraux seront rembourses)
+Resetting points will reset this Star and all subsequent Stars and automatically unequip their Star Cores\\nContinue? (<color=#cc762a>${1}</color> Astral Points will be refunded)	La reinitialisation des points reinitialisera cette Etoile et toutes les suivantes, et retirera automatiquement leurs Noyaux Stellaires\\nContinuer ? (<color=#cc762a>${1}</color> Points Astraux seront rembourses)
 Insufficient points in the prerequisite Constellation. This Constellation's attributes are inactive.	Points insuffisants dans la Constellation prerequise. Les attributs de cette Constellation sont inactifs.
 Star Core List	Liste des Noyaux Stellaires
 No attributes	Aucun attribut
@@ -362,8 +359,8 @@ No Star Cores in your Backpack	Aucun Noyau Stellaire dans votre sac
 No Stars can be reverted	Aucune Etoile ne peut etre annulee
 Can be unlocked after activating all Stars in the prerequisite Constellation	Se debloque apres avoir active toutes les Etoiles de la Constellation prerequise
 No other Star Cores in your Backpack	Aucun autre Noyau Stellaire dans votre sac
-Resetting points will reset this Star and all subsequent Stars and automatically unequip their Star Cores\nContinue? (<color=#cc762a>${1}</color> Astral Points will be refunded)\n<color=#da3838>This will deactivate the attributes of subsequent Constellations</color>	La reinitialisation des points reinitialisera cette Etoile et toutes les suivantes, et retirera automatiquement leurs Noyaux Stellaires\nContinuer ? (<color=#cc762a>${1}</color> Points Astraux seront rembourses)\n<color=#da3838>Cela desactivera les attributs des Constellations suivantes</color>
-This will reset all Stars in every Constellation and automatically unequip their Star Cores\nContinue? (<color=#cc762a>${1}</color> Astral Points will be refunded)	Cela reinitialisera toutes les Etoiles de toutes les Constellations et retirera automatiquement leurs Noyaux Stellaires\nContinuer ? (<color=#cc762a>${1}</color> Points Astraux seront rembourses)
+Resetting points will reset this Star and all subsequent Stars and automatically unequip their Star Cores\\nContinue? (<color=#cc762a>${1}</color> Astral Points will be refunded)\\n<color=#da3838>This will deactivate the attributes of subsequent Constellations</color>	La reinitialisation des points reinitialisera cette Etoile et toutes les suivantes, et retirera automatiquement leurs Noyaux Stellaires\\nContinuer ? (<color=#cc762a>${1}</color> Points Astraux seront rembourses)\\n<color=#da3838>Cela desactivera les attributs des Constellations suivantes</color>
+This will reset all Stars in every Constellation and automatically unequip their Star Cores\\nContinue? (<color=#cc762a>${1}</color> Astral Points will be refunded)	Cela reinitialisera toutes les Etoiles de toutes les Constellations et retirera automatiquement leurs Noyaux Stellaires\\nContinuer ? (<color=#cc762a>${1}</color> Points Astraux seront rembourses)
 Current Paragon Level: ${1}	Niveau Parangon actuel : ${1}
 Extra World Paragon Level bonus: ${1}%	Bonus supplementaire du Niveau Parangon Mondial : ${1}%
 Complete quests and Kill monsters to earn EXP. Star Deity Level and constellation data will reset between Seasons.	Accomplissez des quetes et tuez des monstres pour gagner de l'EXP. Le Niveau Astral et les donnees de Constellation seront reinitialises entre les saisons.
@@ -409,8 +406,8 @@ After reaching Refinement +${1}, failure will not reduce it below +${2}	Apres le
 Blessed Refinement will not decrease the refinement level	Le raffinement beni ne fera pas baisser le niveau de raffinement
 Refinement Lv.${1}	Raffinement Niv.${1}
 Off-hand equipment does not inherit refinement attributes	L'equipement de la main gauche n'herite pas des attributs de raffinement
-1. Refinement applies to equipment slots only. Changing equipment does not affect refinement bonuses.\n2. Slots can still be refined when no equipment is worn, but refinement bonuses only take effect when equipment is equipped.\n3. The maximum Refine Level is equal to the character's Current Level.\n4. Refining all equipment slots to the specified level activates Resonance stats. The corresponding bonuses only take effect when equipment is equipped.	1. Le raffinement s'applique uniquement aux emplacements d'equipement. Changer d'equipement n'affecte pas les bonus de raffinement.\n2. Vous pouvez raffiner un emplacement meme sans equipement, mais les bonus ne s'activent qu'une fois l'equipement porte.\n3. Le niveau de raffinement maximal est egal au niveau actuel du personnage.\n4. Raffiner tous les emplacements a un niveau specifique active les statistiques de Resonance. Les bonus correspondants ne prennent effet que si l'equipement est porte.
-1.Each Refine Level in Equipment Refining has a fixed success rate.\n2.Refining may fail. If it does, the Refine Level may decrease by 1.\n3.Failed refining attempts or level decreases grant Luck. Consecutive level decreases grant more bonus Luck.\n4.At a safe Refine Level, failed refining attempts will neither decrease the Refine Level nor grant Luck. Safe Refine Levels: 4/7/10/13/16/19/22/25.\n5.When using Blessed Ore, failed refining attempts will not decrease the Refine Level. Legend Ore increases the refining success rate and prevents the Refine Level from decreasing upon failure.	1. Chaque niveau de raffinement a un taux de reussite fixe.\n2. Le raffinement peut echouer. En cas d'echec, le niveau peut diminuer de 1.\n3. Les tentatives echouees ou les baisses de niveau accordent de la Chance. Les baisses consecutives accordent plus de Chance bonus.\n4. A un niveau de raffinement sur, un echec ne fera ni baisser le niveau ni accorder de Chance. Niveaux surs : 4/7/10/13/16/19/22/25.\n5. Avec un Minerai Beni, les echecs ne font pas baisser le niveau. Le Minerai de Legende augmente le taux de reussite et empeche la baisse de niveau en cas d'echec.
+1. Refinement applies to equipment slots only. Changing equipment does not affect refinement bonuses.\\n2. Slots can still be refined when no equipment is worn, but refinement bonuses only take effect when equipment is equipped.\\n3. The maximum Refine Level is equal to the character's Current Level.\\n4. Refining all equipment slots to the specified level activates Resonance stats. The corresponding bonuses only take effect when equipment is equipped.	1. Le raffinement s'applique uniquement aux emplacements d'equipement. Changer d'equipement n'affecte pas les bonus de raffinement.\\n2. Vous pouvez raffiner un emplacement meme sans equipement, mais les bonus ne s'activent qu'une fois l'equipement porte.\\n3. Le niveau de raffinement maximal est egal au niveau actuel du personnage.\\n4. Raffiner tous les emplacements a un niveau specifique active les statistiques de Resonance. Les bonus correspondants ne prennent effet que si l'equipement est porte.
+1.Each Refine Level in Equipment Refining has a fixed success rate.\\n2.Refining may fail. If it does, the Refine Level may decrease by 1.\\n3.Failed refining attempts or level decreases grant Luck. Consecutive level decreases grant more bonus Luck.\\n4.At a safe Refine Level, failed refining attempts will neither decrease the Refine Level nor grant Luck. Safe Refine Levels: 4/7/10/13/16/19/22/25.\\n5.When using Blessed Ore, failed refining attempts will not decrease the Refine Level. Legend Ore increases the refining success rate and prevents the Refine Level from decreasing upon failure.	1. Chaque niveau de raffinement a un taux de reussite fixe.\\n2. Le raffinement peut echouer. En cas d'echec, le niveau peut diminuer de 1.\\n3. Les tentatives echouees ou les baisses de niveau accordent de la Chance. Les baisses consecutives accordent plus de Chance bonus.\\n4. A un niveau de raffinement sur, un echec ne fera ni baisser le niveau ni accorder de Chance. Niveaux surs : 4/7/10/13/16/19/22/25.\\n5. Avec un Minerai Beni, les echecs ne font pas baisser le niveau. Le Minerai de Legende augmente le taux de reussite et empeche la baisse de niveau en cas d'echec.
 Refinement Successful	Raffinement reussi
 Refinement Failed	Echec du raffinement
 Equipment Upgrade	Amelioration d'equipement
@@ -433,7 +430,7 @@ Reinforcement level	Niveau d'amelioration
 Current Enhance Level Cap: ${1}	Plafond actuel du niveau d'amelioration : ${1}
 Enhance Lv.${1}	Amelioration Niv.${1}
 Off-hand slots do not inherit Enhance attributes.	Les emplacements de la main gauche n'heritent pas des attributs d'amelioration.
-1. Enhance applies only to equipment slots. Changing equipment does not affect its bonuses.\n2. You can still Enhance a slot when no equipment is equipped, but the bonuses only take effect once equipment is equipped in that slot.\n3. The maximum Reinforcement level is your character's Current Level.\n4. When you Enhance all equipment slots to the specified level, Resonance stats will be activated. You must have equipment equipped in those slots to receive the corresponding bonuses.	1. L'amelioration s'applique uniquement aux emplacements. Changer d'equipement n'affecte pas ses bonus.\n2. Vous pouvez ameliorer un emplacement sans equipement, mais les bonus ne prennent effet qu'une fois equipe.\n3. Le niveau d'amelioration maximal est le niveau actuel de votre personnage.\n4. Ameliorer tous les emplacements au niveau specifie active les stats de Resonance. Vous devez avoir un equipement equipe pour recevoir les bonus correspondants.
+1. Enhance applies only to equipment slots. Changing equipment does not affect its bonuses.\\n2. You can still Enhance a slot when no equipment is equipped, but the bonuses only take effect once equipment is equipped in that slot.\\n3. The maximum Reinforcement level is your character's Current Level.\\n4. When you Enhance all equipment slots to the specified level, Resonance stats will be activated. You must have equipment equipped in those slots to receive the corresponding bonuses.	1. L'amelioration s'applique uniquement aux emplacements. Changer d'equipement n'affecte pas ses bonus.\\n2. Vous pouvez ameliorer un emplacement sans equipement, mais les bonus ne prennent effet qu'une fois equipe.\\n3. Le niveau d'amelioration maximal est le niveau actuel de votre personnage.\\n4. Ameliorer tous les emplacements au niveau specifie active les stats de Resonance. Vous devez avoir un equipement equipe pour recevoir les bonus correspondants.
 Enhancement Successful	Amelioration reussie
 Left Accessory Slot	Emplacement accessoire gauche
 Right Accessory Slot	Emplacement accessoire droit
@@ -496,13 +493,13 @@ Claim	Reclamer
 Attachments:	Pieces jointes :
 Mail Storage Limit: <color=#FA983A>${1}</color>/${2}	Limite de stockage du courrier : <color=#FA983A>${1}</color>/${2}
 Mail Info	Infos courrier
-1. Mail is divided into System Mail and Guild Mail, which unlock at different levels.\n2. System Mail and Guild Mail have separate storage limits. Mail exceeding these limits cannot be received, so Adventurers should clear out mail regularly.\n3. Mail with attachments can only be deleted after the attachments have been claimed.\n4. Each mail has an expiration date. Expired mail is automatically deleted, so be sure to read it and claim its attachments in time.	1. Le courrier est divise en Courrier Systeme et Courrier de Guilde, qui se debloquent a differents niveaux.\n2. Ils ont des limites de stockage separees. Le courrier depassant ces limites ne peut pas etre recu, alors les Aventuriers doivent faire le tri regulierement.\n3. Le courrier avec pieces jointes ne peut etre supprime qu'apres avoir reclame celles-ci.\n4. Chaque courrier a une date d'expiration. Le courrier expire est automatiquement supprime, alors assurez-vous de le lire et de reclamer ses pieces jointes a temps.
+1. Mail is divided into System Mail and Guild Mail, which unlock at different levels.\\n2. System Mail and Guild Mail have separate storage limits. Mail exceeding these limits cannot be received, so Adventurers should clear out mail regularly.\\n3. Mail with attachments can only be deleted after the attachments have been claimed.\\n4. Each mail has an expiration date. Expired mail is automatically deleted, so be sure to read it and claim its attachments in time.	1. Le courrier est divise en Courrier Systeme et Courrier de Guilde, qui se debloquent a differents niveaux.\\n2. Ils ont des limites de stockage separees. Le courrier depassant ces limites ne peut pas etre recu, alors les Aventuriers doivent faire le tri regulierement.\\n3. Le courrier avec pieces jointes ne peut etre supprime qu'apres avoir reclame celles-ci.\\n4. Chaque courrier a une date d'expiration. Le courrier expire est automatiquement supprime, alors assurez-vous de le lire et de reclamer ses pieces jointes a temps.
 Your mailbox is almost full. Clear out some mail soon~	Votre boite aux lettres est presque pleine. Pensez a faire le tri~
 Your mailbox is full and cannot receive new mail. Clear out some mail.	Votre boite aux lettres est pleine et ne peut pas recevoir de nouveaux courriers. Veuillez faire le tri.
 [Mail ${1}]	[Courrier ${1}]
 Expires in ${1} hr.	Expire dans ${1} h.
 Expires in ${1} min.	Expire dans ${1} min.
-Hey, Adventurer.\nI'm the programmer who stays up late fixing bugs every night. Your mail... was accidentally flung into a rift in space-time by a mysterious line of my code.\nKeep this quiet. Log In Again or contact Customer Support, and I'll secretly pull your mail back for you.\n\nA mysterious programmer who doesn't want to write an incident report	Salut, Aventurier.\nJe suis le programmeur qui reste eveille tard pour corriger des bugs chaque nuit. Ton courrier... a ete accidentellement projete dans une faille spatio-temporelle par une mysterieuse ligne de mon code.\nGarde ca pour toi. Reconnecte-toi ou contacte le support, et je te recupererai ton courrier en secret.\n\nUn programmeur mysterieux qui ne veut pas ecrire de rapport d'incident
+Hey, Adventurer.\\nI'm the programmer who stays up late fixing bugs every night. Your mail... was accidentally flung into a rift in space-time by a mysterious line of my code.\\nKeep this quiet. Log In Again or contact Customer Support, and I'll secretly pull your mail back for you.\\n\\nA mysterious programmer who doesn't want to write an incident report	Salut, Aventurier.\\nJe suis le programmeur qui reste eveille tard pour corriger des bugs chaque nuit. Ton courrier... a ete accidentellement projete dans une faille spatio-temporelle par une mysterieuse ligne de mon code.\\nGarde ca pour toi. Reconnecte-toi ou contacte le support, et je te recupererai ton courrier en secret.\\n\\nUn programmeur mysterieux qui ne veut pas ecrire de rapport d'incident
 A Letter Lost in Another Dimension	Une lettre perdue dans une autre dimension
 All Slots	Tous les emplacements
 All Qualities	Toutes les qualites
@@ -517,7 +514,7 @@ Recommended Price	Prix recommande
 Pending Listing	En attente de mise en vente
 Use the following items to unlock an inventory slot?	Utiliser les objets suivants pour debloquer un emplacement d'inventaire ?
 Listed successfully.	Mis en vente avec succes.
-To ensure fair play, improper Trade practices are prohibited (including offline transactions and transactions at abnormal prices intended to transfer Currency or items).\nImproper Trade practices may result in penalties including, but not limited to, suspension of the Trade Function or account bans.\nWe need your support to keep the game fair!	Pour garantir l'equite, les pratiques commerciales abusives sont interdites (transactions hors jeu, prix anormaux destines a transferer de la monnaie ou des objets).\nCes pratiques peuvent entrainer des sanctions, y compris la suspension de la fonction d'echange ou le bannissement.\nNous avons besoin de votre soutien pour preserver l'equite !
+To ensure fair play, improper Trade practices are prohibited (including offline transactions and transactions at abnormal prices intended to transfer Currency or items).\\nImproper Trade practices may result in penalties including, but not limited to, suspension of the Trade Function or account bans.\\nWe need your support to keep the game fair!	Pour garantir l'equite, les pratiques commerciales abusives sont interdites (transactions hors jeu, prix anormaux destines a transferer de la monnaie ou des objets).\\nCes pratiques peuvent entrainer des sanctions, y compris la suspension de la fonction d'echange ou le bannissement.\\nNous avons besoin de votre soutien pour preserver l'equite !
 Don't remind me again today	Ne plus rappeler aujourd'hui
 Under Review	En cours de revision
 Trade Successful. The item will be delivered by mail.	Echange reussi. L'objet sera livre par courrier.
@@ -549,7 +546,7 @@ This item has reached its listing limit.	Cet objet a atteint sa limite de mise e
 Select your offer item from the list on the right	Selectionnez l'objet a mettre en vente dans la liste de droite
 Sales History	Historique des ventes
 Shop Item Name	Nom de l'objet
-1. The Trade Exchange is the official platform for buying and selling items.\n2. Some rare items can be priced freely without restrictions.\n3. Rare items have a public listing period. They can only be traded once this period ends.\n4. After a successful purchase or sale, the item or proceeds will be sent by mail. Be sure to claim them promptly.\n5. You can follow items to check their sale status at any time.\n6. Listings remain active for a limited time. Unsold items will automatically be returned by mail when their listing expires.\n7. After an item is sold, Trade Tax will be deducted from the seller's proceeds. The applicable tax rate depends on the seller's total Trade amount This Week.	1. L'Hotel des ventes est la plateforme officielle d'achat et de vente d'objets.\n2. Certains objets rares peuvent etre fixes librement sans restriction.\n3. Les objets rares ont une periode de liste publique. Ils ne peuvent etre echanges qu'apres cette periode.\n4. Apres un achat ou une vente reussie, l'objet ou les gains seront envoyes par courrier. Reclamez-les rapidement.\n5. Vous pouvez suivre des objets pour verifier leur statut de vente a tout moment.\n6. Les annonces restent actives un temps limite. Les objets invendus seront automatiquement retournes par courrier a l'expiration.\n7. Apres la vente d'un objet, une Taxe de transaction sera deduite des gains du vendeur. Le taux applicable depend du montant total echange par le vendeur cette semaine.
+1. The Trade Exchange is the official platform for buying and selling items.\\n2. Some rare items can be priced freely without restrictions.\\n3. Rare items have a public listing period. They can only be traded once this period ends.\\n4. After a successful purchase or sale, the item or proceeds will be sent by mail. Be sure to claim them promptly.\\n5. You can follow items to check their sale status at any time.\\n6. Listings remain active for a limited time. Unsold items will automatically be returned by mail when their listing expires.\\n7. After an item is sold, Trade Tax will be deducted from the seller's proceeds. The applicable tax rate depends on the seller's total Trade amount This Week.	1. L'Hotel des ventes est la plateforme officielle d'achat et de vente d'objets.\\n2. Certains objets rares peuvent etre fixes librement sans restriction.\\n3. Les objets rares ont une periode de liste publique. Ils ne peuvent etre echanges qu'apres cette periode.\\n4. Apres un achat ou une vente reussie, l'objet ou les gains seront envoyes par courrier. Reclamez-les rapidement.\\n5. Vous pouvez suivre des objets pour verifier leur statut de vente a tout moment.\\n6. Les annonces restent actives un temps limite. Les objets invendus seront automatiquement retournes par courrier a l'expiration.\\n7. Apres la vente d'un objet, une Taxe de transaction sera deduite des gains du vendeur. Le taux applicable depend du montant total echange par le vendeur cette semaine.
 Time	Temps
 Cost	Cout
 Keep up to 20 Purchase History and Sales History entries. Updates may be delayed.	Conserve jusqu'a 20 entrees dans l'historique d'achats et de ventes. Les mises a jour peuvent etre retardees.
@@ -576,7 +573,7 @@ My Reputation	Ma reputation
 Current Reputation	Reputation actuelle
 Current minimum review time:	Temps de revision minimum actuel :
 The displayed review time varies based on the player's Reputation.	Le temps de revision affiche varie selon la reputation du joueur.
-Your daily Stall Trade activity is factored into your Reputation assessment.\nRaising your Reputation level shortens the item Trade review period.\nPlease follow the game's Trade rules and help maintain a fair, positive trading environment.	Votre activite quotidienne d'echange sur les etals est prise en compte dans l'evaluation de votre reputation.\nAmeliorer votre niveau de reputation raccourcit la periode de revision des echanges d'objets.\nVeuillez respecter les regles d'echange du jeu et contribuer a maintenir un environnement sain.
+Your daily Stall Trade activity is factored into your Reputation assessment.\\nRaising your Reputation level shortens the item Trade review period.\\nPlease follow the game's Trade rules and help maintain a fair, positive trading environment.	Votre activite quotidienne d'echange sur les etals est prise en compte dans l'evaluation de votre reputation.\\nAmeliorer votre niveau de reputation raccourcit la periode de revision des echanges d'objets.\\nVeuillez respecter les regles d'echange du jeu et contribuer a maintenir un environnement sain.
 Press and hold for details	Appuyez longuement pour les details
 The System has detected unusual Trade activity on your account. You cannot list items.	Le systeme a detecte une activite d'echange inhabituelle sur votre compte. Vous ne pouvez pas mettre d'objets en vente.
 Trade Details	Details de l'echange
@@ -584,9 +581,9 @@ Penalty Details	Details de la sanction
 Because you were found to have violated the System Trade Rules, we have frozen your <sprite name="item_3"><color=#cc762a> ${1}</color>  as bail.	Comme vous avez ete trouve en violation des regles d'echange, nous avons gele vos <sprite name="item_3"><color=#cc762a> ${1}</color>  comme caution.
 Consumable	Consommable
 Filter Options	Options de filtrage
-Violation time: ${1}-${2}-${3} ${4}.\nFreeze end time: ${1}-${2}-${3} ${4}.	Heure de la violation : ${1}-${2}-${3} ${4}.\nFin du gel : ${1}-${2}-${3} ${4}.
-Once the freeze ends, all frozen Diamonds will be returned to your mailbox.\nIf another violation occurs during the freeze period, the release date for all currently frozen Diamonds will be extended to the latest freeze end time.	Une fois le gel termine, tous les Diamants geles seront retournes dans votre boite aux lettres.\nEn cas de nouvelle violation pendant le gel, la date de deblocage de tous les Diamants geles sera prolongee jusqu'a la derniere date de fin de gel.
-Early Release Rules:\nThe release date for all currently frozen Diamonds will be extended to the latest release time.\nRecharge an additional <color=#cc762a>${1}</color> to release the recharge immediately.	Regles de deblocage anticipe :\nLa date de deblocage de tous les Diamants geles sera prolongee jusqu'a la derniere date de deblocage.\nRechargez un supplement de <color=#cc762a>${1}</color> pour debloquer immediatement la recharge.
+Violation time: ${1}-${2}-${3} ${4}.\\nFreeze end time: ${1}-${2}-${3} ${4}.	Heure de la violation : ${1}-${2}-${3} ${4}.\\nFin du gel : ${1}-${2}-${3} ${4}.
+Once the freeze ends, all frozen Diamonds will be returned to your mailbox.\\nIf another violation occurs during the freeze period, the release date for all currently frozen Diamonds will be extended to the latest freeze end time.	Une fois le gel termine, tous les Diamants geles seront retournes dans votre boite aux lettres.\\nEn cas de nouvelle violation pendant le gel, la date de deblocage de tous les Diamants geles sera prolongee jusqu'a la derniere date de fin de gel.
+Early Release Rules:\\nThe release date for all currently frozen Diamonds will be extended to the latest release time.\\nRecharge an additional <color=#cc762a>${1}</color> to release the recharge immediately.	Regles de deblocage anticipe :\\nLa date de deblocage de tous les Diamants geles sera prolongee jusqu'a la derniere date de deblocage.\\nRechargez un supplement de <color=#cc762a>${1}</color> pour debloquer immediatement la recharge.
 Bookmarked	Ajoute aux favoris
 Bookmark removed	Favori retire
 You've reached the follow limit and can't follow any more.	Vous avez atteint la limite de suivi et ne pouvez plus suivre d'autres objets.
@@ -607,7 +604,7 @@ Free	Gratuit
 Custom Price	Prix personnalise
 Update Price	Mettre a jour le prix
 No matching items found.	Aucun objet correspondant trouve.
-Your Reputation Score affects the review time.\nYour Reputation Score is updated daily at 5:00. Updates affect that day's review time.\nFollowing the rules helps maintain a good Reputation Score.	Votre score de reputation affecte le temps de revision.\nVotre score est mis a jour quotidiennement a 5h00. Cela affecte le temps de revision du jour.\nRespecter les regles aide a maintenir un bon score de reputation.
+Your Reputation Score affects the review time.\\nYour Reputation Score is updated daily at 5:00. Updates affect that day's review time.\\nFollowing the rules helps maintain a good Reputation Score.	Votre score de reputation affecte le temps de revision.\\nVotre score est mis a jour quotidiennement a 5h00. Cela affecte le temps de revision du jour.\\nRespecter les regles aide a maintenir un bon score de reputation.
 Equipment (Identified)	Equipement (Identifie)
 Equipment (Unidentified)	Equipement (Non identifie)
 All Classes	Toutes les classes
@@ -781,7 +778,7 @@ Sold out	Epuise
 Owned: ${1}	Possede : ${1}
 Remaining: ${1}	Restant : ${1}
 No matching results	Aucun resultat correspondant
-Delete search history?\nThis will permanently clear all search history and cannot be undone.	Supprimer l'historique de recherche ?\nCela effacera definitivement tout l'historique et sera irreversible.
+Delete search history?\\nThis will permanently clear all search history and cannot be undone.	Supprimer l'historique de recherche ?\\nCela effacera definitivement tout l'historique et sera irreversible.
 Purchase requirements not met	Conditions d'achat non remplies
 Daily Purchase Limit	Limite quotidienne
 Weekly Purchase Limit	Limite hebdomadaire
@@ -869,7 +866,7 @@ Cross-server Friends	Amis inter-serveur
 Create Group	Creer un groupe
 About Cross-server Friends	A propos des amis inter-serveur
 Select a contact on the left to start chatting	Selectionnez un contact a gauche pour commencer a discuter
-1.The continent of Prontera is never short of Adventurers, and helping one another is considered its highest virtue.\n2.You can add other Adventurers as friends through the game world, chat channels, rankings, and more.\n3.After sending a friend request, you must wait for the other player to accept before you become friends.\n4.Team up with friends to participate in activities and complete quests to earn Intimacy Points and raise your Intimacy Level.\n5.Once you reach the required Intimacy Level, you will receive bonus effects when teamed up together.\n6.Friends can also exchange gifts to increase their Intimacy Points.	1.Le continent de Prontera ne manque jamais d'Aventuriers, et s'entraider est considere comme sa plus haute vertu.\n2.Vous pouvez ajouter d'autres Aventuriers en tant qu'amis via le monde du jeu, les canaux de discussion, les classements, etc.\n3.Apres avoir envoye une demande d'ami, vous devez attendre que l'autre joueur l'accepte.\n4.Faites equipe avec des amis pour participer a des activites et accomplir des quetes afin de gagner des points d'intimite et d'augmenter votre niveau d'intimite.\n5.Une fois le niveau d'intimite requis atteint, vous recevrez des effets bonus lorsque vous ferez equipe ensemble.\n6.Les amis peuvent egalement s'echanger des cadeaux pour augmenter leurs points d'intimite.
+1.The continent of Prontera is never short of Adventurers, and helping one another is considered its highest virtue.\\n2.You can add other Adventurers as friends through the game world, chat channels, rankings, and more.\\n3.After sending a friend request, you must wait for the other player to accept before you become friends.\\n4.Team up with friends to participate in activities and complete quests to earn Intimacy Points and raise your Intimacy Level.\\n5.Once you reach the required Intimacy Level, you will receive bonus effects when teamed up together.\\n6.Friends can also exchange gifts to increase their Intimacy Points.	1.Le continent de Prontera ne manque jamais d'Aventuriers, et s'entraider est considere comme sa plus haute vertu.\\n2.Vous pouvez ajouter d'autres Aventuriers en tant qu'amis via le monde du jeu, les canaux de discussion, les classements, etc.\\n3.Apres avoir envoye une demande d'ami, vous devez attendre que l'autre joueur l'accepte.\\n4.Faites equipe avec des amis pour participer a des activites et accomplir des quetes afin de gagner des points d'intimite et d'augmenter votre niveau d'intimite.\\n5.Une fois le niveau d'intimite requis atteint, vous recevrez des effets bonus lorsque vous ferez equipe ensemble.\\n6.Les amis peuvent egalement s'echanger des cadeaux pour augmenter leurs points d'intimite.
 My Group Chats	Mes discussions de groupe
 Create Group Chat	Creer une discussion de groupe
 Group Host: ${1}	Hote du groupe : ${1}
@@ -947,7 +944,7 @@ Use Mount	Utiliser la monture
 ${1} hr ${2} min	${1} h ${2} min
 Lv. ${1}	Niv. ${1}
 Unavailable	Indisponible
-1. Activating a mount automatically grants its corresponding Style Points. Each mount grants Style Points only once.\n2. Style Points accumulate as you unlock more mounts. Your total Style Points will never decrease. Battle Mounts do not grant Style Points.	1. L'activation d'une monture accorde automatiquement ses Points de style. Chaque monture n'accorde des Points de style qu'une seule fois.\n2. Les Points de style s'accumulent a mesure que vous debloquez des montures. Votre total ne diminuera jamais. Les montures de combat n'accordent pas de Points de style.
+1. Activating a mount automatically grants its corresponding Style Points. Each mount grants Style Points only once.\\n2. Style Points accumulate as you unlock more mounts. Your total Style Points will never decrease. Battle Mounts do not grant Style Points.	1. L'activation d'une monture accorde automatiquement ses Points de style. Chaque monture n'accorde des Points de style qu'une seule fois.\\n2. Les Points de style s'accumulent a mesure que vous debloquez des montures. Votre total ne diminuera jamais. Les montures de combat n'accordent pas de Points de style.
 Please set a default mount before use.	Veuillez definir une monture par defaut avant utilisation.
 Mount Info	Infos monture
 No rewards available to claim.	Aucune recompense disponible a reclamer.
@@ -990,7 +987,7 @@ Remove this Member from the Group Chat?	Retirer ce membre de la discussion de gr
 Refreshing recommended friends is on cooldown	L'actualisation des amis recommandes est en recharge
 Cancel Close Friends Group Chat	Annuler la discussion de groupe d'amis proches
 ${1} received ${2} ${3} * ${4}	${1} a recu ${2} ${3} * ${4}
-1. After a gift is sent, both friends will gain the corresponding values.\n2. Popularity: The value gained by the gift recipient after receiving a gift.\n3. Affection: The value gained by the sender after sending a gift.\n4. Intimacy: The value gained by both the sender and recipient after a gift is sent.	1. Apres l'envoi d'un cadeau, les deux amis gagnent les valeurs correspondantes.\n2. Popularite : La valeur gagnee par le destinataire du cadeau.\n3. Affinite : La valeur gagnee par l'expediteur apres l'envoi d'un cadeau.\n4. Intimite : La valeur gagnee par l'expediteur et le destinataire apres l'envoi d'un cadeau.
+1. After a gift is sent, both friends will gain the corresponding values.\\n2. Popularity: The value gained by the gift recipient after receiving a gift.\\n3. Affection: The value gained by the sender after sending a gift.\\n4. Intimacy: The value gained by both the sender and recipient after a gift is sent.	1. Apres l'envoi d'un cadeau, les deux amis gagnent les valeurs correspondantes.\\n2. Popularite : La valeur gagnee par le destinataire du cadeau.\\n3. Affinite : La valeur gagnee par l'expediteur apres l'envoi d'un cadeau.\\n4. Intimite : La valeur gagnee par l'expediteur et le destinataire apres l'envoi d'un cadeau.
 Friends Info	Infos amis
 Intimacy Info	Infos intimite
 Group name has reached the character limit	Le nom du groupe a atteint la limite de caracteres
@@ -1003,7 +1000,7 @@ You	Vous
 Friend Chat	Discussion avec un ami
 Send Friend Gift	Offrir un cadeau a un ami
 Gifting Info	Infos cadeaux
-1. Gifts can only be sent between players who are friends with each other.\n2. The recipient must be Online to receive a gift.\n3. You can switch recipients on the gifting screen.\n4. Each gift grants different amounts of Intimacy and Affection. Once sent, both friends will receive the corresponding bonuses.\n5. Only premium gifts allow custom messages and trigger a flashy Entire Server Notification.	1. Les cadeaux ne peuvent etre envoyes qu'entre joueurs amis.\n2. Le destinataire doit etre en ligne pour recevoir un cadeau.\n3. Vous pouvez changer de destinataire sur l'ecran des cadeaux.\n4. Chaque cadeau accorde differentes quantites d'intimite et d'affinite. Une fois envoye, les deux amis recoivent les bonus correspondants.\n5. Seuls les cadeaux premium permettent des messages personnalises et declenchent une notification flamboyante sur tout le serveur.
+1. Gifts can only be sent between players who are friends with each other.\\n2. The recipient must be Online to receive a gift.\\n3. You can switch recipients on the gifting screen.\\n4. Each gift grants different amounts of Intimacy and Affection. Once sent, both friends will receive the corresponding bonuses.\\n5. Only premium gifts allow custom messages and trigger a flashy Entire Server Notification.	1. Les cadeaux ne peuvent etre envoyes qu'entre joueurs amis.\\n2. Le destinataire doit etre en ligne pour recevoir un cadeau.\\n3. Vous pouvez changer de destinataire sur l'ecran des cadeaux.\\n4. Chaque cadeau accorde differentes quantites d'intimite et d'affinite. Une fois envoye, les deux amis recoivent les bonus correspondants.\\n5. Seuls les cadeaux premium permettent des messages personnalises et declenchent une notification flamboyante sur tout le serveur.
 Similar Level	Niveau similaire
 Same Class	Meme classe
 Opposite-Gender Players	Joueurs du sexe oppose
@@ -1012,7 +1009,7 @@ Welcome ${1} to the Group Chat	Bienvenue a ${1} qui a rejoint la discussion de g
 ${1} left the Group Chat	${1} a quitte la discussion de groupe
 You've joined Group Chat ${1}. Say hello~	Vous avez rejoint la discussion de groupe ${1}. Venez dire bonjour~
 You must be friends before you can send gifts~	Vous devez etre amis avant de pouvoir offrir des cadeaux~
-1. Each player can have up to 50 Cross-server Friends.\n2. After a server merge, Cross-server Friends will automatically be added to My Friends.\n3. Cross-server Friends can team up for certain activities, but cannot send gifts.	1. Chaque joueur peut avoir jusqu'a 50 amis inter-serveur.\n2. Apres une fusion de serveurs, les amis inter-serveur seront automatiquement ajoutes a Mes amis.\n3. Les amis inter-serveur peuvent faire equipe pour certaines activites, mais ne peuvent pas s'envoyer de cadeaux.
+1. Each player can have up to 50 Cross-server Friends.\\n2. After a server merge, Cross-server Friends will automatically be added to My Friends.\\n3. Cross-server Friends can team up for certain activities, but cannot send gifts.	1. Chaque joueur peut avoir jusqu'a 50 amis inter-serveur.\\n2. Apres une fusion de serveurs, les amis inter-serveur seront automatiquement ajoutes a Mes amis.\\n3. Les amis inter-serveur peuvent faire equipe pour certaines activites, mais ne peuvent pas s'envoyer de cadeaux.
 Search Results:	Resultats de recherche :
 Player not found	Joueur introuvable
 This player has disabled the friend Function	Ce joueur a desactive la fonction d'amis
@@ -1042,7 +1039,7 @@ Group Chat Do Not Disturb	Ne pas deranger la discussion de groupe
 This Group Chat has been muted.	Cette discussion de groupe a ete mise en sourdine.
 Group Chat Name:	Nom de la discussion de groupe :
 You've already sent this player a friend request.	Vous avez deja envoye une demande a ce joueur.
-1. Rankings are updated in real time.\n2. For some rankings, click a column header to customize the sorting order.\n3. Settlement for the Battle Power Rankings occurs every Monday at 05:00, and ranking rewards are distributed.	1. Les classements sont mis a jour en temps reel.\n2. Pour certains classements, cliquez sur un en-tete de colonne pour personnaliser le tri.\n3. Le reglement du Classement de Puissance de Combat a lieu tous les lundis a 05h00, et les recompenses sont distribuees.
+1. Rankings are updated in real time.\\n2. For some rankings, click a column header to customize the sorting order.\\n3. Settlement for the Battle Power Rankings occurs every Monday at 05:00, and ranking rewards are distributed.	1. Les classements sont mis a jour en temps reel.\\n2. Pour certains classements, cliquez sur un en-tete de colonne pour personnaliser le tri.\\n3. Le reglement du Classement de Puissance de Combat a lieu tous les lundis a 05h00, et les recompenses sont distribuees.
 Top Ten Players	Top 10 des joueurs
 Full Rankings	Classements complets
 Player	Joueur
@@ -1108,7 +1105,7 @@ The team can only appoint ${1} deputy leaders. The maximum number of deputy lead
 Remove ${1} as Deputy Leader?	Retirer ${1} de son poste de Chef adjoint ?
 Only the Party Leader can change the party name.	Seul le Chef de groupe peut changer le nom du groupe.
 Only the raid leader can change the party name.	Seul le Chef de raid peut changer le nom du raid.
-Party members who defeat monsters together on the same field map receive Extra bonuses\n2-player party: Base EXP, Job EXP, and item drop rate +20%\n3-player party: Base EXP, Job EXP, and item drop rate +30%\n4-player party: Base EXP, Job EXP, and item drop rate +40%\n5-player party: Base EXP, Job EXP, and item drop rate +50%	Les membres du groupe qui tuent des monstres ensemble sur la meme carte de terrain recoivent des bonus supplementaires\nGroupe de 2 : EXP de Base, EXP de Metier et taux de butin +20%\nGroupe de 3 : EXP de Base, EXP de Metier et taux de butin +30%\nGroupe de 4 : EXP de Base, EXP de Metier et taux de butin +40%\nGroupe de 5 : EXP de Base, EXP de Metier et taux de butin +50%
+Party members who defeat monsters together on the same field map receive Extra bonuses\\n2-player party: Base EXP, Job EXP, and item drop rate +20%\\n3-player party: Base EXP, Job EXP, and item drop rate +30%\\n4-player party: Base EXP, Job EXP, and item drop rate +40%\\n5-player party: Base EXP, Job EXP, and item drop rate +50%	Les membres du groupe qui tuent des monstres ensemble sur la meme carte de terrain recoivent des bonus supplementaires\\nGroupe de 2 : EXP de Base, EXP de Metier et taux de butin +20%\\nGroupe de 3 : EXP de Base, EXP de Metier et taux de butin +30%\\nGroupe de 4 : EXP de Base, EXP de Metier et taux de butin +40%\\nGroupe de 5 : EXP de Base, EXP de Metier et taux de butin +50%
 Only the Party Leader can change the party objective.	Seul le Chef de groupe peut changer l'objectif du groupe.
 Only the raid leader can change the party objective.	Seul le Chef de raid peut changer l'objectif du raid.
 ${1}, Party Objective: ${2},	${1}, Objectif du groupe : ${2},
@@ -1130,7 +1127,7 @@ End Following	Arreter de suivre
 Away	S'eloigner
 Offline	Hors ligne
 Drag Member info to edit the Party	Faites glisser les infos des membres pour modifier le groupe
-Party size will change.\nIf this is currently a 5-player Party, the Member limit will increase to a 40-player Raid.\nIf this is currently a 40-player Raid, it will be disbanded into 5-player Parties.\nContinue with Convert to Party?	La taille du groupe va changer.\nS'il s'agit actuellement d'un groupe de 5 joueurs, la limite de membres passera a 40 joueurs en raid.\nS'il s'agit actuellement d'un raid de 40 joueurs, il sera dissous en groupes de 5 joueurs.\nContinuer la conversion en groupe ?
+Party size will change.\\nIf this is currently a 5-player Party, the Member limit will increase to a 40-player Raid.\\nIf this is currently a 40-player Raid, it will be disbanded into 5-player Parties.\\nContinue with Convert to Party?	La taille du groupe va changer.\\nS'il s'agit actuellement d'un groupe de 5 joueurs, la limite de membres passera a 40 joueurs en raid.\\nS'il s'agit actuellement d'un raid de 40 joueurs, il sera dissous en groupes de 5 joueurs.\\nContinuer la conversion en groupe ?
 Recommended Players	Joueurs recommandes
 Recent	Recents
 Close Friends	Amis proches
@@ -1167,11 +1164,11 @@ Up to 20 characters	20 caracteres maximum
 Enter keywords...	Entrez des mots-cles...
 Placement confirmation	Confirmation de placement
 No Guild	Aucune guilde
-<#5E3711>Fighting monsters with a Party on the same field map grants Extra bonuses.</color>\n1-player Party:\nBase EXP and Job EXP increased by 0%\nItem drop rate increased by 0%	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\nGroupe de 1 :\nEXP de Base et de Metier +0%\nTaux de butin +0%
-<#5E3711>Fighting monsters with a Party on the same field map grants Extra bonuses.</color>\n2-player Party:\nBase EXP and Job EXP increased by 25%\nItem drop rate increased by 30%	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\nGroupe de 2 :\nEXP de Base et de Metier +25%\nTaux de butin +30%
-<#5E3711>Fighting monsters with a Party on the same field map grants Extra bonuses.</color>\n3-player Party:\nBase EXP and Job EXP increased by 50%\nItem drop rate increased by 60%	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\nGroupe de 3 :\nEXP de Base et de Metier +50%\nTaux de butin +60%
-<#5E3711>Fighting monsters with a Party on the same field map grants Extra bonuses.</color>\n4-player Party:\nBase EXP and Job EXP increased by 75%\nItem drop rate increased by 90%	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\nGroupe de 4 :\nEXP de Base et de Metier +75%\nTaux de butin +90%
-<#5E3711>Fighting monsters with a Party on the same field map grants Extra bonuses.</color>\n4-player Party:\nBase EXP and Job EXP increased by 100%\nItem drop rate increased by 120%	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\nGroupe de 4 :\nEXP de Base et de Metier +100%\nTaux de butin +120%
+<#5E3711>Fighting monsters with a Party on the same field map grants Extra bonuses.</color>\\n1-player Party:\\nBase EXP and Job EXP increased by 0%\\nItem drop rate increased by 0%	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\\nGroupe de 1 :\\nEXP de Base et de Metier +0%\\nTaux de butin +0%
+<#5E3711>Fighting monsters with a Party on the same field map grants Extra bonuses.</color>\\n2-player Party:\\nBase EXP and Job EXP increased by 25%\\nItem drop rate increased by 30%	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\\nGroupe de 2 :\\nEXP de Base et de Metier +25%\\nTaux de butin +30%
+<#5E3711>Fighting monsters with a Party on the same field map grants Extra bonuses.</color>\\n3-player Party:\\nBase EXP and Job EXP increased by 50%\\nItem drop rate increased by 60%	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\\nGroupe de 3 :\\nEXP de Base et de Metier +50%\\nTaux de butin +60%
+<#5E3711>Fighting monsters with a Party on the same field map grants Extra bonuses.</color>\\n4-player Party:\\nBase EXP and Job EXP increased by 75%\\nItem drop rate increased by 90%	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\\nGroupe de 4 :\\nEXP de Base et de Metier +75%\\nTaux de butin +90%
+<#5E3711>Fighting monsters with a Party on the same field map grants Extra bonuses.</color>\\n4-player Party:\\nBase EXP and Job EXP increased by 100%\\nItem drop rate increased by 120%	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\\nGroupe de 4 :\\nEXP de Base et de Metier +100%\\nTaux de butin +120%
 You cannot Request to Join Party while already in a Party.	Vous ne pouvez pas demander a rejoindre un groupe si vous etes deja dans un groupe.
 Invitations are being sent too frequently. Please try again later.	Les invitations sont envoyees trop frequemment. Veuillez reessayer plus tard.
 ${1} swapped the positions of ${2} and ${3}.	${1} a echange les positions de ${2} et ${3}.
@@ -1299,7 +1296,7 @@ You have already joined a guild	Vous avez deja rejoint une guilde
 Request All has a ${1}-minute cooldown. Please try again later	L'option "Demander tout" a un temps de recharge de ${1} minutes. Veuillez reessayer plus tard
 You have reached the application limit	Vous avez atteint la limite de demandes
 Applications have been sent to all eligible guilds on the current list	Les demandes ont ete envoyees a toutes les guildes eligibles de la liste actuelle
-Guild ID: ${1}\nFormer Guild Name: ${2}	ID de guilde : ${1}\nAnciens noms de guilde : ${2}
+Guild ID: ${1}\\nFormer Guild Name: ${2}	ID de guilde : ${1}\\nAnciens noms de guilde : ${2}
 Former Guild Names: ${1}; ${2}; ${3}; ${4}; ${5} (Deprecated)	Anciens noms de guilde : ${1} ; ${2} ; ${3} ; ${4} ; ${5} (Obsolete)
 You cannot chat with yourself	Vous ne pouvez pas discuter avec vous-meme
 Bonuses	Bonus
@@ -1425,7 +1422,7 @@ Invalid share text.	Texte de partage invalide.
 Share text is too long.	Le texte de partage est trop long.
 You can't like your own post.	Vous ne pouvez pas aimer votre propre post.
 You are already in a guild.	Vous etes deja dans une guilde.
-Are you sure you want to Leave Guild?\n1. After you Leave Guild, your Guild Funds Donation records will be cleared. If you rejoin this guild within two weeks, your Guild Funds records will be restored.\n2. If you Leave Guild before an auction ends, you will not receive the Auction Dividend.	Voulez-vous vraiment quitter la guilde ?\n1. Apres avoir quitte la guilde, vos enregistrements de dons de fonds seront effaces. Si vous revenez dans les deux semaines, vos enregistrements seront restaures.\n2. Si vous quittez avant la fin d'une enchere, vous ne recevrez pas les dividendes de l'enchere.
+Are you sure you want to Leave Guild?\\n1. After you Leave Guild, your Guild Funds Donation records will be cleared. If you rejoin this guild within two weeks, your Guild Funds records will be restored.\\n2. If you Leave Guild before an auction ends, you will not receive the Auction Dividend.	Voulez-vous vraiment quitter la guilde ?\\n1. Apres avoir quitte la guilde, vos enregistrements de dons de fonds seront effaces. Si vous revenez dans les deux semaines, vos enregistrements seront restaures.\\n2. Si vous quittez avant la fin d'une enchere, vous ne recevrez pas les dividendes de l'enchere.
 You must transfer guild leadership before you can Leave Guild.	Vous devez transferer le commandement avant de pouvoir quitter la guilde.
 You have left the guild.	Vous avez quitte la guilde.
 Are you sure you want to remove <color=#C26B47>${1}</color> from the guild?	Voulez-vous vraiment exclure <color=#C26B47>${1}</color> de la guilde ?
@@ -1471,7 +1468,7 @@ Over ${1} months	Plus de ${1} mois
 Select Members to Remove	Selectionnez les membres a exclure
 Change of member information	Changement des infos du membre
 Are you sure you want to remove the selected ${1} Guild Members?	Voulez-vous vraiment exclure les ${1} membres de guilde selectionnes ?
-Leave this screen?\nYour selections will be cleared when you leave.	Quitter cet ecran ?\nVos selections seront effacees.
+Leave this screen?\\nYour selections will be cleared when you leave.	Quitter cet ecran ?\\nVos selections seront effacees.
 Messages can only be Sent once every ${1} hours. Please try again later.	Les messages ne peuvent etre envoyes qu'une fois toutes les ${1} heures. Veuillez reessayer plus tard.
 Tap to enter a message (max ${1} characters)	Appuyez pour entrer un message (max ${1} caracteres)
 This message will be Sent to all Guild Members. Send it now?	Ce message sera envoye a tous les membres de la guilde. L'envoyer maintenant ?
@@ -1512,8 +1509,8 @@ As historical contribution increases, the corresponding Honor position is grante
 Required Historical Contribution	Contribution historique requise
 My Position:	Mon poste :
 Some positions cannot be appointed	Certains postes ne peuvent pas etre nommes
-Leave this screen?\nLeaving will automatically clear your elite appointments	Quitter cet ecran ?\nQuitter effacera automatiquement vos nominations d'elite
-Leave this screen?\nLeaving will automatically cancel your edits	Quitter cet ecran ?\nQuitter annulera automatiquement vos modifications
+Leave this screen?\\nLeaving will automatically clear your elite appointments	Quitter cet ecran ?\\nQuitter effacera automatiquement vos nominations d'elite
+Leave this screen?\\nLeaving will automatically cancel your edits	Quitter cet ecran ?\\nQuitter annulera automatiquement vos modifications
 Copied	Copie
 Less than 1 minute ago	Il y a moins d'une minute
 ${1} minutes ago	Il y a ${1} minutes
@@ -1665,7 +1662,7 @@ Today's Remaining Reward Count	Nombre de recompenses restantes aujourd'hui
 Participation Rewards	Recompenses de participation
 First Strike Reward	Recompense de premiere frappe
 Final Blow Reward	Recompense de coup final
-All MVPs share the same Reward Count\nReward Count resets daily at 5	Tous les MVP partagent le meme nombre de recompenses\nLe nombre de recompenses se reinitialise chaque jour a 5h
+All MVPs share the same Reward Count\\nReward Count resets daily at 5	Tous les MVP partagent le meme nombre de recompenses\\nLe nombre de recompenses se reinitialise chaque jour a 5h
 Best Attacker	Meilleur attaquant
 Best Healing	Meilleur soin
 Most Damage Taken	Plus de degats subis
@@ -1691,7 +1688,7 @@ Map Appeared: ${1}	Carte d'apparition : ${1}
 No Adventurer has defeated this MVP yet!	Aucun Aventurier n'a encore vaincu ce MVP !
 Respawns after ${1}	Reapparait dans ${1}
 MVP Rules	Regles des MVP
-Basic Rules:\n1. MVPs share HP across multiple channels. When an MVP appears, it can be found and fought on every channel, and all battle contributions count toward the rankings.\nReward Rules:\n1. MVP rewards are divided into four types: Team Rewards, Participation Rewards, First Strike Rewards, and Final Blow Rewards. Each type has an independent Reward Count and does not affect the others. Click the Reward Count for details.\n2. Participation Rewards and Team Rewards have a Chance to contain Rare rewards such as cards. The higher the team's ranking, the greater the Chance of receiving them.\nRanking Rules:\n1. After an MVP is defeated, scores are calculated for all participating teams based on damage dealt, damage taken, Healing Volume, and death count. Deaths deduct a small number of points. All participating teams are then ranked by score.\n2. If a team has a Member who has reached the Team Reward limit, its total score will be reduced by a certain percentage. The more Members who have reached the limit, the greater the reduction.	Regles de base :\n1. Les MVP partagent leurs HP sur plusieurs canaux. Lorsqu'un MVP apparait, il peut etre trouve et combattu sur chaque canal, et toutes les contributions au combat comptent pour le classement.\nRegles des recompenses :\n1. Les recompenses MVP sont divisees en quatre types : Recompenses d'equipe, de participation, de premiere frappe et de coup final. Chaque type a un nombre independant et n'affecte pas les autres. Cliquez sur le nombre pour plus de details.\n2. Les recompenses de participation et d'equipe ont une chance de contenir des recompenses rares comme des cartes. Plus le rang de l'equipe est eleve, plus la chance est grande.\nRegles de classement :\n1. Apres avoir vaincu un MVP, les scores sont calcules pour toutes les equipes participantes en fonction des degats infliges, subis, des soins et du nombre de morts. Les morts enlevent un petit nombre de points. Les equipes sont ensuite classees par score.\n2. Si une equipe compte un membre ayant atteint la limite de recompenses d'equipe, son score total sera reduit d'un certain pourcentage. Plus il y a de membres dans ce cas, plus la reduction est grande.
+Basic Rules:\\n1. MVPs share HP across multiple channels. When an MVP appears, it can be found and fought on every channel, and all battle contributions count toward the rankings.\\nReward Rules:\\n1. MVP rewards are divided into four types: Team Rewards, Participation Rewards, First Strike Rewards, and Final Blow Rewards. Each type has an independent Reward Count and does not affect the others. Click the Reward Count for details.\\n2. Participation Rewards and Team Rewards have a Chance to contain Rare rewards such as cards. The higher the team's ranking, the greater the Chance of receiving them.\\nRanking Rules:\\n1. After an MVP is defeated, scores are calculated for all participating teams based on damage dealt, damage taken, Healing Volume, and death count. Deaths deduct a small number of points. All participating teams are then ranked by score.\\n2. If a team has a Member who has reached the Team Reward limit, its total score will be reduced by a certain percentage. The more Members who have reached the limit, the greater the reduction.	Regles de base :\\n1. Les MVP partagent leurs HP sur plusieurs canaux. Lorsqu'un MVP apparait, il peut etre trouve et combattu sur chaque canal, et toutes les contributions au combat comptent pour le classement.\\nRegles des recompenses :\\n1. Les recompenses MVP sont divisees en quatre types : Recompenses d'equipe, de participation, de premiere frappe et de coup final. Chaque type a un nombre independant et n'affecte pas les autres. Cliquez sur le nombre pour plus de details.\\n2. Les recompenses de participation et d'equipe ont une chance de contenir des recompenses rares comme des cartes. Plus le rang de l'equipe est eleve, plus la chance est grande.\\nRegles de classement :\\n1. Apres avoir vaincu un MVP, les scores sont calcules pour toutes les equipes participantes en fonction des degats infliges, subis, des soins et du nombre de morts. Les morts enlevent un petit nombre de points. Les equipes sont ensuite classees par score.\\n2. Si une equipe compte un membre ayant atteint la limite de recompenses d'equipe, son score total sera reduit d'un certain pourcentage. Plus il y a de membres dans ce cas, plus la reduction est grande.
 Please select a direction	Veuillez choisir une direction
 Contact Guild Master	Contacter le Maitre de guilde
 MVP status updated	Statut MVP actualise
@@ -1883,7 +1880,7 @@ Restart Now	Redemarrer maintenant
 Account Login	Connexion au compte
 I have read and agree to the Service Agreement and Privacy Policy.	J'ai lu et j'accepte les Conditions d'utilisation et la Politique de confidentialite.
 Client Repair	Reparation du client
-If the game client encounters an error, you can use this Function to attempt a repair.\n Repairing will close the game. Please reopen it manually.	En cas d'anomalie du client, vous pouvez utiliser cette fonction pour tenter de le reparer.\n La reparation fermera le jeu, veuillez le rouvrir manuellement.
+If the game client encounters an error, you can use this Function to attempt a repair.\\n Repairing will close the game. Please reopen it manually.	En cas d'anomalie du client, vous pouvez utiliser cette fonction pour tenter de le reparer.\\n La reparation fermera le jeu, veuillez le rouvrir manuellement.
 Repair Now	Reparer maintenant
 Too many attempts. Please try again later.	Trop de tentatives. Veuillez reessayer plus tard.
 Agreements	Accords
@@ -1947,7 +1944,7 @@ Asia Server	Serveur Asie
 Europe/Russia Server	Serveur Europe/Russie
 Americas Server	Serveur Ameriques
 Select Server	Selectionner un serveur
-The ${1} region you selected currently has high latency (${2}ms), which may cause:\nDelayed character controls\nDelayed skill activation\nLag in multiplayer battles\n\nDo you still want to select this region?	La region ${1} que vous avez selectionnee a actuellement une latence elevee (${2}ms), ce qui peut entrainer :\nControles de personnage retardes\nActivation de competence retardee\nLatence dans les combats multijoueurs\n\n Voulez-vous toujours selectionner cette region ?
+The ${1} region you selected currently has high latency (${2}ms), which may cause:\\nDelayed character controls\\nDelayed skill activation\\nLag in multiplayer battles\\n\\nDo you still want to select this region?	La region ${1} que vous avez selectionnee a actuellement une latence elevee (${2}ms), ce qui peut entrainer :\\nControles de personnage retardes\\nActivation de competence retardee\\nLatence dans les combats multijoueurs\\n\\n Voulez-vous toujours selectionner cette region ?
 Failed to connect to the region. Please select another.	Echec de la connexion a la region. Veuillez en selectionner une autre.
 Sign in with Joymaker	Se connecter avec Joymaker
 Account linked successfully	Compte lie avec succes
@@ -2011,7 +2008,7 @@ Take off	Retirer
 Card Taken off	Carte retiree
 Card Inserted	Carte inseree
 Refund	Remboursement d'objet
-After resetting, the card's rank will return to 0. \nEnter “YES” below.	Apres reinitialisation, le rang de la carte reviendra a 0. \nEntrez “YES” ci-dessous.
+After resetting, the card's rank will return to 0. \\nEnter “YES” below.	Apres reinitialisation, le rang de la carte reviendra a 0. \\nEntrez “YES” ci-dessous.
 Don't Show Again Today	Ne plus afficher aujourd'hui
 Card Restored	Carte restauree
 Confirm Return	Confirmer le retour
@@ -2114,3 +2111,294 @@ Title Description	Texte de description du rang
 New Titles are not yet available. Stay tuned!	Les nouveaux rangs ne sont pas encore disponibles. Restez a l'ecoute !
 Base Level	Niveau de Base
 Title level is already at the maximum.	Niveau de rang maximum atteint
+Password	Mot de passe
+Command Information	Infos de commandement
+Top Tips	Astuces
+Player Info	Infos du joueur
+Gameplay Rating	Note du gameplay
+Quick Target Selection	Selection rapide de cible
+Gameplay Phase	Phase de jeu
+Status Alert	Alerte d'etat
+Gameplay Alert	Rappel de jeu
+Gameplay Information	Infos de jeu
+Kill Alert	Alerte de mise a mort
+Cast Bar	Barre d'incantation
+Phase 2 begins: dodge attacks and survive to the end!	Phase 2 du combat : esquivez et tenez jusqu'au bout !
+Enter a name	Entrez un pseudo
+Start	Commencer
+Banned until 2022/4/25	Banni jusqu'au 2022/4/25
+Seven Char Name	Nom a sept caracteres
+Pink Porings in the field often drop Life Skill materials!	En combat sauvage, les Porings roses lachent souvent des materiaux de metier !
+World Channel	Canal Mondial
+World	Monde
+99 new messages	99 nouveaux messages
+Main Field	Aller au champ principal
+Sub Field	Aller au champ secondaire
+Status	Caracteristiques
+A Worthy Rival	Un rival de taille
+Celebrate the arrival of the Starshatter Dragon!	Celebrons l'arrivee du Dragon Brise-Etoiles !
+Auto Mode	Mode Auto
+Bonus Time used up	Temps bonus epuise
+Ch. 1	Canal 1
+Won a mystery grand prize from a chest	Grand prix mystere obtenu dans un coffre
+Mana Potion	Potion de Mana
+Growth Handbook	Manuel de progression
+Power Up	Renforcement
+Target Name	Nom de cible
+Party About to start	La soiree commence bientot
+Pick up stones and throw them at the BOSS!	Ramassez les pierres au sol et visez le BOSS !
+<color=#fdab5b>Supply Transport</color> has begun\nHead to the escort map now	<color=#fdab5b>Transport de ravitaillement</color> commence\\nRendez-vous vite sur la carte d'escorte
+Cancel Challenge	Annuler le defi
+Go challenge	Aller au defi
+GM Command Panel	Panneau de commandes GM
+Enter...	Entrez...
+Execute	Executer
+Mentor	Mentorat
+Custom Tab	Onglet personnalise
+Abyss Dragon<#ebd6a9>[boom!]	Dragon de l'Abime<#ebd6a9>[boom!]
+Berserk	Enrage
+Happy Shield Ox 1	Taureau Bouclier Joyeux 1
+[Main]Quest Name	[Principal]Nom de quete
+Underground Republic Capital	Capitale de la Republique souterraine
+Defeat 10 Porings	Tuez 10 Porings
+Chapter One	Chapitre 1
+S1: Melody of the God of Nature	S1 : Melodie du Dieu de la Nature
+New Feature	Nouvelle fonctionnalite
+Season Shop	Boutique de saison
+Season Settlement	Bilan de saison
+Default Preset	Plan par defaut
+More Left-Click Actions	Plus d'actions au clic gauche
+Mystic Little Bow	Petit arc mysterieux
+Pirate Dagger	Dague de pirate
+System Menu	Menu systeme
+Feedback	Commentaires
+Unstuck	Se liberer (anti-blocage)
+Stall	Boutique (etal)
+Edit Template Name	Modifier le nom du modele
+Think again	Reconsiderer
+Enter your template name here	Entrez ici le nom de votre modele
+Quests	Quetes
+System Language	Langue du systeme
+Power Saver	Mode eco
+Character	Personnage
+I have to admit, your abilities are excellent! Your strength has been recognized; <#cc7629>next you can choose your advanced</color> path. Can anyone tell me, don't we clock out at seven starting tomorrow? I have to admit	Je dois admettre, vos capacites sont excellentes ! Votre force est reconnue ; <#cc7629>vous pouvez maintenant choisir votre voie d'evolution</color>. Quelqu'un peut-il repondre, on ne finit pas a 19h des demain ? Je dois admettre
+Continue	Continuer
+Skip	Passer
+Tap here, right here! Tap here! Tap here! Tap here!	Touchez ici, juste ici ! Touchez ici ! Touchez ici ! Touchez ici !
+Blade Soul Resonance	Resonance de l'Ame de Lame
+Skill Points:	Points de competence :
+Recommended Build	Build recommande
+Focused Arrow Strike	Tir vise
+New Skill Unlocked	Nouvelle competence debloquee
+Tension Relax	Recuperation rapide
+Prerequisite Skill: <color=#c27b47>Ruthless Strike LV.2</color>	Competence requise : <color=#c27b47>Impact Impitoyable LV.2</color>
+This is an advanced skill of <#c27b47><u>[Endure]</u></color>; once learned, [Endure] is replaced by this skill	Cette competence est l'evolution de <#c27b47><u>[Endurance]</u></color> ; une fois apprise, [Endurance] sera remplacee par cette competence
+This skill can be placed on the Skill Bar.	Cette competence peut etre placee dans la barre de competences
+Max Level	Niveau maximum
+Defender	Defenseur
+Permanently +<#c27b47>0.1</color>% HP Recovery per second, Max HP <#c27b47>+10</color>	Augmente de facon permanente la regeneration de PV de <#c27b47>0.1</color>% par seconde, PV max <#c27b47>+10</color>
+CT: 3.5s<#5E3711>(<#63A22B>1.5<#5E3711>+<#6E8BC8>0.8s</color>)	Incantation : 3.5s<#5E3711>(<#63A22B>1.5<#5E3711>+<#6E8BC8>0.8s</color>)
+Cooldown: 1s	Recharge : 1s
+Job Name	Nom de la classe
+Server Name	Nom du serveur
+Paragon Level	Niveau Parangon
+Season Cooking	Cuisine de saison
+Stats	Attribution des stats
+Preset Name (Max 8)	Nom du plan (8 caracteres max)
+Item Name x99	Nom d'objet x99
+Divine Blessing <color=#ff993f>Lv.6</color>\n<color=#ff993f>Player Name</color>'s team <color=#ff993f>activated First Clear</color>	Benediction divine <color=#ff993f>Nv.6</color>\\nL'equipe de <color=#ff993f>Nom du joueur</color> a <color=#ff993f>realise la premiere victoire</color>
+Member Management	Gestion des membres
+Text Config	Configuration du texte
+Complete <color=#c27b47>Echo Growth Quests</color> during the event to earn bountiful rewards!	Completez <color=#c27b47>les quetes d'Echo</color> pendant l'evenement pour de nombreuses recompenses !
+Daily Quest	Quete quotidienne
+Cumulative quest	Quetes cumulees
+Complete all quests to choose 1 of 4 S-Rank Pets!	Terminez toutes les quetes pour choisir 1 familier de rang S parmi 4 !
+Total Hunts: 20	Chasses au tresor totales : 20
+Map Synthesis	Synthese de cartes au tresor
+Weapon Enchant (1/2)	Enchantement d'arme (1/2)
+Total Logins: 20	Connexions totales : 20
+Incomplete	A accomplir
+Reach the charge goal during the event. Fill the bar to enter a wondrous new world.	Atteignez l'objectif de charge pendant l'evenement. Remplissez la barre pour entrer dans un monde merveilleux.
+Arrives in: <sprite name="season_num_6"> days	Arrivee dans : <sprite name="season_num_6"> jours
+Server Total Charge: <size=#32><color=#d385f5>5555</color></size>	Charge totale du serveur : <size=#32><color=#d385f5>5555</color></size>
+Realm of the Gods · No-Revive Speedrun	Royaume des Dieux · Speedrun sans resurrection
+Settles in 06d 18h	Bilan dans 06 j 18 h
+Challenge Rewards - Ilmatar	Recompenses de defi - Ilmatar
+Your Name	Votre nom
+View Rankings	Voir le classement
+Clear Realm of the Gods on Normal difficulty without using the Praiser Priest Revive skill. Rewards will be issued based on the shortest Clear Time during event Settlement.	Terminez le Royaume des Dieux en difficulte Normale sans utiliser la resurrection du Pretre Louange. Les recompenses seront classees selon le temps de victoire le plus court lors du bilan.
+Not Challenged	Non defie
+Event description text. May exceed two lines. Complete tasks during the event	Texte de description d'evenement. Peut depasser deux lignes. Completez des quetes pendant l'evenement
+Get Notes	Obtenir des notes
+Chapter Reward	Recompense de chapitre
+Song of the Star-Strung World	Chant du Monde Tisse d'Etoiles
+Notes Obtained	Notes obtenues
+Movement Quest Name	Nom de quete du Mouvement
+Go to Quest	Aller a la quete
+Subtitle	Sous-titre
+Geffen Forest	Foret de Geffen
+Royal Capital	Capitale royale
+Auto-Send Bullet Comments	Commentaires auto
+Outfit Details	Details de la tenue
+Profile Card Style Name	Nom du style de carte de profil
+Permanently Active	Active a vie
+Novice	Competences generales
+Skill Bar	Barre de competences
+Text	Texte
+<color=#e3c464>Character:</color>1	<color=#e3c464>Personnages :</color>1
+Server Name (variable length)	Nom du serveur (longueur variable)
+<#c27b47>155</color></size> achievements earned	<#c27b47>155</color></size> succes obtenus
+Adventure began 2022/02/25, <#c27b47>300</color></size> days ago	L'aventure a commence le 2022/02/25, il y a <#c27b47>300</color></size> jours
+Achievement Name	Nom du succes
+Click empty space to skip	Touchez l'espace vide pour passer
+Achievement Upgraded	Succes ameliore
+Achievements earned: <#c27b47>155</color>/	Succes obtenus : <#c27b47>155</color>/
+Achievement Name Of Unpredictable Length	Nom de succes a longueur imprevisible
+Achievement completion text, <#cc762a>key text highlighted</color> achievement completion text, achievement completion text	Texte de succes obtenu, <#cc762a>texte important en couleur</color>, texte de succes obtenu, texte de succes obtenu
+Growth	Progression
+Diamond Adventurer	Aventurier de Diamant
+<color=#ff993f>10</color> more goals needed to advance	<color=#ff993f>10</color> objectifs restants pour la promotion
+Growth Curriculum	Programme de progression
+Basics	Bases du personnage
+Overall Progress: <color=#c27b47>67%</color>	Progression globale : <color=#c27b47>67%</color>
+Next Tier: 80%	Prochain rang : 80%
+Confirmation	Fenetre de confirmation
+Gold Adventurer	Aventurier d'Or
+Current Title	Titre actuel
+Main Title	Titre principal
+Get Resources	Obtenir des ressources
+Go to Upgrade	Aller a l'amelioration
+Rank Reward	Recompense de rang
+Enchant Stone	Pierre d'enchantement
+Owned: 84	Possede : 84
+Daily Activity	Activite quotidienne
+Unlocks at Lv. 55	Se deverrouille au Nv. 55
+Mon-Fri 20:00~20:30	Lun-Ven 20:00~20:30
+Dagger	Dague
+Unequip	Desequiper
+Divine Rank #4	Rang divin #4
+Divine Rank #3	Rang divin #3
+Available	Disponible
+Goblin Leader Mask	Masque du Chef Gobelin
+Outfit Set	Ensemble de tenue
+Fashion Rating <color=#E88B3B>+200</color>	Cote style <color=#E88B3B>+200</color>
+Emote Video	Video d'emote
+Total: <color=#ff993f> 3 </color> items tried on	Total : <color=#ff993f> 3 </color> articles essayes
+Miracle, Growth,	Miracle, croissance,
+Enter text	Entrez du texte
+Player Picks	Recommandations des joueurs
+Set Name	Nom de l'ensemble
+Champion Exclusive	Exclusif Champion
+Limit: 555	Limite : 555
+Used for Exchange	Sert a l'echange
+Dominion Exclusive	Exclusif Domination
+Divine Totem Name	Nom du totem divin
+Craft Rare Chest	Fabriquer un coffre rare
+Crystal of Oaths	Cristal du Serment
+Crystal of Regret	Cristal du Regret
+Crystal of Confusion	Cristal de la Confusion
+Crystal of Joy	Cristal de la Joie
+Crystal of Pain	Cristal de la Douleur
+Open it at the remembered place to relive fond memories. Share it in the community and tag the official account to enter; winners get great rewards.	Ouvrez-le a l'endroit dont vous vous souvenez pour revivre de beaux moments. Partagez-le dans la communaute en mentionnant le compte officiel pour participer ; les gagnants obtiendront de belles recompenses.
+New Season Rewards	Recompenses de la nouvelle saison
+Total Synthesized	Syntheses totales
+Collect all the Crystals to craft a treasure chest.	Rassemblez tous les Cristaux pour fabriquer un coffre.
+The Future Gift can be opened once next season starts	Le Cadeau du futur pourra etre ouvert au debut de la prochaine saison
+Tap anywhere to skip the animation	Touchez n'importe ou pour passer l'animation
+Current Quest	Quete actuelle
+Available Quests	Quetes disponibles
+<#C9726A>[Main] </color>Ch. 7 · Current Quest 2/5	<#C9726A>[Principal] </color>Chap. 7 · Quete actuelle 2/5
+Track Quest	Suivre la quete
+Melody of the God of Nature   2025.6.20~2025.9.28	Melodie du Dieu de la Nature   2025.6.20~2025.9.28
+Complete the following objectives	Atteignez les objectifs suivants
+Abandon Quest	Abandonner la quete
+<#ec8c2f>[Main]</color> Quest Name	<#ec8c2f>[Principal]</color>Nom de quete
+Defeat 10 Wolf Pups	Tuez 10 louveteaux
+Total DMG  1500M (46.1M/S)	Degats totaux  1500M (46.1M/S)
+Time  00:09:12	Temps  00:09:12
+Player Name	Nom du joueur
+This Match	Stats du match
+Shopping Center	Centre commercial
+Sample mail text. Sample mail text goes here. Sample mail text goes here, and here, and here as well.	Texte de courrier d'exemple. Texte de courrier d'exemple ici. Texte de courrier d'exemple, ici et la aussi.
+5-Player Challenge	Defi a 5 joueurs
+Turn On Mic	Activer le micro
+Hero V	Heros V
+Wardrobe	Garde-robe
+Head	Tete
+Hall of Fame	Temple de la renommee
+Fashion Rating	Cote style
+Time Wanderer Headgear	Coiffe du Voyageur temporel
+Fashion Rating +1	Cote style +1
+Stunt.Skill Name	Prouesse.Nom de competence
+Mouthwear	Accessoire buccal
+Divine Blessing <color=#c27b47>Lv.6</color><color=#c27b47>Player Name</color>'s team	Benediction divine <color=#c27b47>Nv.6</color> - equipe de <color=#c27b47>Nom du joueur</color>
+Functions	Fonctions
+No valid target	Aucune cible valide
+Qualified	Qualifie
+My guild	Ma guilde
+Confirm Travel	Confirmer le deplacement
+Kakariko Village selected	Village de Kakariko selectionne
+Realm Law Sandbox	Bac a sable des Lois
+Stronghold War - Open	Guerre de Place forte - Ouvert
+Opens in XXh XXm	Ouverture dans XX h XX min
+Capital Mountains	Monts de la Capitale
+Bidding in Progress	Encheres en cours
+Northern Kingdom	Nord du Royaume
+Desert's Edge	Lisiere du Desert
+Monster Name	Nom du monstre
+Hide Chat	Masquer le chat
+Classic PC	PC Classique
+For players familiar with RO Online	Pour les joueurs familiarises avec RO Online
+Click the Ground to Move	Clic au sol pour se deplacer
+Targeting Mode	Mode de ciblage
+In Development—Coming Soon	En developpement, a venir
+You can switch modes later under Settings - Basic - PC Mode	Vous pourrez changer de mode dans "Parametres - Bases - Mode PC"
+Select Mode	Choisir le mode
+Cutscene can't be skipped after 5s	La scene ne peut plus etre passee apres 5 s
+Try Again	Reessayer
+Titleless	Sans titre
+Free Revives: 9/10	Resurrections gratuites : 9/10
+Revive at C	Resurrection au point C
+Fly Wing	Aile de mouche
+World Map	Carte du monde
+Monster	Monstre
+Unspent skill points available	Des points de competence sont disponibles
+View Set	Voir l'ensemble
+Next Season	Prochaine saison
+7-Day Check-In	Connexion 7 jours
+Feature Preview	Apercu des fonctions
+Movement of the God of Nature · I	Melodie du Dieu de la Nature · Partie 1
+Event ends in 32d 5h	Fin de l'evenement dans 32 j 5 h
+Chapter of Bygone Days	Chapitre des Passes
+Return Rate	Taux de retour
+Chronicle Level	Niveau de Chronique
+Purchase Levels	Acheter des niveaux
+Midnight Wraith Daedre	Spectre de Minuit Daedre
+Premium Pass Lv. 10 Rewards	Recompenses Passe Premium Nv. 10
+Unlock Pass	Deverrouiller le Passe
+Premium Benefits	Avantages Premium
+Gift to a Friend	Offrir a un ami
+Codex Unlocked	Codex deverrouille
+Monster <#c27b47>Poring</color> can be activated	Le monstre <#c27b47>Poring</color> peut etre active
+Collection	Codex
+Novice Collector	Collectionneur debutant
+Unlocks at 500 Knowledge	Se deverrouille a 500 points d'experience
+Defensive Defensive	Defenseur Defenseur
+Drop Rewards	Recompenses de butin
+Collection: <color=#C26B47>34</color>/80	Collecte : <color=#C26B47>34</color>/80
+Map Name	Nom de la carte
+PATK +15%	ATQ physique +15%
+Overall	General
+Bash	Frappe
+GVE Dragon Isle event: <#EC8C2F>Hard</color> challenge is open. Fight the dragon together!	Evenement GVE Ile du Dragon : defi <#EC8C2F>Difficile</color> ouvert, affrontez le dragon ensemble !
+The NPC spoke, so what did you say? Two lines. The NPC spoke, what did you say? Won't it get annoying showing up every time?	Le PNJ a parle, et vous, qu'avez-vous dit ? Deux lignes. Le PNJ a parle, qu'avez-vous dit ? N'est-ce pas lassant de l'afficher a chaque fois ?
+Task description, only two lines can be shown. Task description text.	Texte de quete d'exemple. Seules deux lignes s'affichent. Texte de quete d'exemple.
+6d 19h left	Reste 6 j 19 h
+Sample text sample text sample text	Texte d'exemple, texte d'exemple, texte d'exemple
+Item Name Item Name (<color=#63a22b>5</color>/5)	Nom d'objet Nom d'objet (<color=#63a22b>5</color>/5)
+Challenge Rewards - Mirko	Recompenses de defi - Mirko
+Brief intro to Song of the Star-Strung World, placeholder text, may wrap in other languages	Bref apercu du Chant du Monde Tisse d'Etoiles, texte d'exemple, peut passer a la ligne
+Cosmetic description text. Cosmetic description text, cosmetic description text, cosmetic description text.	Description de tenue d'exemple. Description de tenue, description de tenue d'exemple, description de tenue.
+Quest description quest description quest description quest description quest description.	Description de quete d'exemple. Description de quete d'exemple.
+Quest description text set by design. Pass the challenge and become the King of the Castle! Quest description text set by design. Pass the challenge and become the King of the Castle! Quest description text set by design.	Texte de quete d'exemple. Relevez le defi et devenez le Roi du Chateau ! Texte de quete d'exemple.
+Normal Cards Collected: <color=#63A22B>34</color>/80	Cartes normales collectees : <color=#63A22B>34</color>/80
