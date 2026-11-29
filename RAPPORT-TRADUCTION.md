@@ -163,10 +163,20 @@ ligne vide après chaque écriture).
 | v2 | Patch ressources Cecil, carte zh→fr initiale | OK |
 | v3 | +2 110 paires en→fr (tables anglaises du client) | OK, validé en jeu |
 | v4 | +371 traductions issues de `loc_misses.tsv` (370 uniques CJK) ; carte 2 626 zh→fr ; 2 404 en→fr | Poussé (commit `9dfb071`) |
-| **v5 (actuelle)** | +**1 707 dialogues PNJ** (en→fr) ; total **4 111 en→fr** ; carte zh→fr inchangée | Poussé (commits `ae6109b`, `de1e97d`) |
+| **v5** | +**1 707 dialogues PNJ** (en→fr) ; total **4 111 en→fr** ; carte zh→fr inchangée | Poussé (commits `ae6109b`, `de1e97d`) |
+| **v6** | +197 textes d'interface (lot v6a) puis +7 075 traductions (guildes, batailles, Pass, classes, cartes, objets, compétences) ; total **11 186 en→fr** | Poussé (commit `f85cea3`) |
+| **v7 (actuelle)** | Traduction **complète de `Localization_en.json`** : +15 622 paires issues de 92 lots (~250 textes chacun, dédoublonnés, triés par ID croissant) + 241 reliques antérieures corrigées ; total **27 054 paires en_overrides en→fr** ; couverture ≥ les 26 689 textes uniques du JSON | Voir cette PR |
 
-DLL v5 : 688 640 octets, SHA-256
-`e324468bd68b3b6b1dab4e9c52dd5678c9816b4b9fd9427c8b430aa21a0f4546`.
+DLL v7 : 3 417 088 octets, SHA-256
+`c52de7d1fa1f5cd3c608b3dac077d430170466d09437ec58ed97da7475e2a850`.
+(pour référence, DLL v6 : commit `f85cea3` ; DLL v5 : 688 640 octets,
+`e324468bd68b3b6b1dab4e9c52dd5678c9816b4b9fd9427c8b430aa21a0f4546`).
+
+`en_overrides_fr.tsv` : 27 054 paires validées (3 240 371 octets) — 0 problème
+Validateur complet : une seule tabulation par ligne, multiset de tokens identique
+(`${n}`, `@{n}`, `^{n}`, `%s`, balises `<...>`, `\n/\r/\t` littéraux), caractères
+non-ASCII de la FR ⊆ ceux de l'EN, zéro accent ajouté (NFD). Les 5 seuls octets `é`
+de la DLL proviennent de clés anglaises légitimes ("clichéd", "Café Server", "Soufflé").
 
 Vérifications faites à chaque version : SHA-256, sondes octets dans la DLL
 (`Confirmer`, `Colombe Blanche`, `loc_en.tsv`, `en_overrides.tsv`, extraits neufs…),
