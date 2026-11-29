@@ -2626,3 +2626,6 @@ NPC说了话，你才说了啥两行行啥两行NPC说了话你才说了啥两�
 加入公会后,可以获得公会贡献红包、 每周工资等福利,也可以参与晚间活动 获得丰厚奖Lorem ipsum dolor sit 	Rejoignez une guilde pour beneficier de bonus : contributions, salaire hebdomadaire, soirees et recompenses.
 卡牌属性	Proprietes de la carte
 普通卡片收藏数量：<color=#63A22B>34</color>/80	Cartes normales collectees : <color=#63A22B>34</color>/80
+\r<sprite name="icon_marquee"> <#e3c464>小鸡爱啄米:  </color>小学生，放学别走，刷喇叭，刷喇叭	\r<sprite name="icon_marquee"> <#e3c464>NomDuJoueur :  </color>Petit eleve, ne part pas apres la classe, crie une annonce, crie une annonce
+活动描述文本活动描述文本。有可能超过两行。\n\r活动期间完成任务，可获得奖励！	Texte de description d'evenement. Peut depasser deux lignes.\n\rCompletez des taches pendant l'evenement pour recevoir des recompenses !
+请选择一个动作,设置成为待机动作	Choisissez une action et definissez-la comme action d'inactivite
