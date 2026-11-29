@@ -1,0 +1,2116 @@
+# English text the client already ships in English, replaced as drawn (Ro3Loc.MapFrom). "client text\tour text".
+# Loading-screen tips (LoadingInfoConfig 4 / 5 -> Localization 10460000000 with @{1}=3, 10460000001).
+Welcome to RO Ragnarok Online 3!	Welcome to Ragnarok Online 3!
+Goodbye, imitators! Only the real RO can fight!	Adventure awaits across Rune-Midgard!
+# Auction list cell (PUBLIC lot): the shipped sentence overflows the cell on both sides.
+Fixed price purchases will become available after the listing period ends.	Buyout opens when the listing ends.
+Confirm	Confirmer
+Cancel	Annuler
+Currently unavailable. Coming soon.	Actuellement indisponible. Bientot disponible.
+Friendly Reminder	Rappel amical
+Delete	Supprimer
+Backpack	Sac a dos
+Function Menu	Menu des fonctions
+Total Ratings	Score total
+Tap to close	Appuyez sur l'espace vide pour fermer
+Please wait. Processing…	Veuillez patienter, traitement en cours...
+Rating ${1}	Score ${1}
+Weapon	Arme
+Armor	Armure
+Quit	Quitter
+Notice	Avis
+Expand	Developper
+Show less	Reduire
+Go	Aller
+How to Obtain	Comment obtenir
+${1}d ${2}h ${3}m	${1}j ${2}h ${3}m
+Not Available	Non disponible
+Use	Utiliser
+Edit Name	Modifier le nom
+Tap to enter a name	Appuyez pour entrer un nom
+Function Details	Details de la fonction
+Rating	Score
+Filter	Filtrer
+Already at the maximum value	Deja a la valeur maximale
+Already at the minimum value	Deja a la valeur minimale
+Function locked	Fonction verrouillee
+Do not remind again	Ne plus rappeler
+Back	Retour
+Obtained ${1} X ${2}	Obtention de ${1} X ${2}
+Protocol mismatch. Please use the corresponding server version, or update both the client and server to the latest version!\nClient protocol:${1} \nServer protocol:${2}\n\n Click Go to continue playing	Incompatibilite de protocole. Veuillez utiliser la version du serveur correspondante ou mettre a jour le client et le serveur !\nProtocole client : ${1} \nProtocole serveur : ${2}\n\n Cliquez sur Go pour continuer.
+Monday	Lundi
+Tuesday	Mardi
+Wednesday	Mercredi
+Thursday	Jeudi
+Friday	Vendredi
+Saturday	Samedi
+Sunday	Dimanche
+In ${1}d ${2}h	Dans ${1}j ${2}h
+In ${1}d	Dans ${1}j
+In ${1}h ${2}m	Dans ${1}h ${2}m
+In ${1}h	Dans ${1}h
+In ${1}m	Dans ${1}m
+In ${1}s	Dans ${1}s
+${1}d	${1}j
+Failed to retrieve information.	Echec de la recuperation des informations.
+Complete	Termine
+Stage reward does not exist	La recompense de l'etape n'existe pas.
+Stage reward claimed	Recompense de l'etape reclamee.
+Insufficient Power	Puissance insuffisante
+To-Do	A faire
+Current server time: ${1}	Heure actuelle du serveur : ${1}
+Enter your account	Entrez votre compte
+Enter password	Entrez votre mot de passe
+Base EXP Increase	Augmentation d'EXP de Base
+Job EXP Increase	Augmentation d'EXP de Metier
+New	Nouveau
+Network request timed out	Delai de la requete reseau depasse
+Tap to close (${1})	Appuyez sur l'espace vide pour fermer (${1})
+Identical buffs stack	Les buffs identiques se cumulent
+Simplified Chinese	Chinois simplifie
+Traditional Chinese	Chinois traditionnel
+English	Anglais
+Korean	Coreen
+Indonesian	Indonesien
+Unlock New Function	Debloquer une nouvelle fonction
+Changing the language requires a restart. Continue?	Changer la langue necessite un redemarrage. Continuer ?
+Clear	Vider
+No more Notifications	Plus de notifications
+Vietnamese	Vietnamien
+Failed to switch scenes. Please log in again!	Echec du changement de scene. Veuillez vous reconnecter !
+Attack	Attaque
+Mobility	Mobilite
+Healing	Soins
+Control	Controle
+Survival	Survie
+Knight	Chevalier
+Crusader	Croisade
+Hundred Million	Cent millions
+Ten Thousand	Dix mille
+Owned:	Possede :
+Job Advance requirements not met. Base Lv. ${1} and Job Lv. ${2} required.	Conditions de changement de classe non remplies. Niv. de Base ${1} et Niv. de Metier ${2} requis.
+Rare Items	Objets rares
+Redeem	Echanger
+Redemption Rate	Taux d'echange
+<color=#FA983A>${1} Function</color> is not unlocked	<color=#FA983A>Fonction ${1}</color> n'est pas debloquee
+Failed to unlock <color=#FA983A>${1} Function</color>	Echec du deblocage de la <color=#FA983A>Fonction ${1}</color>
+<color=#FA983A>${1} Function</color> is not available yet. Stay tuned!	La <color=#FA983A>Fonction ${1}</color> n'est pas encore disponible. Restez a l'ecoute !
+<color=#FA983A>${1}</color> unlocks at Base Lv. ${2}	<color=#FA983A>${1}</color> se debloque au Niv. de Base ${2}
+New Feature Unlocked	Nouvelle fonctionnalite debloquee
+<color=#FA983A>${1} Function</color> is temporarily unavailable. Please check the official announcements.	La <color=#FA983A>Fonction ${1}</color> est temporairement indisponible. Veuillez consulter les annonces officielles.
+Are you sure you want to spend the following items to unlock 5 Backpack slots? Remaining unlocks: ${1}	Voulez-vous vraiment depenser les objets suivants pour debloquer 5 emplacements de sac a dos ? Deblocages restants : ${1}
+Maximum Backpack capacity reached. No more slots can be added.	Capacite maximale du sac a dos atteinte. Impossible d'ajouter des emplacements.
+Backpack full. Please organize your Backpack first.	Sac a dos plein. Veuillez d'abord organiser votre sac.
+Backpack full. Please organize your Backpack before opening the gift pack.	Sac a dos plein. Impossible d'ouvrir le colis. Veuillez d'abord organiser votre sac.
+Unlock Notice	Avis de deblocage
+Not enough items to unlock Backpack slots.	Pas assez d'objets pour debloquer des emplacements de sac a dos.
+Sell	Vendre
+Failed to sell	Echec de la vente
+Sort	Trier
+Organize (${1})	Organiser (${1})
+Organize Function is on cooldown	La fonction d'organisation est en recharge
+Dismantle	Demonter
+Sort by Rating	Trier par score
+Sort by Tier	Trier par rang
+Sort by Quality	Trier par qualite
+Tap to select items to sell. Press and hold to view item details.	Appuyez pour selectionner les objets a vendre. Maintenez enfonce pour voir les details.
+Proceeds	Gains
+Please select an item to sell from the left.	Veuillez selectionner un objet a vendre dans la liste de gauche.
+No items selected for sale.	Aucun objet selectionne pour la vente.
+No items can be sold from this tab.	Aucun objet ne peut etre vendu depuis cet onglet.
+This item will expire at the end of the current Season.	Cet objet expirera a la fin de la saison actuelle.
+This item has expired	Cet objet a expire
+This item will be removed at the end of the current Season.	Cet objet sera retire a la fin de la saison actuelle.
+This item has been removed.	Cet objet a ete retire.
+This item cannot be used until the next Season.	Cet objet ne pourra etre utilise qu'a la prochaine saison.
+Removed	Retire
+Expired items have been automatically removed.	Les objets expires ont ete automatiquement retires.
+Equip	Equiper
+Fashion	Apparence
+Refinement Resonance	Resonance de Raffinement
+Enhancement Resonance	Resonance d'Amelioration
+Items	Objets
+Card	Carte
+Divine Totem	Totem Divin
+Soul Echo	Echo de l'Ame
+Not enough items to appraise this equipment.	Pas assez d'objets pour expertiser cet equipement.
+Your Backpack is full. Unable to unequip equipment.	Votre sac a dos est plein. Impossible de retirer l'equipement.
+Appraisal Confirmation	Confirmation d'expertise
+Use the following items to appraise ${1} Equipment?	Utiliser les objets suivants pour expertiser l'equipement ${1} ?
+Tier	Rang
+Level Req	Niv. requis
+Additional Affix	Affixe supplementaire
+Refine	Raffiner
+Enhance	Ameliorer
+No Card Inserted	Aucune carte inseree
+Card Slot Not Unlocked	Emplacement de carte non debloque
+Job Restriction	Restriction de classe
+Affixes are unknown until the equipment is appraised.	Les affixes sont inconnus tant que l'equipement n'est pas expertise.
+Slot	Emplacement
+Smelting Attributes	Attributs de fonte
+Stunt	Special
+Crafter: <color=#cd772a><u>${1}</u></color>	Fabricant : <color=#cd772a><u>${1}</u></color>
+Equipment Details	Details de l'equipement
+Base Stats	Stats de base
+Attribute Range	Plage d'attributs
+Equipment Forging	Forge d'equipement
+All	Tout
+Craft	Forger
+Crafting has a Chance to produce high-quality equipment.	La forge a une chance de produire de l'equipement de haute qualite.
+Crafting Successful	Forge reussie
+Crafting Info	Infos de forge
+Affix	Affixe
+Card Slot	Emplacement de carte
+Randomly grants <color=#cc762a>${1}-${2}</color> Unseal Card Slots	Accorde aleatoirement <color=#cc762a>${1}-${2}</color> emplacements de carte deverrouilles
+Randomly grants <color=#cc762a>${1}-${2}</color> affixes	Accorde aleatoirement <color=#cc762a>${1}-${2}</color> affixes
+Randomly grants <color=#cc762a>${1}-${2}</color> Stunts	Accorde aleatoirement <color=#cc762a>${1}-${2}</color> speciaux
+Purple Quality	Qualite violette
+Orange Quality	Qualite orange
+Red Quality	Qualite rouge
+Reset	Reinitialiser
+Smelting Cost:	Cout de fonte :
+Vivify Cost: <#896B4D>Free</color>	Cout en vivacite : <#896B4D>Gratuit</color>
+Vivify Cost: ${1}/${2}	Cout en vivacite : ${1}/${2}
+Smelted ${1} times today	Fondu ${1} fois aujourd'hui
+Smelting Successful	Fonte reussie
+No equipment available for smelting.	Aucun equipement disponible pour la fonte.
+Only Tier 2 or higher equipment of Purple Quality or higher can be smelted.	Seul l'equipement de rang 2 ou superieur et de qualite violette ou superieure peut etre fondu.
+Smelting Restoration	Restauration de fonte
+Current	Actuel
+Save	Sauvegarde
+You can save the current attributes.	Vous pouvez sauvegarder les attributs actuels.
+Each restoration has a ${1}-day cooldown.	Chaque restauration a un temps de recharge de ${1} jour(s).
+Restore Smelting Attributes	Restaurer les attributs de fonte
+Restore the saved attributes? This will overwrite the equipment's current smelting attributes.	Restaurer les attributs sauvegardes ? Cela ecrasera les attributs de fonte actuels de l'equipement.
+Before Restoration	Avant restauration
+After Restoration	Apres restauration
+Restoration Cost	Cout de restauration
+Save Smelting Attributes	Sauvegarder les attributs de fonte
+Save the Current Equipment's smelting attributes? Each piece of equipment can have only one save. A new save will overwrite the old one.	Sauvegarder les attributs de fonte actuels de l'equipement ? Chaque equipement ne peut avoir qu'une seule sauvegarde. Une nouvelle sauvegarde ecrasera l'ancienne.
+Old Save	Ancienne sauvegarde
+New Save	Nouvelle sauvegarde
+This equipment has no saved attributes.	Cet equipement n'a pas d'attributs sauvegardes.
+Reset Smelting Attributes	Reinitialiser les attributs de fonte
+Resetting will remove all smelting attributes from the equipment.	La reinitialisation supprimera tous les attributs de fonte de l'equipement.
+<color=#cc762a>${1}</color> Unseal Card Slots	<color=#cc762a>${1}</color> emplacements de carte deverrouilles
+Randomly grants <color=#cc762a>${1}</color> affixes	Accorde aleatoirement <color=#cc762a>${1}</color> affixes
+Randomly grants <color=#cc762a>${1}</color> Stunts	Accorde aleatoirement <color=#cc762a>${1}</color> speciaux
+No Card Slots	Aucun emplacement de carte
+No Affix	Aucun affixe
+No Stunt	Aucun special
+[Current <color=#c27b47>+${1}</color>]	[Actuel <color=#c27b47>+${1}</color>]
+Equipment has not been smelted	L'equipement n'a pas ete fondu
+Crafted <color=#EC8C2F>orange</color> and <color=#CA4A36>red</color> equipment is unidentified. Appraise it to gain random attributes.	L'equipement forge de qualite <color=#EC8C2F>orange</color> et <color=#CA4A36>rouge</color> est non identifie. Expertisez-le pour obtenir des attributs aleatoires.
+No suitable equipment available. You can obtain equipment by defeating monsters, completing quests, and more.	Aucun equipement approprie disponible. Vous pouvez en obtenir en tuant des monstres, en accomplissant des quetes, etc.
+Equipped	Equipe
+Insufficient crafting materials	Materiaux de forge insuffisants
+Unidentified	Non identifie
+Identify	Expertiser
+Equipment requirements not met	Conditions d'utilisation de l'equipement non remplies
+This equipment cannot be used by your current class. Appraise it anyway?	Cet equipement ne peut pas etre utilise par votre classe actuelle. L'expertiser quand meme ?
+Some equipment cannot be used by your current class. Appraise ${1} item(s) anyway?	Certains equipements ne peuvent pas etre utilises par votre classe. Expertiser ${1} objet(s) quand meme ?
+Blue Quality	Qualite bleue
+Rarity	Rarete
+Type	Emplacement
+Filter by Slot	Filtrer par emplacement
+Filter by Job	Filtrer par classe
+Filter Equipment	Filtrer l'equipement
+Current Job Only	Classe actuelle uniquement
+Reset the center of the Auto Mode Range after movement ends	Reinitialiser le centre de la zone de mode auto apres le deplacement
+New center of Auto Mode Range	Nouveau centre de la zone de mode auto defini
+Manual Combat	Combat manuel
+Auto-Battle	Combat auto
+All Monsters	Tous les monstres
+Radius	Rayon
+Map-wide	Toute la carte
+Auto Mode Settings	Parametres du mode auto
+No target available	Aucune cible disponible
+Auto Combat is being revamped and is currently unavailable	Le combat auto est en cours de refonte et est actuellement indisponible
+Battle	Combat
+Use Potions	Utiliser des potions
+Auto Combat cannot be enabled while Transformed	Le combat auto ne peut pas etre active sous transformation
+Auto-Cast cannot be enabled for this skill	L'incantation auto ne peut pas etre activee pour cette competence
+Job Advance can unlock more skill slots	Le changement de classe peut debloquer plus d'emplacements de competences
+Auto Combat has stopped	Le combat auto a ete arrete
+Press and hold to open Auto Combat settings	Appuyez longuement pour ouvrir les parametres de combat auto
+Potion Settings	Parametres des potions
+Right-click to open combat settings	Clic droit pour ouvrir les parametres de combat
+Skill Settings	Parametres des competences
+Press and hold to open potion settings	Appuyez longuement pour ouvrir les parametres des potions
+Right-click to open potion settings	Clic droit pour ouvrir les parametres des potions
+Patrol Mode	Mode patrouille
+Not enough Coins to purchase a Fly Wing	Pas assez de pieces pour acheter une Aile de Mouche
+Fly Wing Auto-Purchase successful	Achat automatique d'Aile de Mouche reussi
+This item is not in your Backpack and cannot be added	Cet objet n'est pas dans votre sac et ne peut pas etre ajoute
+Enable Confirmation	Confirmation d'activation
+Enabling Auto-Purchase for Fly Wings will automatically spend Coins to purchase them from the Shop. Please proceed with caution!	L'activation de l'achat automatique d'Ailes de Mouche depensera automatiquement des pieces pour les acheter dans la boutique. Veuillez proceder avec prudence !
+Auto Counter When Attacked	Contre-attaquer automatiquement lorsqu'attaque
+Auto-Use Fly Wing When No Monsters Are Nearby	Utiliser automatiquement une Aile de Mouche s'il n'y a pas de monstres a proximite
+Auto-Purchase Fly Wing	Achat automatique d'Aile de Mouche
+Quick Use Potions	Utilisation rapide des potions
+Auto-Battle After Revive	Combat auto apres resurrection
+Return to Town and Disable Auto-Battle Before 5:00 AM	Retourner en ville et desactiver le combat auto avant 5h00
+Auto-navigation cannot reach the destination	La navigation automatique ne peut pas atteindre la destination
+Entry requirements not met. Unable to reach the destination area.	Conditions d'entree non remplies. Impossible d'atteindre la zone de destination.
+This area is inaccessible	Cette zone est inaccessible
+Auto-navigating…	Navigation automatique en cours...
+<color=#FF0000>Entering Combat</color>	<color=#FF0000>Entree en combat</color>
+<color=#00FF2E>Leaving Combat</color>	<color=#00FF2E>Sortie de combat</color>
+You are already on the map where the monster is located. Explore the area to find it.	Vous etes deja sur la carte ou se trouve le monstre. Explorez la zone pour le trouver.
+Unable to connect to the server. Try reconnecting?	Impossible de se connecter au serveur. Essayer de se reconnecter ?
+Reconnect	Se reconnecter
+Return to Login	Retour a la connexion
+Disconnected from the server. Please log in again.	Deconnecte du serveur. Veuillez vous reconnecter.
+Log In Again	Se reconnecter
+Your account has been logged in on another device	Votre compte a ete connecte sur un autre appareil
+Network connection failed. Check your network settings and reconnect.	Echec de la connexion reseau. Verifiez vos parametres reseau et reconnectez-vous.
+Exit Game	Quitter le jeu
+Reconnecting to server	Reconnexion au serveur
+Your character has been banned. Please log in again.	Votre personnage a ete banni. Veuillez vous reconnecter.
+Your character has been deleted. Please log in again.	Votre personnage a ete supprime. Veuillez vous reconnecter.
+The game is currently undergoing maintenance……	Le jeu est actuellement en maintenance...
+Incorrect Username or Password	Nom d'utilisateur ou mot de passe incorrect
+Please select a server	Veuillez selectionner un serveur
+Failed to retrieve character list	Echec de la recuperation de la liste des personnages
+Failed to enter the game with the selected character	Echec de l'entree en jeu avec le personnage selectionne
+The server is under maintenance. Please check the official announcements.	Le serveur est en maintenance. Veuillez consulter les annonces officielles.
+An unknown server database storage error occurred	Une erreur inconnue de stockage de la base de donnees du serveur s'est produite
+An unknown queue error occurred	Une erreur de file d'attente inconnue s'est produite
+Failed to connect to the Server. Please Log In Again.	Echec de la connexion au serveur. Veuillez vous reconnecter.
+Failed to create character	Echec de la creation du personnage
+Failed to Select character	Echec de la selection du personnage
+Failed to switch characters	Echec du changement de personnage
+Unknown error occurred during login	Une erreur inconnue s'est produite lors de la connexion
+Token verification failed	Echec de la verification du jeton
+Login failed. Please restart the game using the launcher.	Echec de la connexion. Veuillez redemarrer le jeu avec le lanceur.
+Failed to connect to the Server. Please try again.	Echec de la connexion au serveur. Veuillez reessayer.
+Network Diagnostics	Diagnostic reseau
+The following network diagnostics will be performed:	Les diagnostics reseau suivants seront effectues :
+DNS Resolution Check	Verification de la resolution DNS
+TCP Connection Check	Verification de la connexion TCP
+Web Access Check	Verification de l'acces web
+MTR Route Analysis	Analyse de route MTR
+Retry	Reessayer
+Network Delay Check	Verification de la latence reseau
+Reset succeeded	Reinitialisation reussie
+No points have been allocated. Unable to reset.	Aucun point n'a ete attribue. Impossible de reinitialiser.
+You haven't joined a guild yet.	Vous n'avez pas encore rejoint de guilde.
+Locked	Verrouille
+Current Base Level cap: ${1}	Plafond actuel du Niveau de Base : ${1}
+Next Base Level cap: ${1}	Prochain plafond du Niveau de Base : ${1}
+New Base Level cap unlocks on: ${1} (in ${2} days)	Ouverture du nouveau plafond de Niveau de Base : ${1} (dans ${2} jours)
+Days since server launch: ${1}	Jours depuis le lancement du serveur : ${1}
+Current World Level: ${1} (affects some monster levels)	Niveau de Monde actuel : ${1} (affecte le niveau de certains monstres)
+Extra World Level EXP bonus: ${1}	Bonus d'EXP supplementaire du Niveau de Monde : ${1}
+Complete quests and Kill monsters to earn EXP	Accomplissez des quetes et tuez des monstres pour gagner de l'EXP
+Character UID Copied	UID du personnage copie
+Switch stat builds. This version currently supports only one build.	Changement de build de stats. Cette version ne prend en charge qu'une seule build.
+Reset stat points. All allocated points will be refunded.	Reinitialisation des points de stats. Tous les points attribues seront rembourses.
+Save your stat allocation first?	Sauvegarder votre attribution de stats d'abord ?
+Job:	Classe :
+Title:	Titre :
+Rank:	Rang :
+Title Function locked	Fonction de Titre verrouillee
+Rank Function locked	Fonction de Rang verrouillee
+Trophy:	Haut-fait :
+Guild:	Guilde :
+Life Skills:	Competences de vie :
+General Stats	Stats generales
+Quasi-Stats	Quasi-stats
+Auto-Assign	Auto-attribution
+Equipment & Other	Equipement et autres
+Req	Requis
+Points remaining: <color=#63a22b>${1}</color>	Points restants : <color=#63a22b>${1}</color>
+Insufficient items	Objets insuffisants
+Unlock	Debloquer
+Unlocking this build costs	Debloquer cette build coute
+Party:	Groupe :
+Raid:	Raid :
+Unable to view. This player has hidden their information.	Impossible de voir. Ce joueur a masque ses informations.
+Costume System is not yet available	Le systeme de costumes n'est pas encore disponible
+Stat allocation unlocks after Job Advance	L'attribution de stats se debloque apres le changement de classe
+No stat points have been allocated. Exit anyway?	Aucun point de stat n'a ete attribue. Quitter quand meme ?
+After using a recommended build, stat points will be allocated automatically upon Level-up based on the selected recommendation	Apres avoir utilise une build recommandee, les points de stats seront attribues automatiquement lors du passage de niveau selon la recommandation choisie
+Switch	Changer
+Selected build: ${1}	Build selectionnee : ${1}
+Astral Level	Niveau Astral
+Astral Points	Points Astraux
+Stat Overview	Apercu des stats
+Astral Level and Constellation data will reset between Seasons	Le Niveau Astral et les donnees de Constellation seront reinitialises entre les saisons
+Pending activation	En attente d'activation
+Tap to activate	Appuyez pour activer
+Activation Effect	Effet d'activation
+Current Effect	Effet actuel
+Level-up Effect	Effet d'amelioration
+Replacement Effect	Effet de remplacement
+Power Bonus	Bonus de puissance
+Effect granted after socketing a Star Core	Effet accorde apres avoir serti un Noyau Stellaire
+Activate	Activer
+Reset Points	Reinitialiser les points
+Level-up	Ameliorer
+Remove	Retirer
+Insert	Inserer
+Replace	Remplacer
+Tap to activate when the prerequisite Star reaches Max level	Appuyez pour activer lorsque l'Etoile prerequise est au niveau max
+Resetting points will reset this Star and all subsequent Stars and automatically unequip their Star Cores\nContinue? (<color=#cc762a>${1}</color> Astral Points will be refunded)	La reinitialisation des points reinitialisera cette Etoile et toutes les suivantes, et retirera automatiquement leurs Noyaux Stellaires\nContinuer ? (<color=#cc762a>${1}</color> Points Astraux seront rembourses)
+Insufficient points in the prerequisite Constellation. This Constellation's attributes are inactive.	Points insuffisants dans la Constellation prerequise. Les attributs de cette Constellation sont inactifs.
+Star Core List	Liste des Noyaux Stellaires
+No attributes	Aucun attribut
+Not enough Star Points to Level-up	Pas assez de Points Stellaires pour ameliorer
+Star Core Effect	Effet du Noyau Stellaire
+No Star Cores in your Backpack	Aucun Noyau Stellaire dans votre sac
+No Stars can be reverted	Aucune Etoile ne peut etre annulee
+Can be unlocked after activating all Stars in the prerequisite Constellation	Se debloque apres avoir active toutes les Etoiles de la Constellation prerequise
+No other Star Cores in your Backpack	Aucun autre Noyau Stellaire dans votre sac
+Resetting points will reset this Star and all subsequent Stars and automatically unequip their Star Cores\nContinue? (<color=#cc762a>${1}</color> Astral Points will be refunded)\n<color=#da3838>This will deactivate the attributes of subsequent Constellations</color>	La reinitialisation des points reinitialisera cette Etoile et toutes les suivantes, et retirera automatiquement leurs Noyaux Stellaires\nContinuer ? (<color=#cc762a>${1}</color> Points Astraux seront rembourses)\n<color=#da3838>Cela desactivera les attributs des Constellations suivantes</color>
+This will reset all Stars in every Constellation and automatically unequip their Star Cores\nContinue? (<color=#cc762a>${1}</color> Astral Points will be refunded)	Cela reinitialisera toutes les Etoiles de toutes les Constellations et retirera automatiquement leurs Noyaux Stellaires\nContinuer ? (<color=#cc762a>${1}</color> Points Astraux seront rembourses)
+Current Paragon Level: ${1}	Niveau Parangon actuel : ${1}
+Extra World Paragon Level bonus: ${1}%	Bonus supplementaire du Niveau Parangon Mondial : ${1}%
+Complete quests and Kill monsters to earn EXP. Star Deity Level and constellation data will reset between Seasons.	Accomplissez des quetes et tuez des monstres pour gagner de l'EXP. Le Niveau Astral et les donnees de Constellation seront reinitialises entre les saisons.
+Press and hold to quickly assign points	Appuyez longuement pour attribuer rapidement des points
+Suggested	Suggere
+The current skill cannot be used without a locked target.	La competence actuelle ne peut pas etre utilisee sans cible verrouillee.
+Automatically Revive after <color=#76c233>${1} sec.</color>	Resurrection automatique dans <color=#76c233>${1} sec.</color>
+Revive	Resurrection
+Instant respawn	Reapparition instantanee
+Spend <sprite name="${1}"> <color=#cc762a>x${2}</color> to Revive?	Depenser <sprite name="${1}"> <color=#cc762a>x${2}</color> pour ressusciter ?
+Waiting to Revive	En attente de resurrection
+Return to checkpoint	Retour au point de controle
+Revive in <color=#76c233>${1}</color> seconds	Resurrection dans <color=#76c233>${1}</color> secondes
+${1} Revive	${1} Resurrection
+Free Revives: <color=#76c233>${2}</color>/${1}	Resurrections gratuites : <color=#76c233>${2}</color>/${1}
+Not Enough Revives	Pas assez de resurrections
+Help!	Appel a l'aide
+Reviving	En cours de resurrection
+Accept ${1}'s Revive invitation?	Accepter l'invitation de resurrection de ${1} ?
+You have been successfully Revived by ${1}!	Vous avez ete ressuscite avec succes par ${1} !
+You have successfully Revived ${1}!	Vous avez ressuscite ${1} avec succes !
+Don't rush! Take a moment to calm down before asking your teammates for help again (*^_^*)	Ne vous precipitez pas ! Prenez un moment pour vous calmer avant de redemander de l'aide a vos coequipiers (*^_^*)
+You Declined ${1}'s Revive invitation! Tough stuff!	Vous avez refuse l'invitation de resurrection de ${1} ! La classe !
+<color=#FDAB5B>Revive Point activates in:</color><color=#76C233>${1}s</color>	<color=#FDAB5B>Activation du point de resurrection dans :</color><color=#76C233>${1}s</color>
+Accept ${1}'s Revive invitation? If you decline, you will automatically return to the Revive Point.	Accepter l'invitation de resurrection de ${1} ? Si vous refusez, vous retournerez automatiquement au point de resurrection.
+Reject	Refuser
+Accept	Accepter
+Teleport Prompt	Invite de teleportation
+Activate the <color=#fdab5b>${1}</color> effect to Respawn here?	Activer l'effet <color=#fdab5b>${1}</color> pour reapparaitre ici ?
+Active	Actif
+Abandon	Abandonner
+Left Accessory	Accessoire gauche
+Right Accessory	Accessoire droit
+Main/Off-Hand	Main/Gauche
+Cloak	Cape
+Shoes	Chaussures
+Current Level	Niveau actuel
+Next Level	Niveau suivant
+Achieved	Atteint
+${1} pieces of equipment reach Refine Level ${2}	${1} pieces d'equipement atteignent le niveau de raffinement ${2}
+Refine Level	Niveau de raffinement
+After reaching Refinement +${1}, failure will not reduce it below +${2}	Apres le raffinement +${1}, un echec ne fera pas descendre en dessous de +${2}
+Blessed Refinement will not decrease the refinement level	Le raffinement beni ne fera pas baisser le niveau de raffinement
+Refinement Lv.${1}	Raffinement Niv.${1}
+Off-hand equipment does not inherit refinement attributes	L'equipement de la main gauche n'herite pas des attributs de raffinement
+1. Refinement applies to equipment slots only. Changing equipment does not affect refinement bonuses.\n2. Slots can still be refined when no equipment is worn, but refinement bonuses only take effect when equipment is equipped.\n3. The maximum Refine Level is equal to the character's Current Level.\n4. Refining all equipment slots to the specified level activates Resonance stats. The corresponding bonuses only take effect when equipment is equipped.	1. Le raffinement s'applique uniquement aux emplacements d'equipement. Changer d'equipement n'affecte pas les bonus de raffinement.\n2. Vous pouvez raffiner un emplacement meme sans equipement, mais les bonus ne s'activent qu'une fois l'equipement porte.\n3. Le niveau de raffinement maximal est egal au niveau actuel du personnage.\n4. Raffiner tous les emplacements a un niveau specifique active les statistiques de Resonance. Les bonus correspondants ne prennent effet que si l'equipement est porte.
+1.Each Refine Level in Equipment Refining has a fixed success rate.\n2.Refining may fail. If it does, the Refine Level may decrease by 1.\n3.Failed refining attempts or level decreases grant Luck. Consecutive level decreases grant more bonus Luck.\n4.At a safe Refine Level, failed refining attempts will neither decrease the Refine Level nor grant Luck. Safe Refine Levels: 4/7/10/13/16/19/22/25.\n5.When using Blessed Ore, failed refining attempts will not decrease the Refine Level. Legend Ore increases the refining success rate and prevents the Refine Level from decreasing upon failure.	1. Chaque niveau de raffinement a un taux de reussite fixe.\n2. Le raffinement peut echouer. En cas d'echec, le niveau peut diminuer de 1.\n3. Les tentatives echouees ou les baisses de niveau accordent de la Chance. Les baisses consecutives accordent plus de Chance bonus.\n4. A un niveau de raffinement sur, un echec ne fera ni baisser le niveau ni accorder de Chance. Niveaux surs : 4/7/10/13/16/19/22/25.\n5. Avec un Minerai Beni, les echecs ne font pas baisser le niveau. Le Minerai de Legende augmente le taux de reussite et empeche la baisse de niveau en cas d'echec.
+Refinement Successful	Raffinement reussi
+Refinement Failed	Echec du raffinement
+Equipment Upgrade	Amelioration d'equipement
+Equipment Enhancement Guide	Guide d'amelioration d'equipement
+Success Rate	Taux de reussite
+Material Cost:	Cout en materiaux :
+Success Rate Details	Details du taux de reussite
+Not Equipped	Non equipe
+Refinement limit reached	Limite de raffinement atteinte
+Blessing	Benediction
+Please equip the item before enhancing it.	Veuillez equiper l'objet avant de l'ameliorer.
+Success	Succes
+Do not remind again during this login	Ne plus rappeler durant cette session
+Don't Downgrade	Ne pas retrograder
+Refine Level<color=#ff6161>-${1}</color>   Success Rate <color=#76c233>+${2}%</color>	Niveau de raffinement<color=#ff6161>-${1}</color>   Taux de reussite <color=#76c233>+${2}%</color>
+Success Rate <color=#76c233>+${1}%</color>	Taux de reussite <color=#76c233>+${1}%</color>
+Maximum Refine Level reached	Niveau de raffinement maximum atteint
+${1} pieces of equipment reach Reinforcement level ${2}	${1} pieces d'equipement atteignent le niveau d'amelioration ${2}
+Reinforcement level	Niveau d'amelioration
+Current Enhance Level Cap: ${1}	Plafond actuel du niveau d'amelioration : ${1}
+Enhance Lv.${1}	Amelioration Niv.${1}
+Off-hand slots do not inherit Enhance attributes.	Les emplacements de la main gauche n'heritent pas des attributs d'amelioration.
+1. Enhance applies only to equipment slots. Changing equipment does not affect its bonuses.\n2. You can still Enhance a slot when no equipment is equipped, but the bonuses only take effect once equipment is equipped in that slot.\n3. The maximum Reinforcement level is your character's Current Level.\n4. When you Enhance all equipment slots to the specified level, Resonance stats will be activated. You must have equipment equipped in those slots to receive the corresponding bonuses.	1. L'amelioration s'applique uniquement aux emplacements. Changer d'equipement n'affecte pas ses bonus.\n2. Vous pouvez ameliorer un emplacement sans equipement, mais les bonus ne prennent effet qu'une fois equipe.\n3. Le niveau d'amelioration maximal est le niveau actuel de votre personnage.\n4. Ameliorer tous les emplacements au niveau specifie active les stats de Resonance. Vous devez avoir un equipement equipe pour recevoir les bonus correspondants.
+Enhancement Successful	Amelioration reussie
+Left Accessory Slot	Emplacement accessoire gauche
+Right Accessory Slot	Emplacement accessoire droit
+Main-Hand/Off-Hand Slot	Emplacement main droite/gauche
+Armor Slot	Emplacement armure
+Cloak Slot	Emplacement cape
+Footwear Slot	Emplacement chaussures
+Equipment Refining Details	Details du raffinement d'equipement
+Enhance once	Ameliorer une fois
+Enhance Five Times	Ameliorer cinq fois
+The upgrade cap has been reached	Le plafond d'amelioration a ete atteint
+Equip the item before enhancing it.	Equipez l'objet avant de l'ameliorer.
+Select Item	Selectionner un objet
+(New levels unlock after Base${1})	(Nouveaux niveaux debloques apres Base ${1})
+New levels unlock after Base${1}	Nouveaux niveaux debloques apres Base ${1}
+100% of attributes carry over when changing equipment.	100% des attributs sont conserves lors du changement d'equipement.
+Enhancement attributes take effect once the equipment is equipped.	Les attributs d'amelioration prennent effet une fois l'equipement porte.
+Enhancement in progress. Please try again later.	Amelioration en cours. Veuillez reessayer plus tard.
+Refine attributes take effect once the equipment is equipped.	Les attributs de raffinement prennent effet une fois l'equipement porte.
+Select <color=#cc762a>1</color> attribute to activate.	Selectionnez <color=#cc762a>1</color> attribut a activer.
+Reforge Cost	Cout de refonte
+Reforge	Refondre
+Activating this attribute will <color=#FF1515>decrease Power</color>. Continue?	L'activation de cet attribut va <color=#FF1515>diminuer la Puissance</color>. Continuer ?
+Tap Reforge to reroll 3 attributes.	Appuyez sur Refondre pour relancer 3 attributs.
+Attribute bonuses reset between Seasons.	Les bonus d'attributs sont reinitialises entre les saisons.
+Select <color=#cc762a>1</color> attribute to replace.	Selectionnez <color=#cc762a>1</color> attribut a remplacer.
+Unlocks at Refine Level ${1}	Se debloque au niveau de raffinement ${1}
+A high-quality attribute is currently available. Discard it?	Un attribut de haute qualite est actuellement disponible. L'abandonner ?
+Refine Ascension	Ascension de raffinement
+Activate Refine Ascension	Activer l'Ascension de raffinement
+Refine Level ${1}	Niveau de raffinement ${1}
+Raise the Refine Level to enable Refine Ascension.	Augmentez le niveau de raffinement pour activer l'Ascension de raffinement.
+Inactive	Inactif
+This mail has no attachments to claim.	Ce courrier n'a pas de pieces jointes a reclamer.
+Mail claimed.	Courrier reclame.
+Deletion failed. This mail has unclaimed attachments.	Echec de la suppression. Ce courrier a des pieces jointes non reclamees.
+Deletion failed. This mail has been deleted or has expired.	Echec de la suppression. Ce courrier a ete supprime ou a expire.
+You have new mail, but your mailbox is full and cannot receive it. Please delete mail you've already processed.	Vous avez un nouveau courrier, mais votre boite est pleine. Veuillez supprimer les courriers traites.
+You received new mail. Check it soon.	Vous avez recu un nouveau courrier. Consultez-le rapidement.
+Mail attachments claimed.	Pieces jointes du courrier reclamees.
+No mail to claim.	Aucun courrier a reclamer.
+No mail to delete.	Aucun courrier a supprimer.
+Your Backpack is full. Make room before claiming.	Votre sac a dos est plein. Faites de la place avant de reclamer.
+Cannot delete mail with unclaimed attachments.	Impossible de supprimer un courrier avec des pieces jointes non reclamees.
+Delete all processed mail?	Supprimer tous les courriers traites ?
+Friends	Amis
+Mail	Courrier
+Blocks	Blocages
+Connect	Social
+No mail.	Aucun courrier.
+No mail to view.	Aucun courrier a afficher.
+System	Systeme
+Guild	Guilde
+Mail Storage Limit: ${1}/${2}	Limite de stockage du courrier : ${1}/${2}
+Delete All	Supprimer tout
+Claim All	Tout reclamer
+No mail right now.	Aucun courrier pour le moment.
+Expires in ${1} days	Expire dans ${1} jours
+Claim	Reclamer
+Attachments:	Pieces jointes :
+Mail Storage Limit: <color=#FA983A>${1}</color>/${2}	Limite de stockage du courrier : <color=#FA983A>${1}</color>/${2}
+Mail Info	Infos courrier
+1. Mail is divided into System Mail and Guild Mail, which unlock at different levels.\n2. System Mail and Guild Mail have separate storage limits. Mail exceeding these limits cannot be received, so Adventurers should clear out mail regularly.\n3. Mail with attachments can only be deleted after the attachments have been claimed.\n4. Each mail has an expiration date. Expired mail is automatically deleted, so be sure to read it and claim its attachments in time.	1. Le courrier est divise en Courrier Systeme et Courrier de Guilde, qui se debloquent a differents niveaux.\n2. Ils ont des limites de stockage separees. Le courrier depassant ces limites ne peut pas etre recu, alors les Aventuriers doivent faire le tri regulierement.\n3. Le courrier avec pieces jointes ne peut etre supprime qu'apres avoir reclame celles-ci.\n4. Chaque courrier a une date d'expiration. Le courrier expire est automatiquement supprime, alors assurez-vous de le lire et de reclamer ses pieces jointes a temps.
+Your mailbox is almost full. Clear out some mail soon~	Votre boite aux lettres est presque pleine. Pensez a faire le tri~
+Your mailbox is full and cannot receive new mail. Clear out some mail.	Votre boite aux lettres est pleine et ne peut pas recevoir de nouveaux courriers. Veuillez faire le tri.
+[Mail ${1}]	[Courrier ${1}]
+Expires in ${1} hr.	Expire dans ${1} h.
+Expires in ${1} min.	Expire dans ${1} min.
+Hey, Adventurer.\nI'm the programmer who stays up late fixing bugs every night. Your mail... was accidentally flung into a rift in space-time by a mysterious line of my code.\nKeep this quiet. Log In Again or contact Customer Support, and I'll secretly pull your mail back for you.\n\nA mysterious programmer who doesn't want to write an incident report	Salut, Aventurier.\nJe suis le programmeur qui reste eveille tard pour corriger des bugs chaque nuit. Ton courrier... a ete accidentellement projete dans une faille spatio-temporelle par une mysterieuse ligne de mon code.\nGarde ca pour toi. Reconnecte-toi ou contacte le support, et je te recupererai ton courrier en secret.\n\nUn programmeur mysterieux qui ne veut pas ecrire de rapport d'incident
+A Letter Lost in Another Dimension	Une lettre perdue dans une autre dimension
+All Slots	Tous les emplacements
+All Qualities	Toutes les qualites
+Listed	En vente
+Refinement Material	Materiau de raffinement
+Enhancement Materials	Materiaux d'amelioration
+Life Skill Materials	Materiaux de competence de vie
+Other	Autre
+Material	Materiau
+The price has reached the limit and cannot be increased further.	Le prix a atteint sa limite et ne peut pas etre augmente davantage.
+Recommended Price	Prix recommande
+Pending Listing	En attente de mise en vente
+Use the following items to unlock an inventory slot?	Utiliser les objets suivants pour debloquer un emplacement d'inventaire ?
+Listed successfully.	Mis en vente avec succes.
+To ensure fair play, improper Trade practices are prohibited (including offline transactions and transactions at abnormal prices intended to transfer Currency or items).\nImproper Trade practices may result in penalties including, but not limited to, suspension of the Trade Function or account bans.\nWe need your support to keep the game fair!	Pour garantir l'equite, les pratiques commerciales abusives sont interdites (transactions hors jeu, prix anormaux destines a transferer de la monnaie ou des objets).\nCes pratiques peuvent entrainer des sanctions, y compris la suspension de la fonction d'echange ou le bannissement.\nNous avons besoin de votre soutien pour preserver l'equite !
+Don't remind me again today	Ne plus rappeler aujourd'hui
+Under Review	En cours de revision
+Trade Successful. The item will be delivered by mail.	Echange reussi. L'objet sera livre par courrier.
+My Watchlist	Ma liste de suivi
+Buy	Acheter
+Items Under Review	Objets en cours de revision
+Available Only	Disponible uniquement
+Enter Shop Item Name	Entrez le nom de l'objet
+Search History	Historique de recherche
+There are no items here.	Il n'y a aucun objet ici.
+No search history	Aucun historique de recherche
+Auction	Hotel des ventes
+My Stand (${1}/${2})	Mon etal (${1}/${2})
+My Items	Mes objets
+Clear History	Vider l'historique
+Price (Descending Order)	Prix (decroissant)
+Price (Ascending Order)	Prix (croissant)
+Purchase Item	Acheter un objet
+Unit Price	Prix unitaire
+Amount	Quantite
+Total Price	Prix total
+Rank	Rang
+Contact Seller	Contacter le vendeur
+Withdraw	Retirer
+List Item	Mettre en vente
+Trade History	Historique des echanges
+Purchase History	Historique d'achats
+This item has reached its listing limit.	Cet objet a atteint sa limite de mise en vente.
+Select your offer item from the list on the right	Selectionnez l'objet a mettre en vente dans la liste de droite
+Sales History	Historique des ventes
+Shop Item Name	Nom de l'objet
+1. The Trade Exchange is the official platform for buying and selling items.\n2. Some rare items can be priced freely without restrictions.\n3. Rare items have a public listing period. They can only be traded once this period ends.\n4. After a successful purchase or sale, the item or proceeds will be sent by mail. Be sure to claim them promptly.\n5. You can follow items to check their sale status at any time.\n6. Listings remain active for a limited time. Unsold items will automatically be returned by mail when their listing expires.\n7. After an item is sold, Trade Tax will be deducted from the seller's proceeds. The applicable tax rate depends on the seller's total Trade amount This Week.	1. L'Hotel des ventes est la plateforme officielle d'achat et de vente d'objets.\n2. Certains objets rares peuvent etre fixes librement sans restriction.\n3. Les objets rares ont une periode de liste publique. Ils ne peuvent etre echanges qu'apres cette periode.\n4. Apres un achat ou une vente reussie, l'objet ou les gains seront envoyes par courrier. Reclamez-les rapidement.\n5. Vous pouvez suivre des objets pour verifier leur statut de vente a tout moment.\n6. Les annonces restent actives un temps limite. Les objets invendus seront automatiquement retournes par courrier a l'expiration.\n7. Apres la vente d'un objet, une Taxe de transaction sera deduite des gains du vendeur. Le taux applicable depend du montant total echange par le vendeur cette semaine.
+Time	Temps
+Cost	Cout
+Keep up to 20 Purchase History and Sales History entries. Updates may be delayed.	Conserve jusqu'a 20 entrees dans l'historique d'achats et de ventes. Les mises a jour peuvent etre retardees.
+Send Link	Envoyer le lien
+Go to Trade Exchange	Aller a l'Hotel des ventes
+Trade	Echanger
+Purchase after the public listing period ends	Acheter apres la fin de la periode de liste publique
+Search Help Title	Titre de l'aide a la recherche
+Search Help Text	Texte d'aide a la recherche
+My Stand	Mon etal
+Close Stall	Fermer l'etal
+Trade Exchange	Hotel des ventes
+No price	Aucun prix
+Lowest Price	Prix le plus bas
+For Sale: ${1}	En vente : ${1}
+Public Listings: ${1}	Annonces publiques : ${1}
+Affix Stats	Stats d'affixe
+Price	Prix
+Free after ${1}	Gratuit apres ${1}
+Delete your search history? It cannot be recovered.	Supprimer votre historique de recherche ? Il ne pourra pas etre recupere.
+Help Title	Titre de l'aide
+Help Text	Texte d'aide
+My Reputation	Ma reputation
+Current Reputation	Reputation actuelle
+Current minimum review time:	Temps de revision minimum actuel :
+The displayed review time varies based on the player's Reputation.	Le temps de revision affiche varie selon la reputation du joueur.
+Your daily Stall Trade activity is factored into your Reputation assessment.\nRaising your Reputation level shortens the item Trade review period.\nPlease follow the game's Trade rules and help maintain a fair, positive trading environment.	Votre activite quotidienne d'echange sur les etals est prise en compte dans l'evaluation de votre reputation.\nAmeliorer votre niveau de reputation raccourcit la periode de revision des echanges d'objets.\nVeuillez respecter les regles d'echange du jeu et contribuer a maintenir un environnement sain.
+Press and hold for details	Appuyez longuement pour les details
+The System has detected unusual Trade activity on your account. You cannot list items.	Le systeme a detecte une activite d'echange inhabituelle sur votre compte. Vous ne pouvez pas mettre d'objets en vente.
+Trade Details	Details de l'echange
+Penalty Details	Details de la sanction
+Because you were found to have violated the System Trade Rules, we have frozen your <sprite name="item_3"><color=#cc762a> ${1}</color>  as bail.	Comme vous avez ete trouve en violation des regles d'echange, nous avons gele vos <sprite name="item_3"><color=#cc762a> ${1}</color>  comme caution.
+Consumable	Consommable
+Filter Options	Options de filtrage
+Violation time: ${1}-${2}-${3} ${4}.\nFreeze end time: ${1}-${2}-${3} ${4}.	Heure de la violation : ${1}-${2}-${3} ${4}.\nFin du gel : ${1}-${2}-${3} ${4}.
+Once the freeze ends, all frozen Diamonds will be returned to your mailbox.\nIf another violation occurs during the freeze period, the release date for all currently frozen Diamonds will be extended to the latest freeze end time.	Une fois le gel termine, tous les Diamants geles seront retournes dans votre boite aux lettres.\nEn cas de nouvelle violation pendant le gel, la date de deblocage de tous les Diamants geles sera prolongee jusqu'a la derniere date de fin de gel.
+Early Release Rules:\nThe release date for all currently frozen Diamonds will be extended to the latest release time.\nRecharge an additional <color=#cc762a>${1}</color> to release the recharge immediately.	Regles de deblocage anticipe :\nLa date de deblocage de tous les Diamants geles sera prolongee jusqu'a la derniere date de deblocage.\nRechargez un supplement de <color=#cc762a>${1}</color> pour debloquer immediatement la recharge.
+Bookmarked	Ajoute aux favoris
+Bookmark removed	Favori retire
+You've reached the follow limit and can't follow any more.	Vous avez atteint la limite de suivi et ne pouvez plus suivre d'autres objets.
+Minimum value reached!	Valeur minimale atteinte !
+Maximum value reached!	Valeur maximale atteinte !
+You are already on the first page!	Vous etes deja sur la premiere page !
+You are already on the last page!	Vous etes deja sur la derniere page !
+It can't go any lower!	Impossible de descendre plus bas !
+It can't go any higher!	Impossible de monter plus haut !
+Trade failed. All Currency has been refunded to your mailbox.	Echec de l'echange. Toute la monnaie a ete remboursee dans votre boite aux lettres.
+Purchase Successful! Your item has been sent by mail. Be sure to claim it.	Achat reussi ! Votre objet a ete envoye par courrier. Pensez a le reclamer.
+Sorry, your purchase was unsuccessful. The Trade amount will be refunded by mail.	Desole, votre achat a echoue. Le montant de l'echange vous sera rembourse par courrier.
+Please stay here. The result will be announced shortly.	Veuillez ne pas partir, le resultat sera annonce sous peu.
+You have reached today's item listing limit.	Vous avez atteint la limite de mise en vente pour aujourd'hui.
+Not enough stall slots. Listing failed.	Pas assez d'emplacements d'etal. Echec de la mise en vente.
+Not enough ${1}. Unable to unlock.	Pas assez de ${1}. Impossible de debloquer.
+Free	Gratuit
+Custom Price	Prix personnalise
+Update Price	Mettre a jour le prix
+No matching items found.	Aucun objet correspondant trouve.
+Your Reputation Score affects the review time.\nYour Reputation Score is updated daily at 5:00. Updates affect that day's review time.\nFollowing the rules helps maintain a good Reputation Score.	Votre score de reputation affecte le temps de revision.\nVotre score est mis a jour quotidiennement a 5h00. Cela affecte le temps de revision du jour.\nRespecter les regles aide a maintenir un bon score de reputation.
+Equipment (Identified)	Equipement (Identifie)
+Equipment (Unidentified)	Equipement (Non identifie)
+All Classes	Toutes les classes
+All Grades	Tous les rangs
+All Skills	Toutes les competences
+All Types	Tous les types
+Search	Rechercher
+Record ${1}	Enregistrement ${1}
+Not available in this version	Non disponible dans cette version
+Changing the price requires another Trade review, just like relisting the item. Continue?	Changer le prix necessite une nouvelle revision de l'echange, comme une nouvelle mise en vente. Continuer ?
+The price has not been changed.	Le prix n'a pas ete modifie.
+Empty	Vide
+Keep up to ${1} records	Conserve jusqu'a ${1} enregistrements
+Recent Transactions	Transactions recentes
+Today's data is updated daily at 5:00	Les donnees du jour sont mises a jour quotidiennement a 5:00
+Highest:	Plus haut :
+Lowest:	Plus bas :
+Average:	Moyenne :
+Today's Tax Rate:	Taux de taxe du jour :
+Credit Points	Points de credit
+My Credit Points	Mes points de credit
+Purchasing certain items also consumes an equal amount of Credit Points	L'achat de certains objets consomme egalement une quantite equivalente de Points de credit
+Frozen Proceeds	Gains geles
+This Trade violated the System's Trade rules. A penalty has been applied.	Cet echange a viole les regles du systeme. Une sanction a ete appliquee.
+Tap to Appeal	Appuyez pour faire appel
+Retrieval Overdue	Recuperation en retard
+The recommended price has been updated. Please note the price change.	Le prix recommande a ete mis a jour. Veuillez noter le changement de prix.
+Item removed successfully. Check your Backpack.	Objet retire avec succes. Verifiez votre sac a dos.
+Your Backpack is full. The item has been sent by mail.	Votre sac a dos est plein. L'objet a ete envoye par courrier.
+Pre-purchase List	Liste de pre-achat
+Pre-purchase	Pre-achat
+Pre-purchase Item List	Liste des objets pre-achetes
+Purchase Price:	Prix d'achat :
+Listing period ends in ${1}	La periode de liste se termine dans ${1}
+No Pre-purchased items	Aucun objet pre-achete
+After canceling the Pre-purchase, your payment will be returned by mail. Continue?	Apres l'annulation du pre-achat, votre paiement sera retourne par courrier. Continuer ?
+This Function is temporarily unavailable.	Cette fonction est temporairement indisponible.
+Pre-purchase successful	Pre-achat reussi
+Pre-purchase canceled	Pre-achat annule
+Listing period ends in <color=#63a22b>${1}</color>	La periode de liste se termine dans <color=#63a22b>${1}</color>
+You must be in a party to share.	Vous devez etre dans un groupe pour partager.
+You've already made a reservation and cannot make another.	Vous avez deja effectue une reservation et ne pouvez pas en faire une autre.
+I Discover a great item! Come check it out!	J'ai trouve un super objet ! Viens voir !
+I'd like to discuss the price of this item with you.	J'aimerais discuter du prix de cet objet avec toi.
+The item is already gone!	L'objet a deja disparu !
+I Discover a great item! Come check it out!${1}	J'ai trouve un super objet ! Viens voir !${1}
+Expired	Expire
+You have ${1} penalty records	Vous avez ${1} enregistrement(s) de sanction
+Everyone must help protect the game environment, reject rule violations, and maintain a fair Trade environment.	Tout le monde doit aider a proteger l'environnement du jeu, refuser les violations des regles et maintenir un environnement d'echange equitable.
+Shared	Partage
+This Trade violated the Trade rules. The System has automatically taken action.	Cet echange a viole les regles. Le systeme a automatiquement pris des mesures.
+Penalty:	Sanction :
+Trade canceled. The item has been removed automatically.	Echange annule. L'objet a ete retire automatiquement.
+View Frozen Proceeds Rules	Voir les regles de gel des gains
+Combined-Duration Penalty	Sanction de duree combinee
+Trade has been reset, and all items have been automatically delisted.	L'echange a ete reinitialise et tous les objets ont ete automatiquement retires.
+Deduct Illicit Earnings	Deduire les gains illicites
+Restrict Selling on the Trade Market	Restreindre la vente a l'Hotel des ventes
+Restrict Purchasing on the Trade Market	Restreindre l'achat a l'Hotel des ventes
+Disable the Trade Market and Stall Function	Desactiver l'Hotel des ventes et la fonction d'etal
+Penalty Duration:	Duree de la sanction :
+You have already placed a Pre-purchase order and cannot purchase again.	Vous avez deja passe une commande de pre-achat et ne pouvez plus acheter.
+Pre-purchase has ended and can no longer be canceled.	Le pre-achat est termine et ne peut plus etre annule.
+Pre-purchase Settlement in progress	Reglement du pre-achat en cours
+Cancel the Pre-purchase?	Annuler le pre-achat ?
+All Pre-purchase funds claimed successfully.	Tous les fonds de pre-achat ont ete reclames avec succes.
+You were not selected. Tap below to reclaim your Pre-purchase funds.	Vous n'avez pas ete selectionne. Appuyez ci-dessous pour recuperer vos fonds de pre-achat.
+Standard Search	Recherche standard
+Exact Search	Recherche exacte
+Already selected. Please do not Repeat your selection!	Deja selectionne. Veuillez ne pas repeter votre selection !
+No matching results found.	Aucun resultat correspondant trouve.
+This item has been delisted. Your Pre-purchase funds have been refunded.	Cet objet a ete retire. Vos fonds de pre-achat ont ete rembourses.
+Equipment Blueprint	Plan d'equipement
+Collection Card	Carte de collection
+Totem (Unidentified)	Totem (Non identifie)
+Totem (Identified)	Totem (Identifie)
+Totem Development	Developpement du totem
+Cooking Materials	Materiaux de cuisine
+Other Materials	Autres materiaux
+Internal server error	Erreur interne du serveur
+Insufficient Currency	Monnaie insuffisante
+Player is dead.	Le joueur est mort.
+Client Parameter error	Erreur de parametre client
+Watchlist limit reached.	Limite de liste de suivi atteinte.
+The target you're watching no longer exists. Please refresh and retry.	La cible que vous suivez n'existe plus. Veuillez actualiser et reessayer.
+Abnormal Trade price	Prix d'echange anormal
+Not enough Stall space. Please unlock more slots.	Pas assez d'espace d'etal. Veuillez debloquer plus d'emplacements.
+Invalid sale quantity. Please refresh and try again.	Quantite de vente invalide. Veuillez actualiser et reessayer.
+Too late! The item has already been delisted or purchased.	Trop tard ! L'objet a deja ete retire ou achete.
+Items cannot be purchased during the listing period.	Les objets ne peuvent pas etre achetes pendant la periode de liste.
+Unknown error	Erreur inconnue
+Not enough Credit Points	Pas assez de Points de credit
+The item has been delisted or there is insufficient stock.	L'objet a ete retire ou le stock est insuffisant.
+You are the seller.	Vous etes le vendeur.
+No matching items are currently available.	Aucun objet correspondant n'est actuellement disponible.
+No items available.	Aucun objet disponible.
+You cannot purchase your own listed item.	Vous ne pouvez pas acheter votre propre objet.
+This is already the highest price.	C'est deja le prix le plus eleve.
+This is already the lowest price.	C'est deja le prix le plus bas.
+Spawned	Apparu
+Item listed successfully.	Objet mis en vente avec succes.
+Insufficient Currency (Deprecated	Monnaie insuffisante (Obsolete
+This item is temporarily unavailable for purchase.	Cet objet est temporairement indisponible a l'achat.
+My Watchlist ${1}/${2}	Ma liste de suivi ${1}/${2}
+You can refresh again in ${1} seconds!	Vous pourrez actualiser a nouveau dans ${1} secondes !
+Please select an entry to filter by.	Veuillez d'abord selectionner un affixe a filtrer.
+Please select a Stunt to filter by.	Veuillez d'abord selectionner un special a filtrer.
+Please select an attribute to filter by.	Veuillez d'abord selectionner un attribut a filtrer.
+The maximum value cannot be lower than the minimum value!	La valeur maximale ne peut pas etre inferieure a la valeur minimale !
+This exceeds the maximum quantity per purchase. Please select again.	Cela depasse la quantite maximale par achat. Veuillez selectionner a nouveau.
+This exceeds the maximum quantity per listing. Please select again.	Cela depasse la quantite maximale par mise en vente. Veuillez selectionner a nouveau.
+Only rare equipment can be listed!	Seul l'equipement rare peut etre mis en vente !
+Base Lv.: ${1}	Niv. de Base : ${1}
+Skill Unlocked: ${1}	Competence debloquee : ${1}
+Rent	Louer
+Cancel Rental	Annuler la location
+Go unlock	Aller debloquer
+Ride	Monter
+Open	Ouvrir
+Put in the Cart.	Mettre dans le chariot.
+Return to Backpack	Retourner au sac a dos
+This item cannot be Put in the Cart.	Cet objet ne peut pas etre mis dans le chariot.
+Cannot organize during batch processing	Impossible d'organiser pendant le traitement par lots
+Level too low! Hurry and Level-up!	Niveau trop bas ! Depechez-vous de monter de niveau !
+Rental Successful	Location reussie
+Rental Canceled	Location annulee
+${1} is full. Please clear your cart and try again.	${1} est plein. Veuillez vider votre chariot et reessayer.
+Cart Merchant	Chariot de marchand
+You haven't learned the required skill, so you can't rent this.	Vous n'avez pas appris la competence requise, vous ne pouvez pas louer ceci.
+Special Class Item	Objet special de classe
+Owned	Possede
+Rented	Loue
+Class Item	Objet de classe
+Unlock Requirement	Condition de deblocage
+Confirm Add	Confirmer l'ajout
+Add Multiple	Ajouter plusieurs
+Cancel Add	Annuler l'ajout
+Too many requests. Please try again later.	Trop de requetes. Veuillez reessayer plus tard.
+Go to Rental	Aller a la location
+Mount	Monture
+Charm	Charme
+After renting, tap Ride in the lower-left corner of the main screen.	Apres la location, appuyez sur Monter dans le coin inferieur gauche de l'ecran principal.
+Right Tap to Open	Clic droit pour ouvrir
+You must Clear all items from the Cart Merchant before you can Cancel Rental.	Vous devez vider tous les objets du chariot avant de pouvoir annuler la location.
+Cannot reset the [Cart Use] skill. Please Clear all items from the Cart Merchant first.	Impossible de reinitialiser la competence [Utilisation du chariot]. Veuillez d'abord vider tous les objets du chariot.
+Job Items	Objets de classe
+Add	Ajouter
+Not enough [${1}]~	Pas assez de [${1}]~
+Revive Prompt	Invite de resurrection
+Automatically use when HP falls below <color=#cc762a>${1}%</color>	Utiliser automatiquement lorsque les HP tombent en dessous de <color=#cc762a>${1}%</color>
+Automatically use when SP falls below <color=#cc762a>${1}%</color>	Utiliser automatiquement lorsque les SP tombent en dessous de <color=#cc762a>${1}%</color>
+Add All	Tout ajouter
+Obtain	Obtenir
+Player ${1} revived you	Le joueur ${1} vous a ressuscite
+Wing items cannot be used while dead	Les objets d'aile ne peuvent pas etre utilises en etant mort
+This item is temporarily unavailable.	Cet objet est temporairement indisponible.
+Item-based healing is temporarily disabled. Use potions with caution.	Les soins par objets sont temporairement desactives. Utilisez les potions avec prudence.
+More	Plus
+Search History:	Historique de recherche :
+${1} days remaining	${1} jours restants
+${1} hr. remaining	${1} h. restantes
+${1} min. remaining	${1} min. restantes
+Search Shop	Rechercher dans la boutique
+Search Point Mall	Rechercher dans la boutique de points
+Daily Purchase Limit: ${1}/${2}	Limite d'achat quotidienne : ${1}/${2}
+Weekly Purchase Limit: ${1}/${2}	Limite d'achat hebdomadaire : ${1}/${2}
+Monthly Purchase Limit: ${1}/${2}	Limite d'achat mensuelle : ${1}/${2}
+Lifetime Purchase Limit: ${1}/${2}	Limite d'achat a vie : ${1}/${2}
+Delete Prompt	Invite de suppression
+Sold out	Epuise
+Owned: ${1}	Possede : ${1}
+Remaining: ${1}	Restant : ${1}
+No matching results	Aucun resultat correspondant
+Delete search history?\nThis will permanently clear all search history and cannot be undone.	Supprimer l'historique de recherche ?\nCela effacera definitivement tout l'historique et sera irreversible.
+Purchase requirements not met	Conditions d'achat non remplies
+Daily Purchase Limit	Limite quotidienne
+Weekly Purchase Limit	Limite hebdomadaire
+Monthly Purchase Limit	Limite mensuelle
+Lifetime Purchase Limit	Limite a vie
+Refreshes daily at ${1}	Actualisation quotidienne a ${1}
+New items coming soon. Stay tuned!	De nouveaux objets arrivent bientot. Restez a l'ecoute !
+Shop	Boutique
+Point Mall	Boutique de points
+${1} hours remaining	${1} heures restantes
+${1} minutes remaining	${1} minutes restantes
+Purchase Successful	Achat reussi
+${1} seconds remaining	${1} secondes restantes
+New Season Arrivals	Nouveautes de la saison
+Season	Saison
+Season Limited-Time Offer	Offre a duree limitee de la saison
+Search Items	Rechercher des objets
+After purchasing a paid item, please claim it from your mail.	Apres l'achat d'un objet payant, veuillez le reclamer dans votre courrier.
+First Purchase Bonus	Bonus de premier achat
+Extra Bonus	Bonus supplementaire
+Accessory	Accessoire
+Friend Gifts	Cadeaux d'amis
+Confirm Gift	Confirmer le cadeau
+Recipient Already Owns This	Le destinataire le possede deja
+Effect Preview	Apercu de l'effet
+Gift	Cadeau
+If unclaimed after ${1} hr. ${2} min., the cost will be refunded	Si non reclame apres ${1} h. ${2} min., le cout sera rembourse
+Gift claimed	Cadeau reclame
+Gift cost refunded by mail	Cout du cadeau rembourse par courrier
+or	ou
+And	Et
+Purchase limit reached	Limite d'achat atteinte
+Gift sent successfully. Please wait for the recipient to accept it.	Cadeau envoye avec succes. Veuillez attendre que le destinataire l'accepte.
+Go to Wardrobe	Aller au dressing
+Discount Ends In: ${1}	Fin de la reduction dans : ${1}
+Season Purchase Limit: ${1}/${2}	Limite d'achat de la saison : ${1}/${2}
+Global Purchase Limit: ${1}/${2}	Limite d'achat globale : ${1}/${2}
+Not owned	Non possede
+Obtained	Obtenu
+Redeemed	Echange
+Exchange failed	Echec de l'echange
+Awaiting payment...	En attente de paiement...
+Confirm exchange?	Confirmer l'echange ?
+Just a small gift	Un petit cadeau, sans pretention
+Enter a friend's name or UID to search	Entrez le nom ou l'UID d'un ami pour rechercher directement
+No friends available to receive gifts	Aucun ami disponible pour recevoir des cadeaux
+Currently trying on <color=#cc762a>${1}</color> Appearance items	Vous essayez actuellement <color=#cc762a>${1}</color> objet(s) d'apparence
+<color=#cc762a>${1}</color> valid items	<color=#cc762a>${1}</color> objet(s) valide(s)
+Selected (<color=#cc762a>${1}</color>)	Selectionne (<color=#cc762a>${1}</color>)
+Default	Par defaut
+Price - Ascending	Prix - Croissant
+Price - Descending	Prix - Decroissant
+Listing Time - Ascending	Date de mise en vente - Croissant
+Listing Time - Descending	Date de mise en vente - Decroissant
+Confirm and purchase	Confirmer et acheter
+Please select an item first.	Veuillez d'abord selectionner un objet.
+Confirm and purchase?	Confirmer l'achat ?
+Insufficient Balance	Solde insuffisant
+Your balance is insufficient. Go to Top Up?	Votre solde est insuffisant. Aller recharger ?
+Purchase (<color=#cc762a>${1}</color> total)	Acheter (<color=#cc762a>${1}</color> au total)
+Delete (<color=#cc762a>${1}</color> total)	Supprimer (<color=#cc762a>${1}</color> au total)
+Go Get	Aller obtenir
+Sorting Rules	Regles de tri
+Priority	Priorite
+Top Up	Recharger
+Add to Cart	Ajouter au panier
+Subtotal	Sous-total
+Shopping Cart	Panier
+No valid items	Aucun objet valide
+Apply	Appliquer
+Total:	Total :
+No private chats	Aucun message prive
+No friends found	Aucun ami trouve
+Group Chat	Discussion de groupe
+Stranger	Inconnu
+Cross-server	Inter-serveur
+Add Friend	Ajouter un ami
+Intimacy:	Intimite :
+Locate	Localiser
+Mini Window	Mini-fenetre
+Send	Envoyer
+Tap to enter text	Appuyez pour entrer du texte
+All Friends	Tous les amis
+Cross-server Friends	Amis inter-serveur
+Create Group	Creer un groupe
+About Cross-server Friends	A propos des amis inter-serveur
+Select a contact on the left to start chatting	Selectionnez un contact a gauche pour commencer a discuter
+1.The continent of Prontera is never short of Adventurers, and helping one another is considered its highest virtue.\n2.You can add other Adventurers as friends through the game world, chat channels, rankings, and more.\n3.After sending a friend request, you must wait for the other player to accept before you become friends.\n4.Team up with friends to participate in activities and complete quests to earn Intimacy Points and raise your Intimacy Level.\n5.Once you reach the required Intimacy Level, you will receive bonus effects when teamed up together.\n6.Friends can also exchange gifts to increase their Intimacy Points.	1.Le continent de Prontera ne manque jamais d'Aventuriers, et s'entraider est considere comme sa plus haute vertu.\n2.Vous pouvez ajouter d'autres Aventuriers en tant qu'amis via le monde du jeu, les canaux de discussion, les classements, etc.\n3.Apres avoir envoye une demande d'ami, vous devez attendre que l'autre joueur l'accepte.\n4.Faites equipe avec des amis pour participer a des activites et accomplir des quetes afin de gagner des points d'intimite et d'augmenter votre niveau d'intimite.\n5.Une fois le niveau d'intimite requis atteint, vous recevrez des effets bonus lorsque vous ferez equipe ensemble.\n6.Les amis peuvent egalement s'echanger des cadeaux pour augmenter leurs points d'intimite.
+My Group Chats	Mes discussions de groupe
+Create Group Chat	Creer une discussion de groupe
+Group Host: ${1}	Hote du groupe : ${1}
+Created: ${2}/${3}/${1}	Cree le : ${2}/${3}/${1}
+Invite	Inviter
+Set as Close Friends Group Chat	Definir comme discussion de groupe d'amis proches
+Group chat settings	Parametres de la discussion de groupe
+Leave group chat	Quitter la discussion de groupe
+Go add some friends now!	Allez ajouter des amis !
+No chat history	Aucun historique de discussion
+Tap to edit members	Appuyez pour modifier les membres
+Send Friend Request	Envoyer une demande d'ami
+Current Server	Serveur actuel
+Search player name or ID…	Rechercher un nom de joueur ou un ID...
+Applied	Demande
+Request	Demander
+Friend Recommendations:	Amis recommandes :
+Group Settings	Parametres du groupe
+Select Group	Selectionner un groupe
+Group Name	Nom du groupe
+Number of Members	Nombre de membres
+Group Host	Hote du groupe
+Ungrouped	Non groupe
+My Friends	Mes amis
+Enter a player name to search	Entrez un nom de joueur pour rechercher
+Disband Group	Dissoudre le groupe
+Members Selected: ${1}	Membres selectionnes : ${1}
+No Online members in this group	Aucun membre en ligne dans ce groupe
+Enter a friend's name	Entrez un nom d'ami
+Give ${1}	Offrir ${1}
+Heart Points +${1}	Points de coeur +${1}
+Intimacy Points +${1}	Points d'intimite +${1}
+Popularity Rankings	Classement de popularite
+Gifting Record	Historique des cadeaux
+Intimacy Help	Aide sur l'intimite
+My Heart Points:	Mes points de coeur :
+Their Popularity This Week:	Leur popularite cette semaine :
+All-Time Popularity:	Popularite totale :
+Change Friend	Changer d'ami
+Gift Message	Message du cadeau
+Enter a gift message	Entrez un message pour le cadeau
+Submit Anonymously	Envoyer anonymement
+Gift Quantity	Quantite du cadeau
+Affinity Level Bonus	Bonus de niveau d'intimite
+Intimacy with ${1}	Intimite avec ${1}
+Current Effect: ${1}	Effet actuel : ${1}
+Intimacy: Lv${1}	Intimite : Niv.${1}
+Max: Lv. ${1}	Max : Niv. ${1}
+How to Gain Affection:	Comment gagner de l'intimite :
+Ignore all	Ignorer tout
+Agree	Tout accepter
+Enter a name for the group…	Entrez un nom pour le groupe...
+Selected Friends: ${1}	Amis selectionnes : ${1}
+Create	Creer
+Enter a group name (up to 7 characters).	Entrez un nom de groupe (7 caracteres max).
+Selected: ${1}	Selectionne : ${1}
+Edit Group	Modifier le groupe
+Delete Group	Supprimer le groupe
+Enter your broadcast message	Entrez votre message de diffusion
+Gift History	Historique des cadeaux recus
+Select Friend	Selectionner un ami
+Edit Group Chat Name…	Modifier le nom de la discussion de groupe...
+Do Not Disturb	Ne pas deranger
+Tap a player's Portrait to Add Friend.	Appuyez sur le portrait d'un joueur pour l'ajouter en ami.
+Universal Mount	Monture universelle
+Combat Mount	Monture de combat
+Style Level	Niveau de style
+Ranking	Classement
+Mount Stats	Stats de la monture
+Active Mount Attributes	Attributs de monture actifs
+Source: <#b05142><${1}></color>	Source : <#b05142><${1}></color>
+Mount Appearance	Apparence de la monture
+Mount Skills	Competences de la monture
+Use Mount	Utiliser la monture
+${1} hr ${2} min	${1} h ${2} min
+Lv. ${1}	Niv. ${1}
+Unavailable	Indisponible
+1. Activating a mount automatically grants its corresponding Style Points. Each mount grants Style Points only once.\n2. Style Points accumulate as you unlock more mounts. Your total Style Points will never decrease. Battle Mounts do not grant Style Points.	1. L'activation d'une monture accorde automatiquement ses Points de style. Chaque monture n'accorde des Points de style qu'une seule fois.\n2. Les Points de style s'accumulent a mesure que vous debloquez des montures. Votre total ne diminuera jamais. Les montures de combat n'accordent pas de Points de style.
+Please set a default mount before use.	Veuillez definir une monture par defaut avant utilisation.
+Mount Info	Infos monture
+No rewards available to claim.	Aucune recompense disponible a reclamer.
+Obtain the Mount [${1}] permanently	Obtenir la monture [${1}] de facon permanente
+Mounts cannot be obtained repeatedly	Les montures ne peuvent pas etre obtenues plusieurs fois
+Obtain the mount [${1}] for a limited time	Obtenir la monture [${1}] pour une duree limitee
+Please land before initiating the Interaction.	Veuillez atterrir avant d'initier l'interaction.
+No gift history yet	Aucun historique de cadeaux
+Intimacy Bonus Effect:	Effet bonus d'intimite :
+Search results can't be empty.	Les resultats de recherche ne peuvent pas etre vides.
+Friend request sent.	Demande d'ami envoyee.
+They are already your friend.	C'est deja votre ami.
+You've reached the Add Friend limit.	Vous avez atteint la limite d'ajout d'amis.
+The other player's friend list is full.	La liste d'amis de l'autre joueur est pleine.
+You are on their Blocks list and cannot Add Friend.	Vous etes sur leur liste de blocage et ne pouvez pas ajouter d'ami.
+No matching target found.	Aucune cible correspondante trouvee.
+You have unfriended ${1}.	Vous avez supprime ${1} de vos amis.
+${1} is online!	${1} est en ligne !
+You are now friends with ${1}. Start chatting!	Vous etes maintenant ami avec ${1}. Commencez a discuter !
+This player is in Blocks. Remove them from Blocks before selecting Add Friend.	Ce joueur est dans les blocages. Retirez-le avant d'ajouter un ami.
+Removing player <color=#FA983A>${1}</color> will make you strangers and permanently reset your Intimacy. Confirm?	Supprimer le joueur <color=#FA983A>${1}</color> vous rendra etrangers et reinitialisera definitivement votre intimite. Confirmer ?
+Blocking <color=#FA983A>${1}</color> will remove them from your friends list and prevent you from receiving their messages. Your Intimacy and chat history will also be permanently deleted. Continue?	Bloquer <color=#FA983A>${1}</color> le supprimera de vos amis et vous empechera de recevoir ses messages. Votre intimite et l'historique des discussions seront egalement definitivement supprimes. Continuer ?
+Yesterday	Hier
+Enter a group name (up to seven characters)	Entrez un nom de groupe (sept caracteres max)
+Selected	Selectionne
+Are you sure you want to delete the current chat history?	Voulez-vous vraiment supprimer l'historique de discussion actuel ?
+Affection: +${1}	Affinite : +${1}
+Popularity: +${1}	Popularite : +${1}
+${1} gave ${2} ${3} * ${4}	${1} a offert ${2} ${3} * ${4}
+Group name cannot be empty	Le nom du groupe ne peut pas etre vide
+Group Chat name cannot be empty	Le nom de la discussion de groupe ne peut pas etre vide
+Delete this group?	Supprimer ce groupe ?
+Maximum number of groups reached	Nombre maximum de groupes atteint
+Maximum number of Group Chats reached	Nombre maximum de discussions de groupe atteint
+Maximum number of group Members reached	Nombre maximum de membres du groupe atteint
+Maximum number of Group Chat Members reached	Nombre maximum de membres de la discussion de groupe atteint
+Leave this Group Chat?	Quitter cette discussion de groupe ?
+Disband this Group Chat?	Dissoudre cette discussion de groupe ?
+Remove this Member from the Group Chat?	Retirer ce membre de la discussion de groupe ?
+Refreshing recommended friends is on cooldown	L'actualisation des amis recommandes est en recharge
+Cancel Close Friends Group Chat	Annuler la discussion de groupe d'amis proches
+${1} received ${2} ${3} * ${4}	${1} a recu ${2} ${3} * ${4}
+1. After a gift is sent, both friends will gain the corresponding values.\n2. Popularity: The value gained by the gift recipient after receiving a gift.\n3. Affection: The value gained by the sender after sending a gift.\n4. Intimacy: The value gained by both the sender and recipient after a gift is sent.	1. Apres l'envoi d'un cadeau, les deux amis gagnent les valeurs correspondantes.\n2. Popularite : La valeur gagnee par le destinataire du cadeau.\n3. Affinite : La valeur gagnee par l'expediteur apres l'envoi d'un cadeau.\n4. Intimite : La valeur gagnee par l'expediteur et le destinataire apres l'envoi d'un cadeau.
+Friends Info	Infos amis
+Intimacy Info	Infos intimite
+Group name has reached the character limit	Le nom du groupe a atteint la limite de caracteres
+You can send messages once they reach Lv. ${1}	Vous pourrez envoyer des messages une fois qu'il aura atteint le Niv. ${1}
+Anonymous Friend	Ami anonyme
+You cannot add yourself as friend.	Vous ne pouvez pas vous ajouter vous-meme.
+No recommended friends	Aucun ami recommande
+No new friend requests	Aucune nouvelle demande d'ami
+You	Vous
+Friend Chat	Discussion avec un ami
+Send Friend Gift	Offrir un cadeau a un ami
+Gifting Info	Infos cadeaux
+1. Gifts can only be sent between players who are friends with each other.\n2. The recipient must be Online to receive a gift.\n3. You can switch recipients on the gifting screen.\n4. Each gift grants different amounts of Intimacy and Affection. Once sent, both friends will receive the corresponding bonuses.\n5. Only premium gifts allow custom messages and trigger a flashy Entire Server Notification.	1. Les cadeaux ne peuvent etre envoyes qu'entre joueurs amis.\n2. Le destinataire doit etre en ligne pour recevoir un cadeau.\n3. Vous pouvez changer de destinataire sur l'ecran des cadeaux.\n4. Chaque cadeau accorde differentes quantites d'intimite et d'affinite. Une fois envoye, les deux amis recoivent les bonus correspondants.\n5. Seuls les cadeaux premium permettent des messages personnalises et declenchent une notification flamboyante sur tout le serveur.
+Similar Level	Niveau similaire
+Same Class	Meme classe
+Opposite-Gender Players	Joueurs du sexe oppose
+Recently Teamed Up	Recemment en equipe
+Welcome ${1} to the Group Chat	Bienvenue a ${1} qui a rejoint la discussion de groupe
+${1} left the Group Chat	${1} a quitte la discussion de groupe
+You've joined Group Chat ${1}. Say hello~	Vous avez rejoint la discussion de groupe ${1}. Venez dire bonjour~
+You must be friends before you can send gifts~	Vous devez etre amis avant de pouvoir offrir des cadeaux~
+1. Each player can have up to 50 Cross-server Friends.\n2. After a server merge, Cross-server Friends will automatically be added to My Friends.\n3. Cross-server Friends can team up for certain activities, but cannot send gifts.	1. Chaque joueur peut avoir jusqu'a 50 amis inter-serveur.\n2. Apres une fusion de serveurs, les amis inter-serveur seront automatiquement ajoutes a Mes amis.\n3. Les amis inter-serveur peuvent faire equipe pour certaines activites, mais ne peuvent pas s'envoyer de cadeaux.
+Search Results:	Resultats de recherche :
+Player not found	Joueur introuvable
+This player has disabled the friend Function	Ce joueur a desactive la fonction d'amis
+Level Bonus	Bonus de niveau
+Friends can increase Friendship by teaming up for activities or sending gifts	Les amis peuvent augmenter leur amitie en faisant equipe pour des activites ou en s'envoyant des cadeaux
+Like is only the beginning. My love for you will never end~	Aimer n'est que le debut, mon amour pour toi ne finira jamais~
+You received ${2} from ${1}. Message: ${3}	Vous avez recu ${2} de ${1}. Message : ${3}
+Enter player name	Entrez le nom du joueur
+Recommended Friends	Amis recommandes
+You're on this player's Blocks and cannot send messages	Vous etes sur la liste de blocage de ce joueur et ne pouvez pas lui envoyer de messages
+This player is on your Blocks list, so you cannot send them messages	Ce joueur est sur votre liste de blocage, vous ne pouvez pas lui envoyer de messages
+You cannot send messages to yourself	Vous ne pouvez pas vous envoyer de messages
+Benefits	Avantages
+${1} went offline	${1} s'est deconnecte
+Switched to anonymous gifting mode	Passe en mode cadeau anonyme
+Anonymous gifting mode disabled	Mode cadeau anonyme desactive
+Intimacy Level:	Niveau d'intimite :
+Intimacy Tier:	Palier d'intimite :
+Bonus:	Bonus :
+Intimacy	Intimite
+Current Cap	Plafond actuel
+Already Friends	Deja amis
+Group Members:	Membres du groupe :
+Claim Gift	Reclamer le cadeau
+Gift: ${1}	Cadeau : ${1}
+Group Chat Do Not Disturb	Ne pas deranger la discussion de groupe
+This Group Chat has been muted.	Cette discussion de groupe a ete mise en sourdine.
+Group Chat Name:	Nom de la discussion de groupe :
+You've already sent this player a friend request.	Vous avez deja envoye une demande a ce joueur.
+1. Rankings are updated in real time.\n2. For some rankings, click a column header to customize the sorting order.\n3. Settlement for the Battle Power Rankings occurs every Monday at 05:00, and ranking rewards are distributed.	1. Les classements sont mis a jour en temps reel.\n2. Pour certains classements, cliquez sur un en-tete de colonne pour personnaliser le tri.\n3. Le reglement du Classement de Puissance de Combat a lieu tous les lundis a 05h00, et les recompenses sont distribuees.
+Top Ten Players	Top 10 des joueurs
+Full Rankings	Classements complets
+Player	Joueur
+Power	Puissance
+No Adventurers made the rankings.	Aucun Aventurier n'a ete classe.
+Unranked	Non classe
+Friends and Guild Members Only	Amis et membres de guilde uniquement
+View Info	Voir les infos
+Rewards	Recompenses
+Rank ${1}–${2}	Rang ${1}–${2}
+Weekly Ranking Reward Settlement: ${1}${2} o'clock	Reglement hebdomadaire des recompenses de classement : ${1}${2} heures
+My Rank: ${1}	Mon rang : ${1}
+Daily Ranking Reward Settlement at ${1}	Reglement quotidien des recompenses de classement a ${1}h
+No rewards available	Aucune recompense disponible
+Power Rankings Help Text	Texte d'aide du Classement de Puissance
+(No Translation Required)	(Pas de traduction requise)
+The Journey Begins	Le voyage commence
+Hero Registry	Registre des heros
+Pet Not Deployed	Familier non deploye
+Me	Moi
+You haven't made the rankings yet, so there are no rewards to claim.	Vous n'etes pas encore classe, aucune recompense a reclamer.
+No one is currently ranked.	Personne n'est actuellement classe.
+Divine Armament Rank ${1}	Rang ${1} de l'Arme Divine
+You cannot view your own information.	Vous ne pouvez pas voir vos propres informations.
+Party: This feature is unavailable	Groupe : Cette fonctionnalite est indisponible
+Create Party	Creer un groupe
+Create Team	Creer un raid
+Search Party	Chercher un groupe
+Invitation Message	Message d'invitation
+Party request sent.	Demande de groupe envoyee.
+Party is already full	Le groupe est complet
+This party has been disbanded.	Ce groupe a ete dissous.
+Party requests are being sent too frequently. Please try again later.	Les demandes de groupe sont envoyees trop frequemment. Veuillez reessayer plus tard.
+No microphone detected on this device.	Aucun microphone detecte sur cet appareil.
+Call your party members to follow you?	Appeler les membres de votre groupe a vous suivre ?
+Call all Members in the team to follow you?	Appeler tous les membres du raid a vous suivre ?
+Party members cannot follow you in this area. Please enter a public area to summon them.	Les membres du groupe ne peuvent pas vous suivre dans cette zone. Veuillez aller dans une zone publique pour les appeler.
+${1} declined the rally invitation	${1} a refuse l'invitation de rassemblement
+Cannot follow the target player at their current location.	Impossible de suivre le joueur cible a son emplacement actuel.
+Leave the current party?	Quitter le groupe actuel ?
+Leave the current raid?	Quitter le raid actuel ?
+Transfer Leadership	Transferer le commandement
+Disable Chat	Desactiver le chat
+Unmute	Reactiver le chat
+Call Mio!!	Exclure du groupe
+Mute Voice Chat	Couper le chat vocal
+Unmute Voice	Reactiver la voix
+Profile Card	Carte de profil
+Appoint Deputy Leader	Nommer Chef adjoint
+Remove Deputy Leader	Retirer Chef adjoint
+${1} marked ${3} with the number ${2}	${1} a marque ${3} avec le numero ${2}
+Once selected, click to mark a target, or drag to mark an area on the ground.	Une fois selectionne, cliquez pour marquer une cible, ou faites glisser pour marquer une zone au sol.
+Talk	Parler
+Listen	Ecouter
+Mute	Couper le son
+${1} initiated a Placement confirmation. Are you ready?	${1} a lance une confirmation de placement. Etes-vous pret ?
+Confirm whether to transfer Party Leader status	Confirmer le transfert du statut de Chef de groupe
+Confirm transferring raid leadership	Confirmer le transfert du commandement du raid
+Are you sure you want to Call Mio!! this party member?	Voulez-vous vraiment exclure ce membre du groupe ?
+You have been removed from the party.	Vous avez ete retire du groupe.
+Appoint ${1} as Vice Leader?	Nommer ${1} comme Chef adjoint du raid ?
+The team can only appoint ${1} deputy leaders. The maximum number of deputy leaders has been reached.	Le raid ne peut nommer que ${1} chefs adjoints. Le nombre maximum est atteint.
+Remove ${1} as Deputy Leader?	Retirer ${1} de son poste de Chef adjoint ?
+Only the Party Leader can change the party name.	Seul le Chef de groupe peut changer le nom du groupe.
+Only the raid leader can change the party name.	Seul le Chef de raid peut changer le nom du raid.
+Party members who defeat monsters together on the same field map receive Extra bonuses\n2-player party: Base EXP, Job EXP, and item drop rate +20%\n3-player party: Base EXP, Job EXP, and item drop rate +30%\n4-player party: Base EXP, Job EXP, and item drop rate +40%\n5-player party: Base EXP, Job EXP, and item drop rate +50%	Les membres du groupe qui tuent des monstres ensemble sur la meme carte de terrain recoivent des bonus supplementaires\nGroupe de 2 : EXP de Base, EXP de Metier et taux de butin +20%\nGroupe de 3 : EXP de Base, EXP de Metier et taux de butin +30%\nGroupe de 4 : EXP de Base, EXP de Metier et taux de butin +40%\nGroupe de 5 : EXP de Base, EXP de Metier et taux de butin +50%
+Only the Party Leader can change the party objective.	Seul le Chef de groupe peut changer l'objectif du groupe.
+Only the raid leader can change the party objective.	Seul le Chef de raid peut changer l'objectif du raid.
+${1}, Party Objective: ${2},	${1}, Objectif du groupe : ${2},
+${1}, Power Requirement: ${2}, Objective: ${3},	${1}, Puissance requise : ${2}, Objectif : ${3},
+${1}'s Party	Groupe de ${1}
+Objective Filter:	Filtre d'objectif :
+Leave	Quitter le groupe
+Leave the raid	Quitter le raid
+Convert to Raid	Convertir en raid
+Convert to Party	Convertir en groupe
+Requests	Demandes
+Rally	Rassembler
+Gather Party Members	Rassembler les membres du groupe
+Gather Raid Members	Rassembler les membres du raid
+Recruitment	Recrutement
+Follow Leader	Suivre le Chef de groupe
+Follow Raid Leader	Suivre le Chef de raid
+End Following	Arreter de suivre
+Away	S'eloigner
+Offline	Hors ligne
+Drag Member info to edit the Party	Faites glisser les infos des membres pour modifier le groupe
+Party size will change.\nIf this is currently a 5-player Party, the Member limit will increase to a 40-player Raid.\nIf this is currently a 40-player Raid, it will be disbanded into 5-player Parties.\nContinue with Convert to Party?	La taille du groupe va changer.\nS'il s'agit actuellement d'un groupe de 5 joueurs, la limite de membres passera a 40 joueurs en raid.\nS'il s'agit actuellement d'un raid de 40 joueurs, il sera dissous en groupes de 5 joueurs.\nContinuer la conversion en groupe ?
+Recommended Players	Joueurs recommandes
+Recent	Recents
+Close Friends	Amis proches
+Guild Member	Membre de guilde
+${1} has invited you to join a Party.	${1} vous a invite a rejoindre un groupe.
+Invitations received during this login will be saved to the list.	Les invitations recues durant cette session seront sauvegardees dans la liste.
+This player is offline.	Ce joueur est hors ligne.
+This player is already in a Party.	Ce joueur est deja dans un groupe.
+This player is in an instance and cannot accept Party invitations.	Ce joueur est dans une instance et ne peut pas accepter les invitations de groupe.
+Request to Join Party sent.	Demande de groupe envoyee.
+Auto-Accept	Accepter automatiquement
+Clear List	Vider la liste
+Auto Battle Status cannot be changed while following.	L'etat de combat auto ne peut pas etre modifie en mode suivi.
+The target is too far away to target.	La cible est trop eloignee pour etre ciblee.
+You have not unlocked this content and cannot join this Party.	Vous n'avez pas debloque ce contenu et ne pouvez pas rejoindre ce groupe.
+You do not meet this Party's Power requirement and cannot join.	Vous ne remplissez pas les conditions de puissance de ce groupe et ne pouvez pas le rejoindre.
+Post	Publier
+Finder	Recherche de groupe
+Recruiting	Recrutement
+Gathering	Rassemblement
+Confirm announcement:	Confirmer l'annonce :
+Invite to Party	Inviter dans le groupe
+Recent Parties	Groupes recents
+Party Notifications	Notifications de groupe
+Party	Groupe
+Show today's received invitations in a notification window.	Afficher les invitations recues aujourd'hui dans une fenetre de notification.
+No valid information found yet...	Aucune information valide trouvee pour le moment...
+Join	Rejoindre
+Refresh	Actualiser
+Nearby Parties	Groupes a proximite
+Settings	Parametres
+Power:	Puissance :
+Up to 20 characters	20 caracteres maximum
+Enter keywords...	Entrez des mots-cles...
+Placement confirmation	Confirmation de placement
+No Guild	Aucune guilde
+<#5E3711>Fighting monsters with a Party on the same field map grants Extra bonuses.</color>\n1-player Party:\nBase EXP and Job EXP increased by 0%\nItem drop rate increased by 0%	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\nGroupe de 1 :\nEXP de Base et de Metier +0%\nTaux de butin +0%
+<#5E3711>Fighting monsters with a Party on the same field map grants Extra bonuses.</color>\n2-player Party:\nBase EXP and Job EXP increased by 25%\nItem drop rate increased by 30%	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\nGroupe de 2 :\nEXP de Base et de Metier +25%\nTaux de butin +30%
+<#5E3711>Fighting monsters with a Party on the same field map grants Extra bonuses.</color>\n3-player Party:\nBase EXP and Job EXP increased by 50%\nItem drop rate increased by 60%	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\nGroupe de 3 :\nEXP de Base et de Metier +50%\nTaux de butin +60%
+<#5E3711>Fighting monsters with a Party on the same field map grants Extra bonuses.</color>\n4-player Party:\nBase EXP and Job EXP increased by 75%\nItem drop rate increased by 90%	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\nGroupe de 4 :\nEXP de Base et de Metier +75%\nTaux de butin +90%
+<#5E3711>Fighting monsters with a Party on the same field map grants Extra bonuses.</color>\n4-player Party:\nBase EXP and Job EXP increased by 100%\nItem drop rate increased by 120%	<#5E3711>Combattre des monstres avec un groupe sur la meme carte octroie des bonus.</color>\nGroupe de 4 :\nEXP de Base et de Metier +100%\nTaux de butin +120%
+You cannot Request to Join Party while already in a Party.	Vous ne pouvez pas demander a rejoindre un groupe si vous etes deja dans un groupe.
+Invitations are being sent too frequently. Please try again later.	Les invitations sont envoyees trop frequemment. Veuillez reessayer plus tard.
+${1} swapped the positions of ${2} and ${3}.	${1} a echange les positions de ${2} et ${3}.
+Party Invite	Invitation de groupe
+Targets are being switched too frequently. Please try again later.	Les cibles sont changees trop frequemment. Veuillez reessayer plus tard.
+${1} moved ${2} to Party ${3}.	${1} a deplace ${2} dans le groupe ${3}.
+Remove Power Requirement	Retirer la limite de puissance
+You are already in a Party.	Vous etes deja dans un groupe.
+No Party exists with this ID.	Aucun groupe n'existe avec cet ID.
+Incorrect Party type.	Type de groupe incorrect.
+Do not have Permission	Pas la permission
+This is already the same Party type. No conversion is needed.	C'est deja le meme type de groupe. Aucune conversion necessaire.
+The Party no longer exists.	Le groupe n'existe plus.
+Already on the request list.	Deja dans la liste des demandes.
+Unable to retrieve player information	Impossible de recuperer les informations du joueur
+Party is full	Le groupe est complet
+Request List is Full	La liste des demandes est pleine
+On cooldown	En recharge
+The inviter has left the party	L'inviteur a quitte le groupe
+Already left the party	A deja quitte le groupe
+Maximum number of Deputy Raid Leaders reached	Nombre maximum de Chefs adjoints du raid atteint
+Already a Deputy Raid Leader	Est deja Chef adjoint du raid
+No longer a Deputy Raid Leader	N'est plus Chef adjoint du raid
+Not all members of the five-player party have been summoned	Tous les membres du groupe de cinq n'ont pas ete appeles
+The Party Leader is in an instance and cannot be followed	Le Chef de groupe est dans une instance et ne peut pas etre suivi
+Marker index out of range	Index de marqueur hors limites
+Invalid party objective	Objectif de groupe invalide
+Party objective level too low	Niveau d'objectif de groupe trop bas
+Party is being created	Le groupe est en cours de creation
+The invitee is in an instance	L'invite est dans une instance
+Player is offline	Le joueur est hors ligne
+The invitee is already in a party	L'invite est deja dans un groupe
+No longer on the application list	N'est plus dans la liste des demandes
+Follow Party Leader?	Suivre le Chef de groupe ?
+Follow Raid Leader?	Suivre le Chef de raid ?
+Ready check will be automatically declined in ${1} seconds	La confirmation de placement sera automatiquement refusee dans ${1} secondes
+${1} removed marker ${2}	Le joueur ${1} a retire le marqueur ${2}
+Level: ${1}	Niveau : ${1}
+Players: ${1}	Joueurs : ${1}
+You're summoning too quickly! Your party members can't keep up!	Vous rassemblez trop vite ! Vos membres ne peuvent pas suivre !
+Enter Follow Raid Leader mode	Entrer en mode Suivi du Chef de raid
+Enter Follow Leader mode	Entrer en mode Suivi du Chef de groupe
+Stop Following	Arreter de suivre
+${1} joined the party	${1} a rejoint le groupe
+${1} transferred Party Leader to ${2}	${1} a transfere le commandement du groupe a ${2}
+${1} appointed ${2} as Deputy Raid Leader	${1} a nomme ${2} Chef adjoint du raid
+${1} removed ${2} as Deputy Raid Leader	${1} a retire ${2} de son poste de Chef adjoint du raid
+No Objective	Aucun objectif
+Tap to Invite	Appuyez pour inviter
+Party Description:	Description du groupe :
+My Raid	Mon raid
+Players:	Joueurs :
+Voice Settings	Parametres vocaux
+Drag into the area to place a marker	Faites glisser dans la zone pour placer un marqueur
+Show invitations in the invitation pop-up	Afficher les invitations dans la fenetre contextuelle
+Misc	Divers
+AFK in the Field	AFK sur le terrain
+Parties:	Groupes :
+No current party invitations	Aucune invitation de groupe en cours
+No current party applications	Aucune demande de groupe en cours
+No players available to invite	Aucun joueur disponible a inviter
+Players: 1-40	Joueurs : 1-40
+Level: N/A	Niveau : N/A
+All Objectives	Tous les objectifs
+Refresh Time	Heure d'actualisation
+${1} left the party	${1} a quitte le groupe
+Start a raid Placement confirmation?	Lancer une confirmation de placement du raid ?
+Start Raid Placement confirmation	Lancer la confirmation de placement du raid
+${1}'s party is recruiting	Le groupe de ${1} recrute
+Party members summoned to follow	Membres du groupe appeles a suivre
+Recruitment message sent to the Recruitment channel	Message de recrutement envoye au canal de recrutement
+The Party Leader's channel is full. Auto-follow stopped	Le canal du Chef de groupe est plein. Suivi automatique arrete
+Free to Join	Rejoindre librement
+Status Change Notice	Avis de changement d'etat
+Enabling Follow will take control of Auto-Battle.	L'activation du suivi prendra le controle du combat auto.
+Enabling Auto-Battle will Pause following	L'activation du combat auto mettra en pause le suivi
+Voice Status Notice	Avis d'etat vocal
+Coming Soon	Bientot disponible
+This build is still in development. Stay tuned!	Cette build est en cours de developpement. Restez a l'ecoute !
+Not Learned	Non appris
+Skill slot cannot be empty	L'emplacement de competence ne peut pas etre vide
+Joined the party	Vous avez rejoint le groupe
+We look forward to welcoming all Adventurers!	Nous avons hate d'accueillir tous les Aventuriers !
+Party Objective	Objectif du groupe
+You do not have permission to perform this action	Vous n'avez pas la permission d'effectuer cette action
+Following party…	Suivi du groupe...
+Calling for help	Appel a l'aide
+Loading character information	Chargement des informations du personnage
+Leave Party	Quitter le groupe
+Party Voice	Chat vocal de groupe
+Follow	Suivre
+Party Marker	Marqueur de groupe
+Parties cannot Request to Join during Misc.	Les groupes ne peuvent pas demander a rejoindre pendant une activite.
+The Party Leader role cannot be transferred during Misc.	Le role de Chef de groupe ne peut pas etre transfere pendant une activite.
+Cannot invite players to Join the party in Misc	Impossible d'inviter des joueurs a rejoindre le groupe pendant une activite
+Players cannot be removed from the party in Misc	Les joueurs ne peuvent pas etre exclus du groupe pendant une activite
+Follow is prohibited in the Party Leader's Location.	Le suivi est interdit dans la zone du Chef de groupe.
+Rally actions are unavailable at your current Location.	Les actions de rassemblement ne sont pas disponibles dans votre zone actuelle.
+Follow is unavailable in the current Location.	Le suivi n'est pas disponible dans la zone actuelle.
+Join a guild	Rejoindre une guilde
+Create Guild	Creer une guilde
+Respond to Guild	Repondre a la guilde
+Players	Joueurs
+Activity	Activite
+Guild Master	Maitre de guilde
+Guild Benefit	Avantages de guilde
+Request All	Demander tout
+Guild Emblem	Embleme de guilde
+Guild Name	Nom de la guilde
+Emblem Design	Motif de l'embleme
+Emblem Border	Bordure de l'embleme
+Creation Cost:	Cout de creation :
+Guild Creation Response	Reponse a la creation de guilde
+Cancel Response	Annuler la reponse
+Responses	Reponses
+Time Left	Temps restant
+No Guild Available to Join	Aucune guilde disponible pour rejoindre
+Please enter a guild name...	Veuillez entrer un nom de guilde...
+Invalid input	Saisie invalide
+No Guild Information Found	Aucune information de guilde trouvee
+No Guild Information	Aucune information de guilde
+Please try again later	Veuillez reessayer plus tard
+Level too low	Niveau trop bas
+You have already joined a guild	Vous avez deja rejoint une guilde
+Request All has a ${1}-minute cooldown. Please try again later	L'option "Demander tout" a un temps de recharge de ${1} minutes. Veuillez reessayer plus tard
+You have reached the application limit	Vous avez atteint la limite de demandes
+Applications have been sent to all eligible guilds on the current list	Les demandes ont ete envoyees a toutes les guildes eligibles de la liste actuelle
+Guild ID: ${1}\nFormer Guild Name: ${2}	ID de guilde : ${1}\nAnciens noms de guilde : ${2}
+Former Guild Names: ${1}; ${2}; ${3}; ${4}; ${5} (Deprecated)	Anciens noms de guilde : ${1} ; ${2} ; ${3} ; ${4} ; ${5} (Obsolete)
+You cannot chat with yourself	Vous ne pouvez pas discuter avec vous-meme
+Bonuses	Bonus
+Salary	Salaire
+Skills	Competences
+Benefits Overview	Apercu des avantages
+This guild no longer exists	Cette guilde n'existe plus
+Guild is full	La guilde est complete
+The guild application list is full	La liste des demandes de guilde est pleine
+You have already applied to this guild	Vous avez deja postule a cette guilde
+Request sent	Demande envoyee
+Please enter ${1}-${2} characters	Veuillez entrer ${1}-${2} caracteres
+Please enter a recruitment message of no more than ${1} characters	Veuillez entrer un message de recrutement de ${1} caracteres maximum
+Please enter a guild name first	Veuillez d'abord entrer un nom de guilde
+The guild name is too short. Please enter another	Le nom de la guilde est trop court. Veuillez en entrer un autre
+The guild name is too long. Please enter another	Le nom de la guilde est trop long. Veuillez en entrer un autre
+The guild name is invalid. Please enter another	Le nom de la guilde est invalide. Veuillez en entrer un autre
+The guild name is already in use. Please enter another	Le nom de la guilde est deja utilise. Veuillez en entrer un autre
+Please enter a recruitment message first	Veuillez d'abord entrer un message de recrutement
+The recruitment message is invalid	Le message de recrutement est invalide
+The recruitment message is too long	Le message de recrutement est trop long
+Not enough items to create the guild	Pas assez d'objets pour creer la guilde
+You will spend <color=#C26B47>${1}*${2}</color> to create a guild. Creation Successful requires responses from <color=#C26B47>${4}</color> players within <color=#C26B47>${3}</color> hours. Create the guild? (The required items will be returned if guild creation fails.)	Vous allez depenser <color=#C26B47>${1}*${2}</color> pour creer une guilde. La creation reussit si <color=#C26B47>${4}</color> joueurs repondent dans les <color=#C26B47>${3}</color> heures. Creer la guilde ? (Les objets requis seront rendus en cas d'echec.)
+Creation Successful	Creation reussie
+Reach ${2} Responses within ${1} hours to become Responded. Once Responded, the creator will become the Guild Master via Auto assignment.	Atteignez ${2} reponses dans les ${1} heures pour valider. Une fois valide, le createur devient automatiquement Maitre de guilde.
+Responses: ${1}/${2}	Reponses : ${1}/${2}
+Response Time Remaining: ${1}	Temps de reponse restant : ${1}
+Canceling the response will cause guild creation to fail. Cancel the response?	L'annulation de la reponse fera echouer la creation de la guilde. Annuler la reponse ?
+Response canceled. Guild creation failed	Reponse annulee. Echec de la creation de la guilde
+Guild creation successful	Guilde creee avec succes
+Response canceled	Reponse annulee
+You have not responded to this guild	Vous n'avez pas repondu a cette guilde
+Recruitment information sent to the ${1} channel	Message de recrutement envoye au canal ${1}
+This can only be sent once every ${1} minutes	Ne peut etre envoye qu'une fois toutes les ${1} minutes
+No guilds are awaiting responses	Aucune guilde en attente de reponse
+Responded	Repondu
+Impeachment Requirements	Conditions de destitution
+The Guild Leader is eligible for Impeachment if they have been offline for ${1} days or earned less than ${3} Guild Contribution each week for the past ${2} consecutive weeks	Le Maitre de guilde est eligible a la destitution s'il est hors ligne depuis ${1} jours ou s'il a gagne moins de ${3} de contribution chaque semaine pendant les ${2} dernieres semaines consecutives
+A Guild Member must Join a guild at least ${1} days before they can Impeach	Un membre de guilde doit avoir rejoint la guilde depuis au moins ${1} jours pour pouvoir destituer
+Impeachment Process	Processus de destitution
+After initiating an Impeachment, the initiator must rally Guild Members to respond	Apres avoir lance une destitution, l'initiateur doit rallier les membres pour qu'ils repondent
+The initiator must receive responses from ${1} guild players (${3}% of players who logged in within ${2} days) for the Impeachment to succeed (the initiator responds automatically)	L'initiateur doit recueillir les reponses de ${1} joueurs de la guilde (${3}% des joueurs connectes ces ${2} derniers jours) pour que la destitution reussisse (l'initiateur repond automatiquement)
+Responses to the Impeachment must be completed within ${1} hours	Les reponses a la destitution doivent etre completees dans les ${1} heures
+The Impeachment is failed if the Initiator leaves the Guild voluntarily during the impeachment	La destitution echoue si l'initiateur quitte volontairement la guilde pendant la periode
+The Initiator will become the new Guild Master if the Impeachment is successful.	L'initiateur deviendra le nouveau Maitre de guilde si la destitution reussit.
+No Impeachment is currently underway. You may Impeach the Guild Leader	Aucune destitution n'est en cours. Vous pouvez destituer le Maitre de guilde
+You can Impeach after ${1}	Vous pouvez destituer apres ${1}
+Guild Master cannot self-impeach	Le Maitre de guilde ne peut pas se destituer lui-meme
+You must Join a guild at least ${1} days before you can Impeach	Vous devez avoir rejoint la guilde depuis au moins ${1} jours pour pouvoir destituer
+No grounds for impeachment. The Guild Master cannot be impeached.	Aucun motif de destitution. Le Maitre de guilde ne peut pas etre destitue.
+Spend ${1}${2} to Impeach Guild Leader ${3}?	Depenser ${1}${2} pour destituer le Maitre de guilde ${3} ?
+Insufficient fund, cannot initiate impeachment	Fonds insuffisants, impossible de lancer la destitution
+Impeachment initiated, waiting for other members to respond	Destitution lancee, en attente des autres membres
+Impeachment initiated	Destitution lancee
+Guild Member ${1} has initiated an Impeachment. You may Respond to Impeachment	Le membre de guilde ${1} a lance une destitution. Vous pouvez repondre a la destitution
+Responses:	Reponses :
+You are being impeached, unable to proceed.	Vous etes en cours de destitution, impossible d'effectuer cette action.
+Cancel the Impeachment of Guild Leader ${1}? You cannot Impeach again for ${2} hours after canceling.	Annuler la destitution du Maitre de guilde ${1} ? Vous ne pourrez plus destituer avant ${2} heures.
+You canceled the Impeachment of Guild Leader ${1}	Vous avez annule la destitution du Maitre de guilde ${1}
+You have initiated an Impeachment of Guild Leader ${1}. Selecting Leave Guild will automatically cancel the Impeachment. Are you sure you want to leave?	Vous avez lance une destitution du Maitre de guilde ${1}. Quitter la guilde annulera automatiquement la destitution. Voulez-vous vraiment quitter ?
+The Impeachment of Guild Leader ${1} was automatically canceled	La destitution du Maitre de guilde ${1} a ete automatiquement annulee
+Impeachment ended	Destitution terminee
+Impeach Guild Master	Destituer le Maitre de guilde
+Impeach	Destituer
+Cancel Impeachment	Annuler la destitution
+Respond to Impeachment	Repondre a la destitution
+Change Guild Name	Changer le nom de la guilde
+Guild Name:	Nom de la guilde :
+Previous Name:	Ancien nom :
+Confirm Change	Confirmer la modification
+No former name	Aucun ancien nom
+The name cannot be changed again for 7 days	Le nom ne pourra plus etre change avant 7 jours
+Use ${1} ${2} to Change Guild Name to ${3}?	Utiliser ${1} ${2} pour changer le nom de la guilde en ${3} ?
+Insufficient permissions	Permissions insuffisantes
+The guild name cannot be changed again for ${1} days	Le nom de la guilde ne pourra plus etre change avant ${1} jours
+Not enough ${1} to change the name	Pas assez de ${1} pour changer le nom
+The new name cannot be the same as the existing one	Le nouveau nom ne peut pas etre le meme qu'un nom existant
+Guild name changed successfully	Nom de la guilde change avec succes
+Valid for: ${1}	Valide pendant : ${1}
+Info	Infos
+Member	Membre
+Management	Gestion
+Leader	Chef
+Funds	Fonds
+Announcement	Annonce
+Guild News	Actualites de la guilde
+Go to Guild HQ	Retour a la guilde
+Edit Announcement	Modifier l'annonce
+Activity Info	Infos d'activite
+Display Filters	Afficher les filtres
+Trophy Earned	Haut-fait obtenu
+Gameplay Reward Earned	Recompense de jeu obtenue
+Title Earned	Titre obtenu
+Pet Obtained	Familier obtenu
+Other Guild News	Autres actualites de la guilde
+Posting Settings	Parametres de publication
+Do not post my content in Guild News	Ne pas publier mon contenu dans les actualites de la guilde
+Repost	Republier
+Switch topics randomly	Changer de sujet au hasard
+Share	Partager
+You have not joined a guild	Vous n'avez pas rejoint de guilde
+Enter an announcement (up to 160 characters)	Entrez une annonce (160 caracteres max)
+Enter an announcement first	Entrez d'abord une annonce
+The guild announcement contains inappropriate content	L'annonce de la guilde contient du contenu inapproprie
+The announcement is too long	L'annonce est trop longue
+Changed	Modifie
+Last Week's Activity: ${1}	Activite de la semaine derniere : ${1}
+Last Week's Active rating: ${1}	Note d'activite de la semaine derniere : ${1}
+No data	Aucune donnee
+Very Active	Tres actif
+Moderately Active	Moderement actif
+Very Inactive	Tres inactif
+Weekly Activity: Guild Members earn Guild Activity by completing guild content. Weekly Guild Activity is the sum of all Guild Members' activity each week	Activite hebdomadaire : Les membres de guilde gagnent de l'activite en completant du contenu de guilde. L'activite hebdomadaire de la guilde est la somme de l'activite de tous les membres chaque semaine
+Weekly Active rating: There are 4 Active rating tiers based on Weekly Activity:	Note d'activite hebdomadaire : Il y a 4 niveaux bases sur l'activite hebdomadaire :
+Very Active: <color=#7E7361>Weekly Activity ≥ ${1}</color>	Tres actif : <color=#7E7361>Activite hebdomadaire ≥ ${1}</color>
+Moderately Active: <color=#7E7361>${1} ≤ Weekly Activity ≤ ${2}</color>	Moderement actif : <color=#7E7361>${1} ≤ Activite hebdomadaire ≤ ${2}</color>
+Active: <color=#7E7361>${1} ≤ Weekly Activity ≤ ${2}</color>	Actif : <color=#7E7361>${1} ≤ Activite hebdomadaire ≤ ${2}</color>
+Very Inactive: <color=#7E7361>Weekly Activity ＜ ${1}</color>	Tres inactif : <color=#7E7361>Activite hebdomadaire ＜ ${1}</color>
+Disbandment Rules: If the guild's Weekly Active rating remains Very Inactive for ${1} consecutive weeks, the guild will automatically disband at 5 o'clock on Monday of week ${2} (the first 2 weeks after the guild is created do not count toward the inactivity period)	Regles de dissolution : Si la note d'activite de la guilde reste "Tres inactif" pendant ${1} semaines consecutives, la guilde sera automatiquement dissoute le lundi a 5h de la semaine ${2} (les 2 premieres semaines apres la creation ne comptent pas).
+Congratulations, ${1}!	Felicitations, ${1}!
+Please enter text to share first.	Veuillez d'abord entrer le texte a partager.
+Invalid share text.	Texte de partage invalide.
+Share text is too long.	Le texte de partage est trop long.
+You can't like your own post.	Vous ne pouvez pas aimer votre propre post.
+You are already in a guild.	Vous etes deja dans une guilde.
+Are you sure you want to Leave Guild?\n1. After you Leave Guild, your Guild Funds Donation records will be cleared. If you rejoin this guild within two weeks, your Guild Funds records will be restored.\n2. If you Leave Guild before an auction ends, you will not receive the Auction Dividend.	Voulez-vous vraiment quitter la guilde ?\n1. Apres avoir quitte la guilde, vos enregistrements de dons de fonds seront effaces. Si vous revenez dans les deux semaines, vos enregistrements seront restaures.\n2. Si vous quittez avant la fin d'une enchere, vous ne recevrez pas les dividendes de l'enchere.
+You must transfer guild leadership before you can Leave Guild.	Vous devez transferer le commandement avant de pouvoir quitter la guilde.
+You have left the guild.	Vous avez quitte la guilde.
+Are you sure you want to remove <color=#C26B47>${1}</color> from the guild?	Voulez-vous vraiment exclure <color=#C26B47>${1}</color> de la guilde ?
+That character does not exist.	Ce personnage n'existe pas.
+That player has not joined a guild.	Ce joueur n'a pas rejoint de guilde.
+Only outgoing management can be dismissed	Seuls les postes de direction sortants peuvent etre revoques
+Kicked out	Exclu
+Member Info	Infos du membre
+Guild Events	Evenements de guilde
+Event Activity	Activite des evenements
+Request List	Liste des demandes
+Level	Niveau
+Combat Power	Puissance de combat
+Weekly Activity	Activite hebdo
+Position	Poste
+Offline Time	Temps hors ligne
+Group Mail	Courrier de groupe
+Leave Guild	Quitter la guilde
+Honor Position	Poste d'honneur
+Confirm Removal	Confirmer l'exclusion
+Cancel Removal	Annuler l'exclusion
+Selected:	Selectionne :
+Event	Evenement
+Show Only My Events	Afficher uniquement mes evenements
+Position Changes	Changements de poste
+Member Arrivals and Departures	Arrivees et departs de membres
+Building Level-up	Amelioration des batiments
+Total Activity	Activite totale
+Event Name	Nom de l'evenement
+Title	Titre
+Application Time	Heure de la demande
+Log	Action
+Applicants: ${1}	Postulants : ${1}
+Reject All	Tout refuser
+Recruit Member	Recruter un membre
+Invited	Invite
+Combat Power Requirement	Puissance requise
+Refresh List	Actualiser la liste
+Online	En ligne
+Over ${1} hours	Plus de ${1} heures
+Over ${1} days	Plus de ${1} jours
+Over ${1} months	Plus de ${1} mois
+Select Members to Remove	Selectionnez les membres a exclure
+Change of member information	Changement des infos du membre
+Are you sure you want to remove the selected ${1} Guild Members?	Voulez-vous vraiment exclure les ${1} membres de guilde selectionnes ?
+Leave this screen?\nYour selections will be cleared when you leave.	Quitter cet ecran ?\nVos selections seront effacees.
+Messages can only be Sent once every ${1} hours. Please try again later.	Les messages ne peuvent etre envoyes qu'une fois toutes les ${1} heures. Veuillez reessayer plus tard.
+Tap to enter a message (max ${1} characters)	Appuyez pour entrer un message (max ${1} caracteres)
+This message will be Sent to all Guild Members. Send it now?	Ce message sera envoye a tous les membres de la guilde. L'envoyer maintenant ?
+Please enter a message first.	Veuillez d'abord entrer un message.
+Invalid content.	Contenu invalide.
+Content is too long.	Contenu trop long.
+Mail Sent	Courrier envoye
+Search Members	Rechercher un membre
+No Member info found.	Aucune info de membre trouvee.
+${1}: Level too low	${1} : Niveau trop bas
+${1} has joined a guild.	${1} a rejoint une guilde.
+${1}: Character does not exist	${1} : Le personnage n'existe pas
+Saved	Sauvegarde
+Sent to the World Chat channel.	Envoye au canal de discussion mondial.
+Position Appointment	Nomination a un poste
+Permission Management	Gestion des permissions
+Appoint Elite	Nommer Elite
+Confirm Appointment	Confirmer la nomination
+Cancel Appointment	Annuler la nomination
+Clear Appointments	Effacer les nominations
+Change Position	Changer de poste
+Current Position:	Poste actuel :
+Position Permission	Permissions du poste
+Vice Guild Master	Vice-Maitre de guilde
+Commander	Commandant
+Charisma Baby	Bebe Charisme
+Officer	Officier
+Edit permissions	Modifier les permissions
+Cancel Editing	Annuler l'edition
+Save edits	Sauvegarder les modifications
+Cannot appoint this position.	Impossible de nommer a ce poste.
+This position is full	Ce poste est complet
+You cannot appoint yourself	Vous ne pouvez pas vous nommer vous-meme
+Changes saved	Modifications sauvegardees
+${1} has not joined a guild	${1} n'a pas rejoint de guilde
+After an Adventurer joins a guild, the guild will grant them an Honor position based on the Member's historical contribution	Apres qu'un Aventurier a rejoint une guilde, la guilde lui accorde un poste d'honneur base sur sa contribution historique
+As historical contribution increases, the corresponding Honor position is granted automatically. Management positions take display priority	A mesure que la contribution historique augmente, le poste d'honneur correspondant est accorde automatiquement. Les postes de gestion ont priorite d'affichage
+Required Historical Contribution	Contribution historique requise
+My Position:	Mon poste :
+Some positions cannot be appointed	Certains postes ne peuvent pas etre nommes
+Leave this screen?\nLeaving will automatically clear your elite appointments	Quitter cet ecran ?\nQuitter effacera automatiquement vos nominations d'elite
+Leave this screen?\nLeaving will automatically cancel your edits	Quitter cet ecran ?\nQuitter annulera automatiquement vos modifications
+Copied	Copie
+Less than 1 minute ago	Il y a moins d'une minute
+${1} minutes ago	Il y a ${1} minutes
+${1} hours ago	Il y a ${1} heures
+${1} days ago	Il y a ${1} jours
+${1} months ago	Il y a ${1} mois
+${1} years ago	Il y a ${1} ans
+Loading...${1}%	Chargement...${1}%
+No news available	Aucune actualite pour le moment
+Respond	Repondre
+Level Up Preview	Apercu de l'amelioration
+Max level Effect	Effet au niveau max
+Requirement to level up:	Condition d'amelioration :
+This facility has reached Max level	Ce batiment a atteint le niveau maximum
+${1} reaches level ${2}	${1} atteint le niveau ${2}
+Facility Level-up	Amelioration du batiment
+Another guild building is currently undergoing Level-up. Please try again once it is complete	Un autre batiment de guilde est en cours d'amelioration. Veuillez reessayer une fois termine
+Not enough Guild Funds	Pas assez de fonds de guilde
+This building has reached Max level	Ce batiment a atteint son niveau maximum
+Spend ${1} Guild Funds to Level-up the ${2} building to level ${3}?	Depenser ${1} fonds de guilde pour ameliorer le batiment ${2} au niveau ${3} ?
+Start Level-up	Commencer l'amelioration
+Level-up in progress...	Amelioration en cours...
+This is the Guild Level. It governs guild growth and Benefits and determines the Level-up limit for other buildings	C'est le niveau de la guilde. Il regit la croissance et les avantages de la guilde et determine la limite d'amelioration des autres batiments
+Linked to the Guild Shop. Determines item unlocks and purchase limits	Lie a la Boutique de guilde. Determine le deblocage des objets et les limites d'achat
+Linked to Guild Skills. Determines the Skill Level limit for Guild Skills	Lie aux competences de guilde. Determine la limite de niveau des competences de guilde
+Guild Member limit increased from ${1}→${2}	Limite de membres de la guilde augmentee de ${1}→${2}
+Guild Funds limit increased from ${1}→${2}	Limite de fonds de guilde augmentee de ${1}→${2}
+Upgrade to unlock more new items	Ameliorez pour debloquer plus de nouveaux objets
+Level-up to unlock a higher Skill Level limit	Ameliorez pour debloquer une limite de niveau de competence plus elevee
+Tips	Aide
+This activity is unavailable on the day you change guilds	Cette activite est indisponible le jour ou vous changez de guilde
+Event not yet started	L'evenement n'a pas encore commence
+Not in the event period	Pas pendant la periode de l'evenement
+Level too low to participate	Niveau trop bas pour participer
+Goods Needed by the Caravan	Marchandises demandees par la caravane
+Asking for Aid	Demande d'aide en cours
+Departure Rewards	Recompenses de depart
+Load ${1}/${2} to Get Help	Chargez ${1}/${2} pour demander de l'aide
+Cargo: ${1}/${2}	Fret : ${1}/${2}
+Load 5 or more items to depart	Chargez 5 objets ou plus pour partir
+Load <color=#a6e26c>6/7/8</color> items to earn Additional rewards	Chargez <color=#a6e26c>6/7/8</color> objets pour gagner des recompenses supplementaires
+This item is Sold out	Cet objet est epuise
+The caravan has departed	La caravane est partie
+Item submitted	Objet soumis
+Item expired	Objet expire
+Load ${1} goods before you can Get Help	Chargez ${1} marchandises avant de pouvoir demander de l'aide
+You can only Get Help for this item 1 time every ${1} minutes	Vous ne pouvez demander de l'aide pour cet objet qu'une fois toutes les ${1} minutes
+Get Help limit reached	Limite de demandes d'aide atteinte
+Get Help request sent to the Help screen	Demande d'aide envoyee a l'ecran d'aide
+Not enough items	Pas assez d'objets
+Departure successful	Depart reussi
+Load ${1} or more items before departing	Chargez ${1} objets ou plus avant de partir
+Loading more goods grants more Additional rewards. Depart now?	Charger plus de marchandises accorde plus de recompenses supplementaires. Partir maintenant ?
+The caravan has departed. It will return after 5:00 Tomorrow	La caravane est partie. Elle reviendra apres 5h00 demain
+[Caravan Help] ${1} posted a request for ${2}X${3} [Tap to Help]	[Entraide Caravane] ${1} a demande ${2}X${3} [Appuyez pour aider]
+Help limit reached	Limite d'aide atteinte
+Get Help request expired	Demande d'aide expiree
+Get Help Cargo	Marchandises demandees
+${1}'s Get Help Request	Demande d'aide de ${1}
+Assistance Reward	Recompense d'aide
+Helped Today: ${1}/${2}	Aide aujourd'hui : ${1}/${2}
+Help Load	Aider a charger
+You cannot help load an item you submitted through Get Help.	Vous ne pouvez pas aider a charger un objet que vous avez demande
+${1} helped load it	${1} a aide a charger
+No cargo currently needs loading	Aucune marchandise a aider a charger pour le moment
+Loaded	Charge
+Get Help	Demander de l'aide
+You are participating in a Guild event. Are you sure you want to leave this area?	Vous participez a un evenement de guilde. Voulez-vous vraiment quitter cette zone ?
+You are currently in combat. Are you sure you want to leave this area?	Vous etes en combat. Voulez-vous vraiment quitter cette zone ?
+Current Guild Funds cap: ${1}	Plafond actuel des fonds de guilde : ${1}
+Please do it first	Veuillez d'abord effectuer l'action
+Guild Member limit increased to ${1}	Limite de membres de guilde augmentee a ${1}
+Guild Funds limit increased to ${1}	Limite de fonds de guilde augmentee a ${1}
+d	j
+Hour	Heure
+Opens Daily	Ouvert quotidiennement
+Opens Monday	Ouvert le lundi
+Opens in ${1} hours	Ouvre dans ${1} heures
+Opens in ${1} minutes	Ouvre dans ${1} minutes
+Opens within 1 minute	Ouvre dans moins d'une minute
+Event in Progress	Evenement en cours
+${1} building has not reached Lv. ${2}	Le batiment ${1} n'a pas atteint le Niv. ${2}
+${1} reaches Lv. <color=#ff0000>${2}</color>	${1} atteint le Niv. <color=#ff0000>${2}</color>
+Opens Tuesday	Ouvert le mardi
+Opens Wednesday	Ouvert le mercredi
+Opens Thursday	Ouvert le jeudi
+Opens Friday	Ouvert le vendredi
+Opens Saturday	Ouvert le samedi
+Opens Sunday	Ouvert le dimanche
+Quest Expired	Quete expiree
+You have initiated an impeachment against Guild Leader ${1}. Cancel Impeachment?	Vous avez lance une destitution contre le Maitre de guilde ${1}. Annuler la destitution ?
+Guild Leader:	Chef de guilde :
+Awaiting Response	En attente de reponse
+Countdown:	Compte a rebours :
+Guild Fund Description	Description des fonds de guilde
+Tap to enter a Guild Declaration	Appuyez pour entrer une declaration de guilde
+Power Requirement:	Puissance requise :
+Royal Caravan	Caravane Royale
+Wandering Caravan	Caravane Itinerante
+Refresh all items that haven't been submitted or used Get Help? Are you sure?	Actualiser tous les objets non soumis et non demandes ? Confirmer ?
+${1}noticed your Get Help request and helped you submit the item.	${1} a remarque votre demande d'aide et vous a aide a soumettre l'objet.
+Get Help Today: ${1}/${2}	Demandes d'aide aujourd'hui : ${1}/${2}
+Refreshed Today: ${1}/${2}	Actualise aujourd'hui : ${1}/${2}
+Load Rewards	Recompenses de chargement
+Lowest unit price selected based on the required quantity.	Prix unitaire le plus bas selectionne selon la quantite requise.
+There are currently no items to purchase.	Il n'y a actuellement aucun objet a acheter.
+I helped you load ${1} ${2} during the Guild Caravan event.	Je vous ai aide a charger ${1} ${2} lors de l'evenement Caravane de guilde.
+Departure Reward for Fully Loading ${1} Item Types	Recompense de depart pour le chargement complet de ${1} types d'objets
+My Aid Requests	Mes demandes d'aide
+Open All Day	Ouvert toute la journee
+No content available to refresh.	Aucun contenu a actualiser.
+<size=54>Guild</size> Caravan	Caravane de <size=54>guilde</size>
+Quick Buy	Achat rapide
+Cancel Help Request	Annuler la demande d'aide
+Select All	Tout selectionner
+Trade - Sold out	Hotel des ventes - Epuise
+Unit Price: <sprite name="${1}"> ${2}	Prix unitaire : <sprite name="${1}"> ${2}
+Total Price:	Prix total :
+Already refreshed today	Deja actualise aujourd'hui
+Stock: ${1}	Stock : ${1}
+Black Gold prices have soared today.	Les prix de l'Or Noir ont grimpe aujourd'hui.
+Recent Average Trade Price${1}	Prix moyen d'echange recent${1}
+Today's data updates daily at ${1}	Les donnees du jour sont mises a jour quotidiennement a ${1}
+Stall Count	Nombre d'etals
+Trade Fee${1}	Frais d'echange${1}
+List Resources	Mettre des ressources en vente
+Guild Inventory	Inventaire de guilde
+Update	Mettre a jour
+Item	Objet
+Order Number	Numero de commande
+Actual Earnings	Gains reels
+Fee	Frais
+Keep up to 20 records	Conserve jusqu'a 20 enregistrements
+When an item is sold, the System will charge ${1} of the total price as a fee	Lorsqu'un objet est vendu, le systeme preleve ${1} du prix total comme frais
+Guild Military Supplies are about to exceed the limit. Any excess will be discarded. Continue?	Les ressources militaires de la guilde vont bientot depasser la limite. L'excedent sera perdu. Continuer ?
+Guild Management can Trade Military Supplies here, using Guild Funds as the Currency	La gestion de guilde peut echanger des fournitures militaires ici, en utilisant les fonds de guilde comme monnaie
+Stall updated	Etal mis a jour
+Sell: ${1}	Vendre : ${1}
+Please enter a multiple of ${1}	Veuillez entrer un multiple de ${1}
+You can list again in ${1} seconds	Vous pourrez remettre en vente dans ${1} secondes
+Data updates once per hour	Les donnees sont mises a jour toutes les heures
+Online Members:	Membres en ligne :
+Guild Permissions	Permissions de guilde
+Drops	Butin
+Reward Count	Nombre de recompenses
+Last Battle Report	Rapport de la derniere bataille
+Refresh Time:	Heure d'actualisation :
+Today's Remaining Reward Count	Nombre de recompenses restantes aujourd'hui
+Participation Rewards	Recompenses de participation
+First Strike Reward	Recompense de premiere frappe
+Final Blow Reward	Recompense de coup final
+All MVPs share the same Reward Count\nReward Count resets daily at 5	Tous les MVP partagent le meme nombre de recompenses\nLe nombre de recompenses se reinitialise chaque jour a 5h
+Best Attacker	Meilleur attaquant
+Best Healing	Meilleur soin
+Most Damage Taken	Plus de degats subis
+Report	Rapport
+First Strike Owner	Auteur de la premiere frappe
+Final blow	Coup final
+Score Ranking	Classement par points
+Damage Ranking	Classement des degats
+Damage Taken Ranking	Classement des degats subis
+Healing Ranking	Classement des soins
+Death Ranking	Classement des morts
+Team Name	Nom de l'equipe
+Damage	Degats
+TIPS: Only the top 100 teams are shown. All participating teams receive rewards, and higher rankings grant better rewards	TIPS : Seules les 100 meilleures equipes sont affichees. Toutes les equipes participantes recoivent des recompenses, plus le rang est eleve, meilleures sont les recompenses
+Decay	Decroissance
+If a team has a Member with no Reward Count remaining, its score will be reduced by a certain percentage	Si une equipe compte un membre sans recompense restante, son score est reduit d'un certain pourcentage
+Team	Equipe
+First Strike	Premiere frappe
+Final Blow	Coup final
+DMG Taken	Degats subis
+Death	Morts
+Map Appeared: ${1}	Carte d'apparition : ${1}
+No Adventurer has defeated this MVP yet!	Aucun Aventurier n'a encore vaincu ce MVP !
+Respawns after ${1}	Reapparait dans ${1}
+MVP Rules	Regles des MVP
+Basic Rules:\n1. MVPs share HP across multiple channels. When an MVP appears, it can be found and fought on every channel, and all battle contributions count toward the rankings.\nReward Rules:\n1. MVP rewards are divided into four types: Team Rewards, Participation Rewards, First Strike Rewards, and Final Blow Rewards. Each type has an independent Reward Count and does not affect the others. Click the Reward Count for details.\n2. Participation Rewards and Team Rewards have a Chance to contain Rare rewards such as cards. The higher the team's ranking, the greater the Chance of receiving them.\nRanking Rules:\n1. After an MVP is defeated, scores are calculated for all participating teams based on damage dealt, damage taken, Healing Volume, and death count. Deaths deduct a small number of points. All participating teams are then ranked by score.\n2. If a team has a Member who has reached the Team Reward limit, its total score will be reduced by a certain percentage. The more Members who have reached the limit, the greater the reduction.	Regles de base :\n1. Les MVP partagent leurs HP sur plusieurs canaux. Lorsqu'un MVP apparait, il peut etre trouve et combattu sur chaque canal, et toutes les contributions au combat comptent pour le classement.\nRegles des recompenses :\n1. Les recompenses MVP sont divisees en quatre types : Recompenses d'equipe, de participation, de premiere frappe et de coup final. Chaque type a un nombre independant et n'affecte pas les autres. Cliquez sur le nombre pour plus de details.\n2. Les recompenses de participation et d'equipe ont une chance de contenir des recompenses rares comme des cartes. Plus le rang de l'equipe est eleve, plus la chance est grande.\nRegles de classement :\n1. Apres avoir vaincu un MVP, les scores sont calcules pour toutes les equipes participantes en fonction des degats infliges, subis, des soins et du nombre de morts. Les morts enlevent un petit nombre de points. Les equipes sont ensuite classees par score.\n2. Si une equipe compte un membre ayant atteint la limite de recompenses d'equipe, son score total sera reduit d'un certain pourcentage. Plus il y a de membres dans ce cas, plus la reduction est grande.
+Please select a direction	Veuillez choisir une direction
+Contact Guild Master	Contacter le Maitre de guilde
+MVP status updated	Statut MVP actualise
+Show updated only	Afficher uniquement les actualises
+Today's Reward Count has been exhausted. You cannot receive any more rewards	Le nombre de recompenses du jour est epuise. Vous ne pouvez plus recevoir de recompenses
+Congrats on Obtaining the following rewards	Felicitations, vous avez obtenu les recompenses suivantes
+Today's Remaining Claim Count:	Nombre de reclamations restantes aujourd'hui :
+You are already on the Map Appeared for this MVP. Find it yourself!	Vous etes deja sur la carte ou le MVP est apparu. Trouvez-le vous-meme !
+Challenge	Defier
+MVP Kill	Elimination de MVP
+No Records	Aucun enregistrement
+Basic	Base
+Show	Afficher
+Chat Settings	Parametres du chat
+No settings Function available	Aucune fonction de parametres disponible
+Switch Target	Changer de cible
+Nearest	Le plus proche
+Low HP	PV les plus bas
+Chase Distance	Distance de poursuite
+Additional Skill Range	Portee supplementaire des competences
+Lock Skill Indicator	Indicateur de competence verrouillee
+Close	Fermer
+Display Skill Range	Afficher la portee des competences
+Auto Skills	Competences auto
+Go to Settings	Aller aux parametres
+AFK Mode	Mode AFK
+Attack While Moving	Attaquer en se deplacant
+Attack in Place	Attaquer sur place
+Range	Portee
+Privacy	Confidentialite
+Display Character Info	Afficher les infos du personnage
+Key Settings	Parametres des touches
+Display UI Buttons	Afficher les boutons de l'interface
+Skill bar 1	Barre de competences 1
+Skill bar 2	Barre de competences 2
+Skill bar 3	Barre de competences 3
+Skill bar 4	Barre de competences 4
+Skill bar 5	Barre de competences 5
+Skill bar 6	Barre de competences 6
+Skill Bar 7	Barre de competences 7
+Skill Bar 8	Barre de competences 8
+Skill Bar 9	Barre de competences 9
+Quick Potion	Potion rapide
+Forward	Avancer
+Move back	Reculer
+Move left	Aller a gauche
+Move right	Aller a droite
+Map	Carte
+This conflicts with the shortcut for Function ${1}. Swap their shortcuts?	Cela entre en conflit avec le raccourci de la fonction ${1}. Echanger leurs raccourcis ?
+Save shortcut settings?	Sauvegarder les parametres des raccourcis ?
+This will reset all shortcuts. Continue?	Cela reinitialisera tous les raccourcis. Continuer ?
+Account	Compte
+Switch Character	Changer de personnage
+Log Out	Se deconnecter
+Are you sure you want to log out?	Voulez-vous vraiment vous deconnecter ?
+Sound	Son
+Master	General
+Music	Musique
+Effects	Effets
+Character Voice	Voix du personnage
+Voice Pack	Pack vocal
+Switch Selected Target by Key	Changer la cible selectionnee par touche
+All Nearby Targets	Toutes les cibles a proximite
+Nearby Targets with Both High Priorities	Cibles proches avec deux hautes priorites
+Target Priority	Priorite des cibles
+Smart Healing	Smart Soin
+Casting Settings	Parametres d'incantation
+Casting Method	Methode d'incantation
+Normal Casting	Incantation normale
+Quick Casting	Incantation rapide
+Reset Keys	Reinitialiser les touches
+Official Recommended Keys:	Touches officielles recommandees :
+Classic Mode	Mode classique
+Modern Mode	Mode moderne
+Please choose an appropriate key	Veuillez choisir des touches appropriees
+Move	Deplacement
+Function	Fonction
+Keyboard Movement	Deplacement au clavier
+Keyboard	Clavier
+Mouse	Souris
+Right-Click Movement	Deplacement au clic droit
+Chase with Drag Skills	Poursuite avec competences par glisser-deposer
+Chase Locked Target	Poursuivre la cible verrouillee
+Do Not Chase	Ne pas poursuivre
+Default Drag Skill Position	Position par defaut des competences par glisser-deposer
+Farthest Point Ahead	Le plus loin devant
+Your Position	Votre position
+Farthest Edge of Nearby Unit	Bord le plus eloigne des unites proches
+Stop Moving	Arreter de se deplacer
+Smart Casting	Incantation intelligente
+Language	Langue
+Skill Callout Display Range	Portee d'affichage des cris de competence
+You and Party Members	Vous et les membres du groupe
+Only Self	Soi uniquement
+Skill Callout Display Density	Densite d'affichage des cris de competence
+High	Elevee
+Medium	Moyenne
+Low	Faible
+Selected Target	Cible selectionnee
+Continuously Normal Attack the Selected Target	Attaque normale continue sur la cible selectionnee
+Name Information	Infos du nom
+HP Bar	Barre de vie
+Damage Numbers	Chiffres de degats
+You and Your Team	Vous et votre equipe
+You and Enemies	Vous et les ennemis
+Hide	Masquer
+Name Position	Position du nom
+Above	Au-dessus
+Below	En dessous
+General Display	Affichage general
+Max Characters on Screen	Max de personnages a l'ecran
+System Settings	Parametres systeme
+PC Mode	Mode PC
+Sound Settings	Parametres sonores
+Hard Lock	Verrouillage dur
+Semi-Soft Lock	Verrouillage semi-souple
+Full Soft Lock	Verrouillage souple total
+Hide All	Ne rien afficher
+Ultimate Skill Camera	Camera de competence ultime
+Same Faction	Meme faction
+Enemy Team	Equipe ennemie
+Skill Callouts	Cris de competence
+Stationary Skill Follow-Up	Suivi des competences statiques
+Follow-Up Logic	Logique de poursuite
+Target	Selection de cible
+Green	Vert
+Dark Green	Vert fonce
+Blue	Bleu
+Yellow	Jaune
+Red	Rouge
+White	Blanc
+HP Bar Color Settings	Parametres de couleur de la barre de vie
+Name Color Settings	Parametres de couleur du nom
+Custom Layout	Disposition personnalisee
+Graphics	Graphismes
+Graphics Settings	Parametres graphiques
+UI Scale	Echelle de l'interface
+Always Display	Toujours afficher
+Drag UI elements to reposition them.	Faites glisser les elements de l'interface pour les repositionner.
+Restore default	Restaurer par defaut
+Save the current layout?	Sauvegarder la disposition actuelle ?
+Adjust Scale	Ajuster l'echelle
+The UI scale is too large for the current resolution and has been automatically adjusted to ${1}.	L'echelle de l'interface est trop grande pour la resolution actuelle et a ete automatiquement ajustee a ${1}.
+Scale	Echelle
+Opacity	Opacite
+Very Low	Tres bas
+Cursor Style	Style du curseur
+Show Cursor	Afficher le curseur
+Cursor Scale	Echelle du curseur
+Shift + Right-click to control the camera	Maj + clic droit pour controler la camera
+Frame Rate	Frequence d'images
+Anti-Aliasing	Anticrenelage
+Self and Party	Soi et groupe
+Purple	Violet
+Item bar 1	Barre d'objets 1
+Item bar 2	Barre d'objets 2
+Item bar 3	Barre d'objets 3
+Item bar 4	Barre d'objets 4
+Item Bar 5	Barre d'objets 5
+Item Bar 6	Barre d'objets 6
+Using Unstuck will cause your Character to die. This cannot be undone. After death, use Revive to complete Unstuck. Are you sure you want to proceed?	Utiliser le deblocage entrainera la mort de votre personnage. C'est irreversible. Apres la mort, utilisez la resurrection pour terminer le deblocage. Confirmer ?
+Mouse Move	Deplacement a la souris
+Move Method	Methode de deplacement
+Left Tap	Clic gauche
+Right Tap	Clic droit
+Adjust Camera	Ajuster la camera
+Drag with Mouse Right Tap	Glisser avec le clic droit
+Mouse Left Tap Drag	Glisser avec le clic gauche
+Shift+Mouse Right Tap and Drag	Maj + glisser avec le clic droit
+Shift+Mouse Left Tap to Drag	Maj + glisser avec le clic gauche
+Camera controls conflict with the Select/Move key bindings. Please change them.	Les commandes de la camera entrent en conflit avec les touches de selection/deplacement. Veuillez les modifier.
+Mouse Left Tap	Clic gauche
+Shift+Mouse Left Tap	Maj + clic gauche
+Shift+Mouse Right Tap	Maj + clic droit
+Off	Fermer
+Loading	Chargement
+Preparing to load the game. Please wait.	Preparation du chargement du jeu. Veuillez patienter.
+Failed to load the game. Please check your network connection. (Error Code: ${1})	Echec du chargement du jeu. Veuillez verifier votre connexion reseau. (Code d'erreur : ${1})
+A new version is available. Please update the game to continue.	Une nouvelle version est disponible. Veuillez mettre a jour le jeu pour continuer.
+A new version is available. Please update for a better gameplay experience.	Une nouvelle version est disponible. Veuillez mettre a jour pour une meilleure experience de jeu.
+News	Actualites
+A new version is available! Update before entering the game to receive an <color=#F2A35D>Update Reward</color>! We recommend updating over Wi-Fi.	Une nouvelle version est disponible ! Mettez a jour avant d'entrer dans le jeu pour recevoir une <color=#F2A35D>Recompense de mise a jour</color> ! Nous vous recommandons de mettre a jour en Wi-Fi.
+The game resource pack has been updated. Approximately <color=#F2A35D>${1} MB</color> of data must be downloaded. Please update before entering the game. We recommend updating over Wi-Fi.	Le pack de ressources du jeu a ete mis a jour. Environ <color=#F2A35D>${1} MB</color> de donnees doivent etre telechargees. Veuillez mettre a jour avant d'entrer dans le jeu. Nous vous recommandons de le faire en Wi-Fi.
+You are not connected to Wi-Fi. Download the resources anyway?	Vous n'etes pas connecte au Wi-Fi. Telecharger les ressources quand meme ?
+Downloading:	Telechargement :
+Updating the game. Please wait.	Mise a jour du jeu. Veuillez patienter.
+Update complete. Please restart the game.	Mise a jour terminee. Veuillez redemarrer le jeu.
+Restart Now	Redemarrer maintenant
+Account Login	Connexion au compte
+I have read and agree to the Service Agreement and Privacy Policy.	J'ai lu et j'accepte les Conditions d'utilisation et la Politique de confidentialite.
+Client Repair	Reparation du client
+If the game client encounters an error, you can use this Function to attempt a repair.\n Repairing will close the game. Please reopen it manually.	En cas d'anomalie du client, vous pouvez utiliser cette fonction pour tenter de le reparer.\n La reparation fermera le jeu, veuillez le rouvrir manuellement.
+Repair Now	Reparer maintenant
+Too many attempts. Please try again later.	Trop de tentatives. Veuillez reessayer plus tard.
+Agreements	Accords
+Repair	Reparer
+Server	Serveur
+Existing Characters	Personnages existants
+Last Login: ${1}	Derniere connexion : ${1}
+New Server	Nouveau serveur
+Good	Bon
+Crowded	Encombre
+Hot	Tres frequente
+Full	Complet
+Wait	Attendre
+Traveling to ${1} ${2}	En route vers ${1} ${2}
+Estimated Wait: <color=#63a22b>${1}</color>	Temps d'attente estime : <color=#63a22b>${1}</color>
+<color=#BFC8D5>If you exit, you will need to rejoin the queue. Please choose carefully.</color>	<color=#BFC8D5>Si vous quittez, vous devrez rejoindre la file d'attente. Veuillez choisir avec prudence.</color>
+Account Management	Gestion du compte
+Last Login	Derniere connexion
+Choose another login method	Choisir un autre mode de connexion
+Select character	Selectionner un personnage
+Create Character	Creer un personnage
+Start Game	Commencer le jeu
+Delete Character	Supprimer le personnage
+Deleting a character has a ${1}-day waiting period. Once permanently deleted, the data cannot be recovered. If you are sure you want to Delete Character, enter “YES” in the field below.	La suppression d'un personnage a une periode d'attente de ${1} jours. Une fois supprime definitivement, les donnees ne pourront pas etre recuperees. Si vous etes sur de vouloir supprimer le personnage, entrez “YES” ci-dessous.
+Pending Deletion	En attente de suppression
+Banned	Banni
+Character banned. Unseal time:	Personnage banni. Date de deblocage :
+Sign in with Google	Se connecter avec Google
+Sign in with Facebook	Se connecter avec Facebook
+Sign in with Apple	Se connecter avec Apple
+Sign in with Twitter	Se connecter avec Twitter
+Visitor Login	Connexion visiteur
+To enter the game, check the box to agree to the terms below.	Pour entrer dans le jeu, cochez la case pour accepter les conditions ci-dessous.
+Enter Character name	Entrez le nom du personnage
+Password:	Mot de passe :
+Hairstyle	Coiffure
+Select Gender	Choisir le sexe
+Color	Couleur
+Account:	Compte :
+Initialization failed. Please try again.	Echec de l'initialisation. Veuillez reessayer.
+Beginner Season	Saison debutant
+Cross-Server Season	Saison inter-serveur
+Scenario:	Scenario :
+Resource Download	Telechargement des ressources
+Download Pause because you are using mobile data.	Telechargement en pause car vous utilisez des donnees mobiles.
+You can enter the game once the resource download is complete.	Vous pouvez entrer dans le jeu une fois le telechargement des ressources termine.
+Required	Obligatoire
+${1} resources have not finished downloading. Approximately ${2}MB of data must be downloaded. Tap Confirm to download.	Les ressources ${1} n'ont pas fini de se telecharger. Environ ${2}MB de donnees doivent etre telechargees. Appuyez sur Confirmer pour telecharger.
+${1} resources have not finished downloading. Approximately ${2}MB of data must be downloaded. Use mobile data to download?	Les ressources ${1} n'ont pas fini de se telecharger. Environ ${2}MB de donnees doivent etre telechargees. Utiliser les donnees mobiles pour telecharger ?
+Leave Queue	Quitter la file d'attente
+The queue timed out. Please try again.	La file d'attente a expire. Veuillez reessayer.
+Missing Resources	Ressources manquantes
+${1} Resources	Ressources ${1}
+Your position in the queue is <color=#fdab5b><size=50>${1}</size></color>.	Votre position dans la file est <color=#fdab5b><size=50>${1}</size></color>.
+Version:	Version :
+Auto-Download	Telechargement auto
+Allow Downloads Using Mobile Data	Autoriser le telechargement via donnees mobiles
+Download everything to claim	Telechargez tout pour reclamer
+No announcements	Aucune annonce
+Asia Server	Serveur Asie
+Europe/Russia Server	Serveur Europe/Russie
+Americas Server	Serveur Ameriques
+Select Server	Selectionner un serveur
+The ${1} region you selected currently has high latency (${2}ms), which may cause:\nDelayed character controls\nDelayed skill activation\nLag in multiplayer battles\n\nDo you still want to select this region?	La region ${1} que vous avez selectionnee a actuellement une latence elevee (${2}ms), ce qui peut entrainer :\nControles de personnage retardes\nActivation de competence retardee\nLatence dans les combats multijoueurs\n\n Voulez-vous toujours selectionner cette region ?
+Failed to connect to the region. Please select another.	Echec de la connexion a la region. Veuillez en selectionner une autre.
+Sign in with Joymaker	Se connecter avec Joymaker
+Account linked successfully	Compte lie avec succes
+Link Guest Account	Lier le compte visiteur
+Service Agreement	Conditions d'utilisation
+Privacy Policy	Politique de confidentialite
+I have carefully read and agree to ${1} and ${2}	J'ai lu attentivement et j'accepte ${1} et ${2}
+Invitation Code	Code d'invitation
+Tap to enter an invitation code	Appuyez pour entrer un code d'invitation
+Activation successful	Activation reussie
+Activation failed	Echec de l'activation
+Please enter a valid invitation code	Veuillez entrer un code d'invitation valide
+Failed to load the area. Retrying…	Echec du chargement de la zone. Nouvelle tentative...
+Failed to enter the area	Echec de l'entree dans la zone
+Failed to enter the area. You have been transported to Prontera.	Echec de l'entree dans la zone. Vous avez ete teleporte a Prontera.
+Novice, select a statue to confirm your gender.	Debutant, selectionnez une statue pour confirmer votre sexe.
+Scenario Base Pack	Pack de base du scenario
+The current server is running the ${1} scenario. You must download the base scenario pack to play. The scenario pack is ${2} MB. Download it now?	Le serveur actuel utilise le scenario ${1}. Vous devez telecharger le pack de base pour jouer. Sa taille est de ${2}M. Telecharger ?
+Download	Telecharger
+<color=#63A22B>Download Speed: ${1}</color>  File Size: ${2}/${3}	<color=#63A22B>Vitesse de telechargement : ${1}</color>  Taille du fichier : ${2}/${3}
+A new version of the game is available. Please update it through the app store.	Une nouvelle version du jeu est disponible. Veuillez la mettre a jour via la boutique d'applications.
+A new game version is available. To prevent loading errors or lag, please return to the launcher and update the game before launching it again.	Une nouvelle version est disponible. Pour eviter les erreurs de chargement ou la latence, veuillez retourner au lanceur, mettre a jour, puis relancer le jeu.
+A new game version is available. Please launch the game to update.	Une nouvelle version est disponible. Veuillez lancer le jeu pour mettre a jour.
+Never share your credentials with anyone. UID:${1}	Ne partagez jamais vos identifiants avec qui que ce soit. UID : ${1}
+Network	Reseau
+Completed <color=#c27b47>${1}</color> Trophies	Hauts-faits accomplis : <color=#c27b47>${1}</color>
+Trophy Journey	Voyage des hauts-faits
+${1} Adventure Begins! Today is day <color=#c27b47>${2}</color> of your adventure!	${1} L'aventure commence ! C'est le jour <color=#c27b47>${2}</color> de votre aventure !
+Achievement Level Rewards	Recompenses de niveau de haut-fait
+Achievement Level	Niveau de haut-fait
+Trophy Points	Points de haut-fait
+Trophies Achieved: <#c27b47>${1}</color>/${2}	Hauts-faits accomplis : <#c27b47>${1}</color>/${2}
+Players Completed: ${1}	Joueurs ayant accompli : ${1}
+Hidden Trophy	Haut-fait cache
+(Trophy Series)	(Serie de hauts-faits)
+(Multiple Conditions)	(Conditions multiples)
+${1} Trophy Category Level Rewards	Recompenses de niveau de la categorie ${1}
+Trophy Level-up	Amelioration de haut-fait
+${1} Trophy Level-up	Amelioration du haut-fait ${1}
+Trophy	Haut-fait
+Players Completed	Joueurs ayant accompli
+Gain achievement	Obtenir un haut-fait
+Bonded	Lie
+No cards available	Aucune carte disponible
+${1} Conditions	${1} conditions
+Level-up Lv.${1}	Amelioration Niv.${1}
+Train	Entrainer
+Upgrade	Ameliorer le rang
+Return	Retourner
+Rank Preview	Apercu du rang
+Maximum Stars	Etoiles max
+Card Leveled up	Carte amelioree
+Card Promotion	Promotion de carte
+Not Unsealed	Non deverrouille
+Unseal Card Slot	Deverrouiller l'emplacement de carte
+Unseal Cost	Cout de deverrouillage
+Unseal	Deverrouiller
+Card slot successfully unsealed. Insert a card to enhance the equipment.	Emplacement de carte deverrouille avec succes. Inserez une carte pour ameliorer l'equipement.
+Select a Card	Selectionner une carte
+Take off	Retirer
+Card Taken off	Carte retiree
+Card Inserted	Carte inseree
+Refund	Remboursement d'objet
+After resetting, the card's rank will return to 0. \nEnter “YES” below.	Apres reinitialisation, le rang de la carte reviendra a 0. \nEntrez “YES” ci-dessous.
+Don't Show Again Today	Ne plus afficher aujourd'hui
+Card Restored	Carte restauree
+Confirm Return	Confirmer le retour
+Deployment Effects	Effets de deploiement
+Collection Effects	Effets de collection
+Preview	Apercu
+In Use	En cours d'utilisation
+Not Deployed	Non deploye
+Edit	Modifier
+Deploy	Deployer
+Bond Removed	Lien retire
+Edit Bond	Modifier le lien
+No suitable cards	Aucune carte appropriee
+Current Rank	Rang actuel
+Next Rank	Rang suivant
+Currently Using	Actuellement utilise
+Use Preset	Utiliser la preselection
+Bond Deployed	Lien deploye
+Current Total Deployment Stats	Stats totales de deploiement actuelles
+Current Total Collection Stats	Stats totales de collection actuelles
+Activated	Active
+Only one ${1} can be inserted	Une seule ${1} peut etre inseree
+No ${1} available to insert this card into	Aucun ${1} disponible pour inserer cette carte
+No equipment available for card insertion	Aucun equipement disponible pour inserer une carte
+As more card slots are unsealed, the number of items required to unseal them will also increase.	A mesure que le nombre d'emplacements deverrouilles augmente, le nombre d'objets requis augmente egalement.
+Card is already at max level	La carte est deja au niveau maximum
+Card is already at max star rank	La carte est deja au rang d'etoile maximum
+The card must be ranked up before it can Level-up	La carte doit d'abord etre promue avant de pouvoir etre amelioree
+0-star cards cannot be returned	Les cartes 0 etoile ne peuvent pas etre retournees
+This Bond does not exist	Ce lien n'existe pas
+Invalid card slot position	Position d'emplacement de carte invalide
+This card cannot be inserted into this Bond slot	Cette carte ne peut pas etre inseree dans cet emplacement de lien
+Bond already deployed	Lien deja deploye
+No Bond deployed	Aucun lien deploye
+There is no card in this slot	Il n'y a pas de carte dans cet emplacement
+Card slot has not been unsealed	L'emplacement de carte n'est pas deverrouille
+Repeat insertion is not allowed	L'insertion repetee n'est pas autorisee
+Already unlocked	Deja debloque
+${1} Card	Carte ${1}
+Base ${1} Unseal	Deverrouillage Base ${1}
+Cards are inactive when no gear is equipped	Les cartes sont inactives sans equipement.
+Two-Handed Weapons Only	Armes a deux mains uniquement
+Inactive without an off-hand weapon	Inactif sans arme de main gauche
+Off-hand cards are inactive while using a two-handed weapon	Les cartes de main gauche sont inactives lors de l'utilisation d'une arme a deux mains
+(Cards are inactive when no gear is equipped)	(Les cartes sont inactives sans equipement)
+If you equip a one-handed weapon, the card in the two-handed weapon slot, <color=#CC762A>${1}</color>, will become <color=#CC762A>inactive</color>. Replace your gear?	Si vous equipez une arme a une main, la carte de l'emplacement d'arme a deux mains, <color=#CC762A>${1}</color>, deviendra <color=#CC762A>inactive</color>. Remplacer votre equipement ?
+You can adjust your cards in the Card System	Vous pouvez ajuster vos cartes dans le Systeme de Cartes
+Equipment Insert Card	Inserer une carte d'equipement
+Select a card to replace (click or drag)	Selectionnez une carte a remplacer (cliquez ou faites glisser)
+Current Equipment	Equipement actuel
+Select a card on the left to equip	Selectionnez une carte a gauche pour equiper
+No cards	Aucune carte
+No Bonds	Aucun lien
+Taking off <color=#CC762A>${1}</color> will also undeploy the Bond <color=#CC762A>${2}</color>. Are you sure you want to take it off?	Retirer <color=#CC762A>${1}</color> retirera egalement le lien <color=#CC762A>${2}</color>. Voulez-vous vraiment le retirer ?
+Edit Active Bonds	Modifier les liens actifs
+No active Bonds	Aucun lien actif
+Select a Bond to replace (click or drag)	Selectionnez un lien a remplacer (cliquez ou faites glisser)
+No Bonds active	Aucun lien actif
+No Bonds collected	Aucun lien collecte
+No gear	Aucun equipement
+Cards in this slot are only active while a <color=#CC762A>two-handed weapon is equipped</color>. This card will be inactive if a one-handed weapon is equipped	Les cartes de cet emplacement ne sont actives que si une <color=#CC762A>arme a deux mains est equipee</color>. Cette carte sera inactive si une arme a une main est equipee
+If you equip a two-handed weapon, the off-hand card <color=#CC762A>${1}</color> will become <color=#CC762A>inactive</color>. Replace your gear?	Si vous equipez une arme a deux mains, la carte de main gauche <color=#CC762A>${1}</color> deviendra <color=#CC762A>inactive</color>. Remplacer votre equipement ?
+Active (${1}/3)	Actif (${1}/3)
+Monster transformation cards grant special effects when socketed in the corresponding slot	Les cartes de transformation de monstre accordent des effets speciaux lorsqu'elles sont serties dans l'emplacement correspondant
+No appearance	Aucune apparence
+Cards are inactive when the appearance is not applied	Les cartes sont inactives lorsque l'apparence n'est pas appliquee
+Cannot socket cards without an off-hand weapon equipped	Impossible de sertir des cartes sans arme de main gauche equipee
+Card List	Liste des cartes
+Cannot socket cards until the Wardrobe System is unlocked	Impossible de sertir des cartes avant que le Systeme de Dressing ne soit debloque
+Consume Collection Cards	Consommer des cartes de collection
+Select cards for Collection	Selectionner les cartes pour la collection
+You have enough cards	Vous avez assez de cartes
+Only cards of the same quality can be used for Collection	Seules les cartes de meme qualite peuvent etre utilisees pour la collection
+Consume Collection Cards to perform Collection?	Consommer les cartes de collection pour effectuer la collection ?
+Not enough cards	Pas assez de cartes
+Cards of the same quality can be used for Collection, producing Collection Cards of the same quality	Les cartes de meme qualite peuvent etre utilisees pour la collection, produisant des cartes de collection de meme qualite
+Bulk Dismantle	Demonter en masse
+Compare	Comparer
+Show less Compare	Masquer la comparaison
+Collection Effects (Collection Cards Only)	Effets de collection (Cartes de collection uniquement)
+Click to add cards to the Collection	Cliquez pour ajouter des cartes a la collection
+Collection Preview	Apercu de la collection
+${1} Collection	Collection ${1}
+Result Preview	Apercu du resultat
+Collection successful	Collection reussie
+Only one card with the same name can be socketed. Already socketed: ${1}	Une seule carte du meme nom peut etre sertie. Deja sertie : ${1}
+Card Effects	Effets de carte
+Only one card that changes armor elemental properties can be socketed. Already socketed: ${1}	Une seule carte modifiant les proprietes elementaires de l'armure peut etre sertie. Deja sertie : ${1}
+View	Vue
+Filter Cards	Filtrer les cartes
+Obtain Card	Obtenir une carte
+Next	Suivant
+Requirement	Condition
+Level Requirement:	Niveau requis :
+Title level differences will trigger Extra effects	Les differences de niveau de Rang declencheront des effets supplementaires
+Advance	Promouvoir
+This title is not yet unlocked.	Ce rang n'est pas encore debloque.
+When fighting other players, you deal Extra damage to players with a lower Title level, but deal reduced damage to players with a higher Title level.	Lors de combats JcJ, vous infligez des degats supplementaires aux joueurs ayant un niveau de Rang inferieur au votre, mais infligez moins de degats a ceux ayant un niveau superieur.
+Title Description	Texte de description du rang
+New Titles are not yet available. Stay tuned!	Les nouveaux rangs ne sont pas encore disponibles. Restez a l'ecoute !
+Base Level	Niveau de Base
+Title level is already at the maximum.	Niveau de rang maximum atteint
