@@ -4,10 +4,11 @@ Traduction **sans accents** (compatible avec la police du client), livrée dans 
 
 ## Contenu
 
-- `client/Ro3Emu.Loc.dll` — **la DLL française v4** : c'est LE fichier à installer.
+- `client/Ro3Emu.Loc.dll` — **la DLL française v5** : c'est LE fichier à installer.
 - `Ro3Emu.Loc.dll` — copie identique à la racine.
 - `loc_en.tsv` — 2 626 traductions chinois → français (incluses dans la DLL, fourni pour référence).
-- `en_overrides_fr.tsv` — 2 404 remplacements anglais → français (inclus dans la DLL, fourni pour référence).
+- `en_overrides_fr.tsv` — 4 111 remplacements anglais → français (inclus dans la DLL, fourni pour référence),
+  dont les **1 707 répliques de dialogue des PNJ** traduites en v5.
 
 ## Installation (la seule qui compte)
 
